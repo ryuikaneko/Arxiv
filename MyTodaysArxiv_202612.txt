@@ -39,7 +39,7 @@ https://arxiv.org/abs/2611.35299
 https://arxiv.org/abs/2611.35309
 https://arxiv.org/abs/2611.35103
 https://arxiv.org/abs/2611.35131
-https://arxiv.org/abs/2611.35170
+* https://arxiv.org/abs/2611.35170 # Typical volume-law entanglement between particle species, Barbod Vahedian Ghaffari, Zhexing Kang, Kirtik Singh, Yale Yauk, Lucas Hackl
 https://arxiv.org/abs/2611.35078
 https://arxiv.org/abs/2611.35093
 
