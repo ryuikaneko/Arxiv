@@ -90,7 +90,7 @@ https://arxiv.org/abs/2611.37228
 https://arxiv.org/abs/2611.37294
 https://arxiv.org/abs/2611.37330
 https://arxiv.org/abs/2611.37364
-https://arxiv.org/abs/2611.37401
+* https://arxiv.org/abs/2611.37401 # Boundaryless non-Hermitian skin effect and exceptional points in the Baxter--Fendley ZN spin chain, Xu Feng, Shu Chen
 https://arxiv.org/abs/2611.37433
 https://arxiv.org/abs/2611.37516
 https://arxiv.org/abs/2611.37518
