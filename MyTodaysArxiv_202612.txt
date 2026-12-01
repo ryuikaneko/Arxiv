@@ -94,7 +94,7 @@ https://arxiv.org/abs/2611.37364
 https://arxiv.org/abs/2611.37433
 https://arxiv.org/abs/2611.37516
 https://arxiv.org/abs/2611.37518
-https://arxiv.org/abs/2611.37531
+* https://arxiv.org/abs/2611.37531 # Reversing the Chern Number with Quasiperiodic Disorder, Benedict Burgess, Nigel Cooper
 https://arxiv.org/abs/2611.37739
 https://arxiv.org/abs/2611.37788
 
