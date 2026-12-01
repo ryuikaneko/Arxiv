@@ -62,7 +62,7 @@ https://arxiv.org/abs/2611.36357
 https://arxiv.org/abs/2611.36358
 https://arxiv.org/abs/2611.36422
 https://arxiv.org/abs/2611.36438
-https://arxiv.org/abs/2611.36462
+* https://arxiv.org/abs/2611.36462 # Fermionic Gaussian Uniatry Network, Wenqing Xie, Seishiro Ono, Hoi Chun Po
 https://arxiv.org/abs/2611.36479
 
 https://arxiv.org/abs/2611.36504
