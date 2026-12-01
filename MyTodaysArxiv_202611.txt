@@ -26,7 +26,7 @@ https://arxiv.org/abs/2611.37121
 https://arxiv.org/abs/2611.37362
 * https://arxiv.org/abs/2611.37370 # portc: Parallel Out-of-Core Randomized Tensor-Network Compression, Ramon L. Panades-Barrueta, Davide Materia, Matteo A. C. Rossi, Roberto Di Remigio Eikas
 https://arxiv.org/abs/2611.37815
-https://arxiv.org/abs/2611.37887
+* https://arxiv.org/abs/2611.37887 # Product Formulae with Exponentially Improved Overhead, Keisuke Murota, Joshua W. Dai, Balint Koczor
 https://arxiv.org/abs/2611.37899
 * https://arxiv.org/abs/2611.37950 # Replica-based holographic measurement schemes for Renyi entanglement entropies on classical and quantum computers, Thomas Barthel
 https://arxiv.org/abs/2611.36049
