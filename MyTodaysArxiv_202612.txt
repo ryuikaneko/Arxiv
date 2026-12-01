@@ -110,7 +110,7 @@ https://arxiv.org/abs/2611.35114
 * https://arxiv.org/abs/2611.35116 # Learning quantum functions using tensor cross interpolation, Seongwook Shin, Ryan Sweke, Jens Eisert
 
 https://arxiv.org/abs/2611.35116
-https://arxiv.org/abs/2611.35237
+* https://arxiv.org/abs/2611.35237 # Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory, Ariel Kelman, Gertian Roose, Patrick Emonts, Erez Zohar
 https://arxiv.org/abs/2611.35391
 https://arxiv.org/abs/2611.35862
 https://arxiv.org/abs/2611.36439
