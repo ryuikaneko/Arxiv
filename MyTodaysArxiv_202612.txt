@@ -70,7 +70,7 @@ https://arxiv.org/abs/2611.36551
 https://arxiv.org/abs/2611.36566
 https://arxiv.org/abs/2611.36575
 * https://arxiv.org/abs/2611.36581 # Quasiparticle Theory of Nonlocal Magic in Monitored Fermionic Gaussian Systems, Akash Kumar Heera, Alessandro Silva, Mario Collura
-https://arxiv.org/abs/2611.36608
+* https://arxiv.org/abs/2611.36608 # A Compact Tensor Representation of Electron-Phonon Interactions, Yao Luo, Shiv S. Seshan, Khoa Le, Marco Bernardi
 https://arxiv.org/abs/2611.36624
 https://arxiv.org/abs/2611.36638
 https://arxiv.org/abs/2611.36656
