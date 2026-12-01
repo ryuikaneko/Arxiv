@@ -134,7 +134,7 @@ https://arxiv.org/abs/2611.35393
 https://arxiv.org/abs/2611.35513
 https://arxiv.org/abs/2611.35518
 * https://arxiv.org/abs/2611.35526 # Adiabatic magnetization and the magnetocaloric effect in kagome antiferromagnets, Katsuhiro Morita
-https://arxiv.org/abs/2611.35581
+* https://arxiv.org/abs/2611.35581 # Time-dependent resonating Hartree-Fock theory for correlated electron-lattice dynamics: a nonorthogonal multiconfiguration variational approach, Norikazu Tomita, Akira Takahashi
 https://arxiv.org/abs/2611.35577
 
 https://journals.aps.org/pra/abstract/10.1103/vscj-25yr
