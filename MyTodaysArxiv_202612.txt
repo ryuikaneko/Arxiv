@@ -120,7 +120,7 @@ https://arxiv.org/abs/2611.37222
 https://arxiv.org/abs/2611.37665
 https://arxiv.org/abs/2611.37715
 
-https://arxiv.org/abs/2611.37785
+* https://arxiv.org/abs/2611.37785 # Fractionalized chiral edge dynamics from initial product states, Shi Feng, Willian M. H. Natori, Michael Knap, Johannes Knolle
 https://arxiv.org/abs/2611.37895
 https://arxiv.org/abs/2611.35002
 https://arxiv.org/abs/2611.35026
