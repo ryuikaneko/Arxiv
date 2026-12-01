@@ -127,7 +127,7 @@ https://arxiv.org/abs/2611.35026
 https://arxiv.org/abs/2611.35057
 https://arxiv.org/abs/2611.35079
 https://arxiv.org/abs/2611.35244
-https://arxiv.org/abs/2611.35336
+* https://arxiv.org/abs/2611.35336 # Altermagnetic spin splitting across the Slater-Mott crossover, Philipp Werner, Francesco Petocchi, Sayed Ali Akbar Ghorashi
 https://arxiv.org/abs/2611.35342
 https://arxiv.org/abs/2611.35393
 
