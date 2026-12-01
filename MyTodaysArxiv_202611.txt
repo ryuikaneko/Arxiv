@@ -1,3 +1,148 @@
+20261130
+
+https://arxiv.org/abs/2611.35323
+https://arxiv.org/abs/2611.35335
+https://arxiv.org/abs/2611.35377
+https://arxiv.org/abs/2611.35813
+* https://arxiv.org/abs/2611.35878 # Measurement-Induced Integer-to-Half-Integer Entanglement Criticality in Non-Interacting Fermions with Random Long-Range Hopping, Can Yin
+https://arxiv.org/abs/2611.35918
+https://arxiv.org/abs/2611.35930
+https://arxiv.org/abs/2611.35955
+https://arxiv.org/abs/2611.36011
+https://arxiv.org/abs/2611.36029
+
+https://arxiv.org/abs/2611.36238
+https://arxiv.org/abs/2611.36309
+https://arxiv.org/abs/2611.36374
+https://arxiv.org/abs/2611.36425
+https://arxiv.org/abs/2611.36434
+https://arxiv.org/abs/2611.36787
+https://arxiv.org/abs/2611.36879
+https://arxiv.org/abs/2611.37006
+https://arxiv.org/abs/2611.36882
+https://arxiv.org/abs/2611.37119
+
+https://arxiv.org/abs/2611.37121
+https://arxiv.org/abs/2611.37362
+* https://arxiv.org/abs/2611.37370 # portc: Parallel Out-of-Core Randomized Tensor-Network Compression, Ramon L. Panades-Barrueta, Davide Materia, Matteo A. C. Rossi, Roberto Di Remigio Eikas
+https://arxiv.org/abs/2611.37815
+https://arxiv.org/abs/2611.37887
+https://arxiv.org/abs/2611.37899
+* https://arxiv.org/abs/2611.37950 # Replica-based holographic measurement schemes for Renyi entanglement entropies on classical and quantum computers, Thomas Barthel
+https://arxiv.org/abs/2611.36049
+* https://arxiv.org/abs/2611.35178 # Entanglement asymmetry and quantum Mpemba effect in string-dressed long-range spin chains, Debarshi Paul, Debashish Mallick, Soumyadip Mukherjee, Ayan Sahoo, Debraj Rakshit
+https://arxiv.org/abs/2611.35188
+
+https://arxiv.org/abs/2611.35211
+https://arxiv.org/abs/2611.35242
+https://arxiv.org/abs/2611.35299
+https://arxiv.org/abs/2611.35309
+https://arxiv.org/abs/2611.35103
+https://arxiv.org/abs/2611.35131
+* https://arxiv.org/abs/2611.35170 # Typical volume-law entanglement between particle species, Barbod Vahedian Ghaffari, Zhexing Kang, Kirtik Singh, Yale Yauk, Lucas Hackl
+https://arxiv.org/abs/2611.35078
+https://arxiv.org/abs/2611.35093
+
+https://arxiv.org/abs/2611.35812
+https://arxiv.org/abs/2611.35849
+https://arxiv.org/abs/2611.35856
+https://arxiv.org/abs/2611.35889
+https://arxiv.org/abs/2611.35917
+https://arxiv.org/abs/2611.35937
+https://arxiv.org/abs/2611.35946
+https://arxiv.org/abs/2611.35974
+https://arxiv.org/abs/2611.35985
+* https://arxiv.org/abs/2611.36025 # Emergent Dynamical Scale Invariance in Long-Range Quantum Spin Chains, Xuhui Yao, Ning Sun, Lei Feng
+
+https://arxiv.org/abs/2611.36115
+https://arxiv.org/abs/2611.36131
+* https://arxiv.org/abs/2611.36263 # Exact solution of the forward-scattering approximation for the PXP model, Saurav Pandey, Yevgeny Bar Lev
+https://arxiv.org/abs/2611.36282
+https://arxiv.org/abs/2611.36357
+https://arxiv.org/abs/2611.36358
+https://arxiv.org/abs/2611.36422
+https://arxiv.org/abs/2611.36438
+* https://arxiv.org/abs/2611.36462 # Fermionic Gaussian Uniatry Network, Wenqing Xie, Seishiro Ono, Hoi Chun Po
+https://arxiv.org/abs/2611.36479
+
+https://arxiv.org/abs/2611.36504
+https://arxiv.org/abs/2611.36551
+https://arxiv.org/abs/2611.36566
+https://arxiv.org/abs/2611.36575
+* https://arxiv.org/abs/2611.36581 # Quasiparticle Theory of Nonlocal Magic in Monitored Fermionic Gaussian Systems, Akash Kumar Heera, Alessandro Silva, Mario Collura
+* https://arxiv.org/abs/2611.36608 # A Compact Tensor Representation of Electron-Phonon Interactions, Yao Luo, Shiv S. Seshan, Khoa Le, Marco Bernardi
+https://arxiv.org/abs/2611.36624
+https://arxiv.org/abs/2611.36638
+https://arxiv.org/abs/2611.36656
+https://arxiv.org/abs/2611.36818
+
+https://arxiv.org/abs/2611.36819
+https://arxiv.org/abs/2611.36838
+https://arxiv.org/abs/2611.36877
+https://arxiv.org/abs/2611.36958
+https://arxiv.org/abs/2611.36964
+https://arxiv.org/abs/2611.36995
+https://arxiv.org/abs/2611.37069
+https://arxiv.org/abs/2611.37075
+https://arxiv.org/abs/2611.37172
+https://arxiv.org/abs/2611.37228
+
+https://arxiv.org/abs/2611.37294
+https://arxiv.org/abs/2611.37330
+https://arxiv.org/abs/2611.37364
+* https://arxiv.org/abs/2611.37401 # Boundaryless non-Hermitian skin effect and exceptional points in the Baxter--Fendley ZN spin chain, Xu Feng, Shu Chen
+https://arxiv.org/abs/2611.37433
+https://arxiv.org/abs/2611.37516
+https://arxiv.org/abs/2611.37518
+* https://arxiv.org/abs/2611.37531 # Reversing the Chern Number with Quasiperiodic Disorder, Benedict Burgess, Nigel Cooper
+https://arxiv.org/abs/2611.37739
+https://arxiv.org/abs/2611.37788
+
+https://arxiv.org/abs/2611.37809
+https://arxiv.org/abs/2611.37820
+https://arxiv.org/abs/2611.37833
+https://arxiv.org/abs/2611.37904
+https://arxiv.org/abs/2611.37958
+https://arxiv.org/abs/2611.33461
+https://arxiv.org/abs/2611.34401
+https://arxiv.org/abs/2611.35090
+https://arxiv.org/abs/2611.35114
+* https://arxiv.org/abs/2611.35116 # Learning quantum functions using tensor cross interpolation, Seongwook Shin, Ryan Sweke, Jens Eisert
+
+https://arxiv.org/abs/2611.35116
+* https://arxiv.org/abs/2611.35237 # Sidestepping the Sign Problem with Tensor Networks for Lattice Gauge Theory, Ariel Kelman, Gertian Roose, Patrick Emonts, Erez Zohar
+https://arxiv.org/abs/2611.35391
+https://arxiv.org/abs/2611.35862
+https://arxiv.org/abs/2611.36439
+* https://arxiv.org/abs/2611.36816 # Quantum impurity solver for DFT+DMFT: real-frequency spectral function of Fe-heme on a trapped-ion quantum processor, Juan W. Pedersen, Evgeny Plekhanov, Kazuhiro Seki, Kentaro Yamamoto, David Munoz Ramo, Seiji Yunoki
+* https://arxiv.org/abs/2611.37135 # Scrambling Mpemba Effect, Hui-Huang Chen
+https://arxiv.org/abs/2611.37222
+https://arxiv.org/abs/2611.37665
+https://arxiv.org/abs/2611.37715
+
+* https://arxiv.org/abs/2611.37785 # Fractionalized chiral edge dynamics from initial product states, Shi Feng, Willian M. H. Natori, Michael Knap, Johannes Knolle
+https://arxiv.org/abs/2611.37895
+https://arxiv.org/abs/2611.35002
+https://arxiv.org/abs/2611.35026
+https://arxiv.org/abs/2611.35057
+https://arxiv.org/abs/2611.35079
+https://arxiv.org/abs/2611.35244
+* https://arxiv.org/abs/2611.35336 # Altermagnetic spin splitting across the Slater-Mott crossover, Philipp Werner, Francesco Petocchi, Sayed Ali Akbar Ghorashi
+https://arxiv.org/abs/2611.35342
+https://arxiv.org/abs/2611.35393
+
+https://arxiv.org/abs/2611.35513
+https://arxiv.org/abs/2611.35518
+* https://arxiv.org/abs/2611.35526 # Adiabatic magnetization and the magnetocaloric effect in kagome antiferromagnets, Katsuhiro Morita
+* https://arxiv.org/abs/2611.35581 # Time-dependent resonating Hartree-Fock theory for correlated electron-lattice dynamics: a nonorthogonal multiconfiguration variational approach, Norikazu Tomita, Akira Takahashi
+https://arxiv.org/abs/2611.35577
+
+https://journals.aps.org/pra/abstract/10.1103/vscj-25yr
+https://journals.aps.org/pra/abstract/10.1103/bkd6-v6vl
+https://journals.aps.org/pra/abstract/10.1103/3q1x-nzg8
+https://journals.aps.org/pra/abstract/10.1103/12vs-155k
+
+
 20261126
 
 * https://arxiv.org/abs/2611.33286 # Pairing from anti-Hund's coupling under infinite Hubbard repulsion, Donggyu Kim, Ya-Hui Zhang
