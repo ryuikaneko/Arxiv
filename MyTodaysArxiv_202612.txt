@@ -114,7 +114,7 @@ https://arxiv.org/abs/2611.35116
 https://arxiv.org/abs/2611.35391
 https://arxiv.org/abs/2611.35862
 https://arxiv.org/abs/2611.36439
-https://arxiv.org/abs/2611.36816
+* https://arxiv.org/abs/2611.36816 # Quantum impurity solver for DFT+DMFT: real-frequency spectral function of Fe-heme on a trapped-ion quantum processor, Juan W. Pedersen, Evgeny Plekhanov, Kazuhiro Seki, Kentaro Yamamoto, David Munoz Ramo, Seiji Yunoki
 https://arxiv.org/abs/2611.37135
 https://arxiv.org/abs/2611.37222
 https://arxiv.org/abs/2611.37665
