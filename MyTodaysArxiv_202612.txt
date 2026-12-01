@@ -28,7 +28,7 @@ https://arxiv.org/abs/2611.37362
 https://arxiv.org/abs/2611.37815
 https://arxiv.org/abs/2611.37887
 https://arxiv.org/abs/2611.37899
-https://arxiv.org/abs/2611.37950
+* https://arxiv.org/abs/2611.37950 # Replica-based holographic measurement schemes for Renyi entanglement entropies on classical and quantum computers, Thomas Barthel
 https://arxiv.org/abs/2611.36049
 https://arxiv.org/abs/2611.35178
 https://arxiv.org/abs/2611.35188
