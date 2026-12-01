@@ -69,7 +69,7 @@ https://arxiv.org/abs/2611.36504
 https://arxiv.org/abs/2611.36551
 https://arxiv.org/abs/2611.36566
 https://arxiv.org/abs/2611.36575
-https://arxiv.org/abs/2611.36581
+* https://arxiv.org/abs/2611.36581 # Quasiparticle Theory of Nonlocal Magic in Monitored Fermionic Gaussian Systems, Akash Kumar Heera, Alessandro Silva, Mario Collura
 https://arxiv.org/abs/2611.36608
 https://arxiv.org/abs/2611.36624
 https://arxiv.org/abs/2611.36638
