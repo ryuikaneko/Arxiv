@@ -56,7 +56,7 @@ https://arxiv.org/abs/2611.35985
 
 https://arxiv.org/abs/2611.36115
 https://arxiv.org/abs/2611.36131
-https://arxiv.org/abs/2611.36263
+* https://arxiv.org/abs/2611.36263 # Exact solution of the forward-scattering approximation for the PXP model, Saurav Pandey, Yevgeny Bar Lev
 https://arxiv.org/abs/2611.36282
 https://arxiv.org/abs/2611.36357
 https://arxiv.org/abs/2611.36358
