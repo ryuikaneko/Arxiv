@@ -107,7 +107,7 @@ https://arxiv.org/abs/2611.33461
 https://arxiv.org/abs/2611.34401
 https://arxiv.org/abs/2611.35090
 https://arxiv.org/abs/2611.35114
-https://arxiv.org/abs/2611.35116
+* https://arxiv.org/abs/2611.35116 # Learning quantum functions using tensor cross interpolation, Seongwook Shin, Ryan Sweke, Jens Eisert
 
 https://arxiv.org/abs/2611.35116
 https://arxiv.org/abs/2611.35237
