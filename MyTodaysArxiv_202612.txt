@@ -30,7 +30,7 @@ https://arxiv.org/abs/2611.37887
 https://arxiv.org/abs/2611.37899
 * https://arxiv.org/abs/2611.37950 # Replica-based holographic measurement schemes for Renyi entanglement entropies on classical and quantum computers, Thomas Barthel
 https://arxiv.org/abs/2611.36049
-https://arxiv.org/abs/2611.35178
+* https://arxiv.org/abs/2611.35178 # Entanglement asymmetry and quantum Mpemba effect in string-dressed long-range spin chains, Debarshi Paul, Debashish Mallick, Soumyadip Mukherjee, Ayan Sahoo, Debraj Rakshit
 https://arxiv.org/abs/2611.35188
 
 https://arxiv.org/abs/2611.35211
