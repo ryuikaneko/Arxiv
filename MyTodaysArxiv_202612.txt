@@ -1,6 +1,6 @@
 20261201
 
-https://arxiv.org/abs/2611.37982
+* https://arxiv.org/abs/2611.37982 # PyGFMC: GPU-accelerated Green's Function Monte Carlo, Robin Schaefer
 https://arxiv.org/abs/2611.38155
 * https://arxiv.org/abs/2611.38156 # Nonperturbative ground-state energy from propagators for any interaction, Alexander Kruchkov, F. Duncan M. Haldane
 https://arxiv.org/abs/2611.38164
