@@ -22,7 +22,7 @@ https://arxiv.org/abs/2611.39620
 https://arxiv.org/abs/2611.39741
 https://arxiv.org/abs/2611.39780
 
-https://arxiv.org/abs/2611.39928
+* https://arxiv.org/abs/2611.39928 # Precursor pseudogap from charge fluctuations in kagome metals, Yuan Tian, Sergey Y. Savrasov
 https://arxiv.org/abs/2611.40006
 https://arxiv.org/abs/2611.40167
 https://arxiv.org/abs/2611.40196
