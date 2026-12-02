@@ -57,7 +57,7 @@ https://arxiv.org/abs/2611.39736
 
 https://arxiv.org/abs/2611.40945
 https://arxiv.org/abs/2611.40980
-https://arxiv.org/abs/2611.41799
+* https://arxiv.org/abs/2611.41799 # On the Lattice phi4 Model: Lieb-Robinson Bounds and Digital Quantum Simulation, Marius Lemm, Oliver Siebert
 https://arxiv.org/abs/2611.41854
 https://arxiv.org/abs/2611.41889
 
