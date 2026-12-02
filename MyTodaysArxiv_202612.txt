@@ -30,7 +30,7 @@ https://arxiv.org/abs/2611.39733
 https://arxiv.org/abs/2611.39835
 https://arxiv.org/abs/2611.39879
 https://arxiv.org/abs/2611.40020
-https://arxiv.org/abs/2611.40023
+* https://arxiv.org/abs/2611.40023 # Bottlenecked scrambling of boundary information in nonintegrable Ising chains, Rohit Kumar Shukla
 https://arxiv.org/abs/2611.40118
 
 https://arxiv.org/abs/2611.40134
