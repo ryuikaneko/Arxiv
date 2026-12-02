@@ -36,7 +36,7 @@ https://arxiv.org/abs/2611.40118
 https://arxiv.org/abs/2611.40134
 https://arxiv.org/abs/2611.40254
 https://arxiv.org/abs/2611.40361
-https://arxiv.org/abs/2611.40425
+* https://arxiv.org/abs/2611.40425 # High-Fidelity CZ gate via Measurement-Based Quantum Computation Using Spin-1 XXZ Chains, Hiroki Ohta, Shunji Tsuchiya
 https://arxiv.org/abs/2611.40465
 https://arxiv.org/abs/2611.40503
 https://arxiv.org/abs/2611.40770
