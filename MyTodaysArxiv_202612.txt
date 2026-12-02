@@ -9,7 +9,7 @@ https://arxiv.org/abs/2611.38257
 https://arxiv.org/abs/2611.38409
 https://arxiv.org/abs/2611.38747
 https://arxiv.org/abs/2611.38858
-https://arxiv.org/abs/2611.39040
+* https://arxiv.org/abs/2611.39040 # Superfluid Stiffness and the BKT Transition Temperature in Models for Cuprate Superconductors, Yueyi Wang (1), Jiaming Wang (1), Paivi Torma (2 and 3), Kristjan Haule (1)
 
 https://arxiv.org/abs/2611.39058
 https://arxiv.org/abs/2611.39079
