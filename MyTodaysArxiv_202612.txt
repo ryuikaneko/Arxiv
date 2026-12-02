@@ -34,7 +34,7 @@ https://arxiv.org/abs/2611.40656
 https://arxiv.org/abs/2611.40666
 
 https://arxiv.org/abs/2611.40689
-https://arxiv.org/abs/2611.40823
+* https://arxiv.org/abs/2611.40823 # Electron Correlations and Electron-Phonon Coupling Lock Lattice-Spin-Charge Ordered Structures in La3Ni2O7, Ye Liu, Xiao-Di Liu, Liang-Jian Zou
 https://arxiv.org/abs/2611.40938
 * https://arxiv.org/abs/2611.41082 # Locating the four-state Potts point of the frustrated J1-J2 Ising model with Klein-bottle partition functions, Satoshi Morita
 * https://arxiv.org/abs/2611.41113 # Surface criticality in the low-energy entanglement spectrum of the (2+1)D transverse-field Ising model, Jiwen Chen, Zhe Wang, Zheng Yan, Bin-Bin Mao
