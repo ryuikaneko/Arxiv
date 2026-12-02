@@ -46,7 +46,7 @@ https://arxiv.org/abs/2611.41612
 
 https://arxiv.org/abs/2611.41613
 https://arxiv.org/abs/2611.41648
-https://arxiv.org/abs/2611.41876
+* https://arxiv.org/abs/2611.41876 # Discrete event-chain Monte Carlo algorithm, Hidemaro Suwa
 https://arxiv.org/abs/2611.41898
 https://arxiv.org/abs/2611.41900
 https://arxiv.org/abs/2611.38168
