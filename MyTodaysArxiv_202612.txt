@@ -62,7 +62,7 @@ https://arxiv.org/abs/2611.39364
 https://arxiv.org/abs/2611.39605
 https://arxiv.org/abs/2611.39618
 https://arxiv.org/abs/2611.41217
-https://arxiv.org/abs/2611.41541
+* https://arxiv.org/abs/2611.41541 # jVMC 2.0: A modular and scalable library for neural quantum states, Massimo Solinas, Sven Benjamin Kozic, Wladislaw Krinitsin, Jonas B. Rigo, Noe Salmeron, Markus Schmitt
 * https://arxiv.org/abs/2611.41625 # Toward Foundation Models for Quantum Dynamics with Provable Generalization, Guijing Duan, Chen Mo, Di Luo
 https://arxiv.org/abs/2611.41837
 
