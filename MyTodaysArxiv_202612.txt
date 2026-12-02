@@ -63,7 +63,7 @@ https://arxiv.org/abs/2611.39605
 https://arxiv.org/abs/2611.39618
 https://arxiv.org/abs/2611.41217
 https://arxiv.org/abs/2611.41541
-https://arxiv.org/abs/2611.41625
+* https://arxiv.org/abs/2611.41625 # Toward Foundation Models for Quantum Dynamics with Provable Generalization, Guijing Duan, Chen Mo, Di Luo
 https://arxiv.org/abs/2611.41837
 
 https://journals.aps.org/pre/abstract/10.1103/664f-wjpj
