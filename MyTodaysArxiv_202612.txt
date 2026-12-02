@@ -45,7 +45,7 @@ https://arxiv.org/abs/2611.41046
 https://arxiv.org/abs/2611.41052
 
 * https://arxiv.org/abs/2611.41172 # A Lieb--Mattis theorem for Liouvillian decay spectra of isotropic spin jumps, Daoguang Li, Kaixiang Lu, Mingdi Xu, Xiang-Ping Jiang, Lei Pan
-https://arxiv.org/abs/2611.41230
+* https://arxiv.org/abs/2611.41230 # Strong quantum Mpemba effect in the preparation of a Rydberg many-body steady state, Junxiao Chen, Xiangyu Yang, Yiming Liu, Mingdi Xu, Lei Pan
 https://arxiv.org/abs/2611.41476
 https://arxiv.org/abs/2611.41559
 https://arxiv.org/abs/2611.41647
