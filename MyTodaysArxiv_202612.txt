@@ -24,7 +24,7 @@ https://arxiv.org/abs/2611.39402
 
 https://arxiv.org/abs/2611.39462
 https://arxiv.org/abs/2611.39639
-https://arxiv.org/abs/2611.39645
+* https://arxiv.org/abs/2611.39645 # Quantum jump flux guides adaptive-rank variational simulation of open systems, Yu-Hao Chen, Renata Wong
 https://arxiv.org/abs/2611.39649
 https://arxiv.org/abs/2611.39733
 https://arxiv.org/abs/2611.39835
