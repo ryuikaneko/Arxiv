@@ -40,7 +40,7 @@ https://arxiv.org/abs/2611.40361
 * https://arxiv.org/abs/2611.40465 # Higher-order spacing distributions in non-Hermitian random matrix ensembles and the Sachdev-Ye-Kitaev model, Sashmita Rout, Udaysinh T. Bhosale
 * https://arxiv.org/abs/2611.40503 # Quantum simulation of non-Markovian dynamics with coupled Lindblad pseudomodes: Exact momentum-space factorization and fault-tolerant resources, Mauro Cainelli, Yuki Kurashige
 https://arxiv.org/abs/2611.40770
-https://arxiv.org/abs/2611.40851
+* https://arxiv.org/abs/2611.40851 # Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics, Jinjun Zeng, Zirui Sheng, Jianpeng Chen, Cunxi Gong, Weitang Li
 https://arxiv.org/abs/2611.41046
 https://arxiv.org/abs/2611.41052
 
