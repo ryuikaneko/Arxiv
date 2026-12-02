@@ -37,7 +37,7 @@ https://arxiv.org/abs/2611.40689
 https://arxiv.org/abs/2611.40823
 https://arxiv.org/abs/2611.40938
 https://arxiv.org/abs/2611.41082
-https://arxiv.org/abs/2611.41113
+* https://arxiv.org/abs/2611.41113 # Surface criticality in the low-energy entanglement spectrum of the (2+1)D transverse-field Ising model, Jiwen Chen, Zhe Wang, Zheng Yan, Bin-Bin Mao
 * https://arxiv.org/abs/2611.41166 # Non-equilibrium dynamics of fractionalization in a fractal spin liquid, Shi Feng, Johannes Knolle, Willian M. H. Natori
 https://arxiv.org/abs/2611.41391
 https://arxiv.org/abs/2611.41531
