@@ -16,7 +16,7 @@ https://arxiv.org/abs/2611.38636
 https://arxiv.org/abs/2611.38642
 https://arxiv.org/abs/2611.38674
 https://arxiv.org/abs/2611.39017
-https://arxiv.org/abs/2611.39275
+* https://arxiv.org/abs/2611.39275 # A uniform Haldane gap bound for the spin-1 Heisenberg chain with single-ion anisotropy near D/J=1/4, Dale Richards-Smith
 https://arxiv.org/abs/2611.39324
 https://arxiv.org/abs/2611.39348
 https://arxiv.org/abs/2611.39379
