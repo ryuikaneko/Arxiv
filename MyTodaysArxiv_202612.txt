@@ -31,7 +31,7 @@ https://arxiv.org/abs/2611.40470
 https://arxiv.org/abs/2611.40407
 https://arxiv.org/abs/2611.40570
 https://arxiv.org/abs/2611.40656
-https://arxiv.org/abs/2611.40666
+* https://arxiv.org/abs/2611.40666 # Manipulation of Spin-Exchange Interaction Between Ultracold Alkaline-Earth Atoms via Shaking Lattice, Chen Xu, Peng Zhang
 
 https://arxiv.org/abs/2611.40689
 * https://arxiv.org/abs/2611.40823 # Electron Correlations and Electron-Phonon Coupling Lock Lattice-Spin-Charge Ordered Structures in La3Ni2O7, Ye Liu, Xiao-Di Liu, Liang-Jian Zou
