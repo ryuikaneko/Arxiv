@@ -3,12 +3,12 @@
 https://arxiv.org/abs/2612.00034
 https://arxiv.org/abs/2612.00051
 https://arxiv.org/abs/2612.00133
-https://arxiv.org/abs/2612.00143
-https://arxiv.org/abs/2612.00151
+* https://arxiv.org/abs/2612.00143 # Ferrimagnetism from Kondo hybridization waves in the absence of geometric frustration, Daniel Lozano-Gomez, Matthias Vojta
+* https://arxiv.org/abs/2612.00151 # Thermal quantum criticality of the Ising model in two spatial dimensions, Julia Wei, Anders W. Sandvik, Norman Y. Yao, Subir Sachdev
 https://arxiv.org/abs/2612.00162
-https://arxiv.org/abs/2612.00212
+* https://arxiv.org/abs/2612.00212 # Exact solution of the time-dependent Schroedinger equation for a three-component pairing model with 1/t coupling, Pradip Kattel, Abay Zhakenov, Natan Andrei, Emil Yuzbashyan
 https://arxiv.org/abs/2612.00444
-https://arxiv.org/abs/2612.00460
+* https://arxiv.org/abs/2612.00460 # Benchmarking sample-based Krylov quantum diagonalization for Hubbard models on near-term superconducting quantum computers, Matthew Bruenning, Amarnath Chakraborty, Pontus Laurell
 https://arxiv.org/abs/2612.00705
 
 https://arxiv.org/abs/2612.00718
@@ -18,7 +18,7 @@ https://arxiv.org/abs/2612.01325
 https://arxiv.org/abs/2612.01370
 https://arxiv.org/abs/2612.01456
 https://arxiv.org/abs/2612.01477
-https://arxiv.org/abs/2612.01510
+* https://arxiv.org/abs/2612.01510 # Symmetry-enforced uniqueness of the ideal Chern band in the kagome lattice, Manato Fujimoto
 https://arxiv.org/abs/2612.01581
 https://arxiv.org/abs/2612.01711
 
@@ -26,16 +26,16 @@ https://arxiv.org/abs/2612.01899
 https://arxiv.org/abs/2612.02162
 https://arxiv.org/abs/2612.02163
 https://arxiv.org/abs/2612.02200
-https://arxiv.org/abs/2612.02204
+* https://arxiv.org/abs/2612.02204 # Spectral gap, stability, and Z2 topological order for triangular-lattice Rokhsar-Kivelson and Moessner-Sondhi quantum dimer models, Yuanda Xu
 https://arxiv.org/abs/2612.02244
 https://arxiv.org/abs/2612.02265
 https://arxiv.org/abs/2612.02362
 https://arxiv.org/abs/2612.02398
 https://arxiv.org/abs/2612.02423
 
-https://arxiv.org/abs/2612.02441
-https://arxiv.org/abs/2612.02449
-https://arxiv.org/abs/2612.00158
+* https://arxiv.org/abs/2612.02441 # Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration, Anguie Gonzalez Duque, Alexander M. Donald, Sangyun Lee, Shuyi Li, Rasul Gazizulin, Chunjing Jia
+* https://arxiv.org/abs/2612.02449 # Towards a quantum ruby lattice antiferromagnet, Pratyay Ghosh, Daniel Guterding, Akira Matsuo, Koichi Kindo, Taketo Nakatani, Chishiro Michioka, Harald O. Jeschke, Hiroaki Ueda
+* https://arxiv.org/abs/2612.00158 # Screening mass of the critical 3d Ising model from thermal bootstrap, Julien Barrat
 https://arxiv.org/abs/2612.00414
 https://arxiv.org/abs/2612.00922
 https://arxiv.org/abs/2612.00971
