@@ -6,7 +6,7 @@ https://arxiv.org/abs/2612.00219
 https://arxiv.org/abs/2612.00268
 https://arxiv.org/abs/2612.00287
 https://arxiv.org/abs/2612.00419
-https://arxiv.org/abs/2612.00431
+* https://arxiv.org/abs/2612.00431 # Learning non-Abelian symmetries: from non-Pauli stabilizers to many-body dynamics, Aidan Epperly, Gideon Lee, Samyak Surti
 https://arxiv.org/abs/2612.00433
 https://arxiv.org/abs/2612.00478
 https://arxiv.org/abs/2612.00482
@@ -15,7 +15,7 @@ https://arxiv.org/abs/2612.00509
 https://arxiv.org/abs/2612.00529
 https://arxiv.org/abs/2612.00645
 https://arxiv.org/abs/2612.00683
-https://arxiv.org/abs/2612.00796
+* https://arxiv.org/abs/2612.00796 # Integrability landscape of Motzkin spin chains, Wen-Ming Fan, Kun Hao, Yang-Yang Chen, Xiao-Hui Wang, Kun Zhang, Vladimir Korepin
 https://arxiv.org/abs/2612.00806
 https://arxiv.org/abs/2612.00807
 https://arxiv.org/abs/2612.00808
@@ -23,10 +23,10 @@ https://arxiv.org/abs/2612.00833
 https://arxiv.org/abs/2612.00956
 
 https://arxiv.org/abs/2612.01163
-https://arxiv.org/abs/2612.01208
+* https://arxiv.org/abs/2612.01208 # Quantics tensor trains with exchange symmetry: Ground states and dynamics of the hydrogen molecule, Qian-Can Chen, Yue Qiu, Ian P. McCulloch, Chia-Min Chung
 https://arxiv.org/abs/2612.01217
 https://arxiv.org/abs/2612.01428
-https://arxiv.org/abs/2612.01471
+* https://arxiv.org/abs/2612.01471 # Hybrid Remez-Chebyshev FFNN-VMC framework for adiabatic gauge potentials, Yichi Zhang, Xu Zhao, Xinbo Li, Haozhe Wang, Min Feng, Ruyue Guo, Ximo Wang
 https://arxiv.org/abs/2612.01498
 https://arxiv.org/abs/2612.01517
 https://arxiv.org/abs/2612.01582
