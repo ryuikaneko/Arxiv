@@ -1,36 +1,36 @@
 20261203
 
 https://arxiv.org/abs/2612.01498
-https://arxiv.org/abs/2612.02620
-https://arxiv.org/abs/2612.02819
+* https://arxiv.org/abs/2612.02620 # Frozen modes and instance-dependent lower bounds for Hamiltonian learning from Gibbs states, Tohid Farajollahpour
+* https://arxiv.org/abs/2612.02819 # Cluster truncated Wigner approximation for open quantum spin systems, Javad Vahedi, Martin Gaerttner
 https://arxiv.org/abs/2612.03297
 https://arxiv.org/abs/2612.03342
-https://arxiv.org/abs/2612.03405
-https://arxiv.org/abs/2612.03515
+* https://arxiv.org/abs/2612.03405 # First-Principles Strong-Field Large-Amplitude Real-Time Electron Dynamics, Shuo-Yi Hu, Bing Gu
+* https://arxiv.org/abs/2612.03515 # Large-scale Simulation of Fermionic Dynamics with Or-Represented Quantum Algebra, Lukas Broers, Seiji Yunoki
 https://arxiv.org/abs/2612.02550
 https://arxiv.org/abs/2612.02573
 https://arxiv.org/abs/2612.02585
 
 https://arxiv.org/abs/2612.02586
-https://arxiv.org/abs/2612.02605
+* https://arxiv.org/abs/2612.02605 # Probing the universality class of the three-dimensional Ising-Higgs multicritical point via a cluster kernel sampling algorithm, Omer Paz, Snir Gazit
 https://arxiv.org/abs/2612.02726
-https://arxiv.org/abs/2612.02778
-https://arxiv.org/abs/2612.02817
+* https://arxiv.org/abs/2612.02778 # Exact Lyapunov exponent for a one-dimensional Anderson model, S. Kh. Muminov, M. S. Bahovadinov, G. V. Shlyapnikov
+* https://arxiv.org/abs/2612.02817 # Microscopic Theory of Ultrafast Charge-Density-Wave Dynamics, Vishal K. Sharma, Yash Palan, Falko Pientka
 https://arxiv.org/abs/2612.02823
 https://arxiv.org/abs/2612.03008
 https://arxiv.org/abs/2612.03057
 https://arxiv.org/abs/2612.03063
-https://arxiv.org/abs/2612.03288
+* https://arxiv.org/abs/2612.03288 # Self-Binding and Chiral Pairing in Microwave-Shielded Fermionic Polar Molecules: Physics-Guided Neural Quantum States, Leonard Paul Bleiziffer, Lei Wang, Tao Shi
 
 https://arxiv.org/abs/2612.03288
 https://arxiv.org/abs/2612.03365
 https://arxiv.org/abs/2612.03536
-https://arxiv.org/abs/2612.03608
-https://arxiv.org/abs/2612.03731
+* https://arxiv.org/abs/2612.03608 # Polarization-Driven Crossover of Spin-Transfer Statistics in the Infinite-U Hubbard Chain, Catalin Pascu Moca, Ovidiu I. Patu, Balazs Dora
+* https://arxiv.org/abs/2612.03731 # Lattice-Assisted Ordering of Headless Heisenberg Spins into a BKT-like State on a Triangular Lattice, Kazuya Saito
 https://arxiv.org/abs/2612.03755
-https://arxiv.org/abs/2612.03874
-https://arxiv.org/abs/2612.03996
-https://arxiv.org/abs/2612.04345
+* https://arxiv.org/abs/2612.03874 # Diagrammatic quasi-Monte Carlo study of a one-dimensional strongly interacting Fermi gas at finite temperatures, Hiroyuki Tajima
+* https://arxiv.org/abs/2612.03996 # Differentiable Variational Projector Quantum Monte Carlo: Accurate Simulation of the Hubbard Model, Shao-Hang Shi, Cong Zhang, Xiaodong Wang, Shi-Xin Zhang, Zi-Xiang Li
+* https://arxiv.org/abs/2612.04345 # Flavor-incoherent Luttinger liquids from emergent paraparticles, Chinmay Giridhar, Vir B. Bulchandani
 
 https://journals.aps.org/pra/abstract/10.1103/m12k-stwm
 https://journals.aps.org/pra/abstract/10.1103/74yt-ymt5
