@@ -1,5 +1,43 @@
 20261203
 
+https://arxiv.org/abs/2612.02535
+https://arxiv.org/abs/2612.02612
+* https://arxiv.org/abs/2612.02613 # Nested resource theories of entanglement and fermionic non-gaussianity, N. Gigena, N. L. Diaz, Federico Petrovich, R. Rossignoli, M. Cerezo
+https://arxiv.org/abs/2612.02759
+https://arxiv.org/abs/2612.02830
+https://arxiv.org/abs/2612.02934
+https://arxiv.org/abs/2612.02966
+* https://arxiv.org/abs/2612.02970 # Driven Critical Dynamics of Localizable Entanglement in Measurement-Induced Phase Transitions, Wantao Wang, Jiaqiang Li, Youpeng Zhong, Liang-Jun Zhai, Shenggen Zheng
+https://arxiv.org/abs/2612.02989
+https://arxiv.org/abs/2612.02991
+
+* https://arxiv.org/abs/2612.02993 # Universal mechanism for entanglement phase transitions in the no-click limit, Shan-Zhong Li, Zhi Li
+https://arxiv.org/abs/2612.03014
+https://arxiv.org/abs/2612.03033
+https://arxiv.org/abs/2612.03170
+https://arxiv.org/abs/2612.03319
+https://arxiv.org/abs/2612.03372
+https://arxiv.org/abs/2612.03441
+* https://arxiv.org/abs/2612.03449 # Parallel quantum phase estimation for non-eigenstate input states, Ryosuke Kimura, Kosuke Mitarai
+https://arxiv.org/abs/2612.03554
+https://arxiv.org/abs/2612.03770
+
+https://arxiv.org/abs/2612.03799
+https://arxiv.org/abs/2612.03850
+https://arxiv.org/abs/2612.03902
+https://arxiv.org/abs/2612.04039
+https://arxiv.org/abs/2612.04346
+https://arxiv.org/abs/2611.31458
+https://arxiv.org/abs/2612.02567
+https://arxiv.org/abs/2612.02581
+https://arxiv.org/abs/2612.03193
+https://arxiv.org/abs/2612.03300
+
+https://arxiv.org/abs/2612.03446
+https://arxiv.org/abs/2612.03802
+https://arxiv.org/abs/2612.03820
+https://arxiv.org/abs/2612.03829
+
 https://arxiv.org/abs/2612.01498
 * https://arxiv.org/abs/2612.02620 # Frozen modes and instance-dependent lower bounds for Hamiltonian learning from Gibbs states, Tohid Farajollahpour
 * https://arxiv.org/abs/2612.02819 # Cluster truncated Wigner approximation for open quantum spin systems, Javad Vahedi, Martin Gaerttner
