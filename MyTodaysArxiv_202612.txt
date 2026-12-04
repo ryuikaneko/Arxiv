@@ -34,7 +34,7 @@ https://arxiv.org/abs/2612.02581
 * https://arxiv.org/abs/2612.03300 # Ancilla-free quantum simulation of string and matter dynamics in a (2+1)-dimensional Z2-Higgs gauge theory, Somnath Roy, Md. Osama Ali, Rahul Dhungel, Ritajit Majumdar, Joana Fraxanet Morales, Pedro Rivero, Rudranil Basu, Indrakshi Raychowdhury, Enrique Rico
 
 https://arxiv.org/abs/2612.03446
-https://arxiv.org/abs/2612.03802
+* https://arxiv.org/abs/2612.03802 # QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions, Yuya O. Nakagawa, Soichiro Nishio, Wataru Mizukami
 https://arxiv.org/abs/2612.03820
 https://arxiv.org/abs/2612.03829
 
