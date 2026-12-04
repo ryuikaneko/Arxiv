@@ -19,7 +19,7 @@ https://arxiv.org/abs/2612.03319
 https://arxiv.org/abs/2612.03372
 https://arxiv.org/abs/2612.03441
 * https://arxiv.org/abs/2612.03449 # Parallel quantum phase estimation for non-eigenstate input states, Ryosuke Kimura, Kosuke Mitarai
-https://arxiv.org/abs/2612.03554
+* https://arxiv.org/abs/2612.03554 # Exact and Efficient Quantum Circuits for Complex-Parameterized Fermionic Excitations, Moeko Harada, Haifeng Lang, Hiromichi Hayashi, Erik I. Tellgren, Takeshi Sato
 https://arxiv.org/abs/2612.03770
 
 https://arxiv.org/abs/2612.03799
