@@ -88,6 +88,11 @@ https://arxiv.org/abs/2612.05797
 
 * https://arxiv.org/abs/2612.06317 # Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator, Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han, Sangmo Cheon, Youngseok Kim, Moon Jip Park
 
+https://journals.aps.org/pra/abstract/10.1103/ny6t-42jr
+https://journals.aps.org/prl/abstract/10.1103/9vy6-cs4t
+https://journals.aps.org/prl/abstract/10.1103/8jyg-m72v
+https://journals.aps.org/prxquantum/abstract/10.1103/xwsl-cr4r
+https://journals.aps.org/prb/abstract/10.1103/4fzt-g74g
 https://journals.aps.org/prx/abstract/10.1103/q6gw-zk1k
 https://journals.aps.org/prb/abstract/10.1103/52s8-n486
 
