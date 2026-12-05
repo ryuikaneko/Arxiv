@@ -1,9 +1,9 @@
 20261204
 
-https://arxiv.org/abs/2612.04479
-https://arxiv.org/abs/2612.04505
+* https://arxiv.org/abs/2612.04479 # 3+1D SU(2) Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic, Raghav G. Jha, Jaber I. Taher, Bojko N. Bakalov, Alexander F. Kemper
+* https://arxiv.org/abs/2612.04505 # Quantum metrology with states adaptively driven out of equilibrium, Takanao Ishii, Hari Kumar Yadalam, Mark T. Mitchison, Masahito Ueda, Janet Anders, Jesus Rubio
 https://arxiv.org/abs/2612.04508
-https://arxiv.org/abs/2612.04514
+* https://arxiv.org/abs/2612.04514 # A digital twin of non-equilibrium flow in a strongly interacting Fermi gas, Andrew Jreissaty, Tommaso Bonaccorsi, Jannes Nys, Yaakov Yudkin, Michael Muehlematter, Simon Wili, Meng-Zi Huang, Juan Carrasquilla, Tilman Esslinger
 https://arxiv.org/abs/2612.04550
 https://arxiv.org/abs/2612.04638
 https://arxiv.org/abs/2612.04667
@@ -15,32 +15,32 @@ https://arxiv.org/abs/2612.04929
 https://arxiv.org/abs/2612.04963
 https://arxiv.org/abs/2612.05049
 https://arxiv.org/abs/2612.05136
-https://arxiv.org/abs/2612.05534
+* https://arxiv.org/abs/2612.05534 # A noise-robust implementation of time-reversal Krylov quantum diagonalization, Jesus Cobos, Adam Byrne, Joana Fraxanet, Nicola Mariella, Enrique Rico, Sergiy Zhuk
 https://arxiv.org/abs/2612.05619
 https://arxiv.org/abs/2612.05710
 https://arxiv.org/abs/2612.05814
 https://arxiv.org/abs/2612.05827
-https://arxiv.org/abs/2612.05901
+* https://arxiv.org/abs/2612.05901 # From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications, Chao Xu, Mingxin He, Yifei Wang, Yingfei Gu
 
 https://arxiv.org/abs/2612.05973
-https://arxiv.org/abs/2612.05978
+* https://arxiv.org/abs/2612.05978 # The Computational Complexity of Translation Invariant Quantum Systems, Gesa Duennweber, J. Ignacio Cirac, Georgios Styliaris, Rahul Trivedi
 https://arxiv.org/abs/2612.06039
 https://arxiv.org/abs/2612.06046
-https://arxiv.org/abs/2612.06071
+* https://arxiv.org/abs/2612.06071 # Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale, Amit Jamadagni, Eugene Dumitrescu
 https://arxiv.org/abs/2612.06097
 https://arxiv.org/abs/2612.06108
-https://arxiv.org/abs/2612.06180
-https://arxiv.org/abs/2612.06205
-https://arxiv.org/abs/2612.06245
+* https://arxiv.org/abs/2612.06180 # Exploiting system geometry and spatial Markovianity to simulate quantum circuits, Manuel S. Rudolph, Zoe Holmes
+* https://arxiv.org/abs/2612.06205 # Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons, Sridhar Prabhu, Saeed A. Khan, Mandar M. Sohoni, Ishaan Kannan, Xingrui Song, Mathieu Ouellet, Ryotatsu Yanagimoto, Saswata Roy, Alen Senanian, Jordan Cotler, Valla Fatemi, Peter L. McMahon
+* https://arxiv.org/abs/2612.06245 # Interpretability in Quantum Machine Learning, Michael Montgomery, Sonika Johri
 
-https://arxiv.org/abs/2612.06260
+* https://arxiv.org/abs/2612.06260 # Sampling from Pauli Representations of Quantum States, Michele Minervini, Josh Goldman, Mark M. Wilde, Zoe Holmes, Manuel S. Rudolph
 https://arxiv.org/abs/2612.06286
 https://arxiv.org/abs/2612.06288
-https://arxiv.org/abs/2612.06309
+* https://arxiv.org/abs/2612.06309 # Low-entanglement tensor-network reservoir computing with memory provided by width, Ryo Sakai, Kohei Suzuki
 https://arxiv.org/abs/2612.04756
 https://arxiv.org/abs/2612.04787
 https://arxiv.org/abs/2612.05267
-https://arxiv.org/abs/2612.06299
+* https://arxiv.org/abs/2612.06299 # A tensor is all you need: resolving quantum field theory to four loops and beyond, S Abel, M Spannowsky, S Williams
 
 https://arxiv.org/abs/2612.04440
 * https://arxiv.org/abs/2612.04476 # Spin-charge separation in 1d Momentum-Mixing Hatsugai-Kohmoto, Amir Ibrahim, Peizhi Mai, Philip W. Phillips
