@@ -3,28 +3,28 @@
 https://arxiv.org/abs/2612.04440
 * https://arxiv.org/abs/2612.04476 # Spin-charge separation in 1d Momentum-Mixing Hatsugai-Kohmoto, Amir Ibrahim, Peizhi Mai, Philip W. Phillips
 https://arxiv.org/abs/2612.04482
-https://arxiv.org/abs/2612.04486
-https://arxiv.org/abs/2612.04489
+* https://arxiv.org/abs/2612.04486 # Impurity Detection of Ground-State Phases in Two-Dimensional Quantum Magnets, Mostafa Ali, Ceren B. Dag
+* https://arxiv.org/abs/2612.04489 # Programmable Frustrated XY Magnets on a Superconducting Quantum Processor, Andreas Feuerpfeil, Johannes Motruk, Dmitry Abanin, Nikita Astrakhantsev
 https://arxiv.org/abs/2612.04502
 https://arxiv.org/abs/2612.04503
 https://arxiv.org/abs/2612.04511
-https://arxiv.org/abs/2612.04961
+* https://arxiv.org/abs/2612.04961 # Fast Exact Local-Quench Dynamics via Toeplitz Principal Minors, Minsu Park, Eun-Gook Moon
 https://arxiv.org/abs/2612.05072
 
 https://arxiv.org/abs/2612.05212
 https://arxiv.org/abs/2612.05291
-https://arxiv.org/abs/2612.05339
+* https://arxiv.org/abs/2612.05339 # Quantum Magic in the Thermodynamic Limit: Analytical Theory and Critical Singularities in Two Dimensions, M. A. Rajabpour
 https://arxiv.org/abs/2612.05343
 https://arxiv.org/abs/2612.05350
 https://arxiv.org/abs/2612.05597
-https://arxiv.org/abs/2612.05679
-https://arxiv.org/abs/2612.05785
+* https://arxiv.org/abs/2612.05679 # Neural Quantum States for Strongly Correlated Systems, Annabelle Bohrdt
+* https://arxiv.org/abs/2612.05785 # Beyond Pair Correlations: Compact and Interpretable Neural Wave Functions for Bose Fluids from Kolmogorov-Arnold Networks, Mykola Luhanko, Illia Lukin, Denys I. Bondar, Andrii G. Sotnikov
 https://arxiv.org/abs/2612.05883
 https://arxiv.org/abs/2612.05888
 
-https://arxiv.org/abs/2612.05902
-https://arxiv.org/abs/2612.05923
-https://arxiv.org/abs/2612.05974
+* https://arxiv.org/abs/2612.05902 # Edge Fluctuations in Quantum Spin Chains, Ziga Krajnik
+* https://arxiv.org/abs/2612.05923 # Spectral localizer versus winding marker in the disordered Su-Schrieffer-Heeger chain, Dunkan Martinez, Alexander Lopez, Rodrigo P. A. Lima, Pedro Orellana, Francisco Dominguez-Adame, Rudolf A. Roemer
+* https://arxiv.org/abs/2612.05974 # Coarsening of Emergent Chiral Order in a Frustrated Triangular-Lattice Magnet, Chance A. Woodson, Ali Rayat, Vinicius Yu Okubo, Kotaro Shimizu, Hae Yong Kim, Gia-Wei Chern
 https://arxiv.org/abs/2612.06019
 https://arxiv.org/abs/2612.06037
 https://arxiv.org/abs/2612.06051
@@ -34,17 +34,17 @@ https://arxiv.org/abs/2612.04400
 https://arxiv.org/abs/2612.04471
 
 https://arxiv.org/abs/2612.04492
-https://arxiv.org/abs/2612.04521
+* https://arxiv.org/abs/2612.04521 # Large scale variational preparation of MPS with optimal depth scaling in correlation length, Riccardo Cioli, David Aram Korbany
 https://arxiv.org/abs/2612.04660
 https://arxiv.org/abs/2612.04815
 https://arxiv.org/abs/2612.05375
-https://arxiv.org/abs/2612.05603
+* https://arxiv.org/abs/2612.05603 # Stabilizer tensor networks: advantages and limitations, Yuguo Shao, Zhenyu Chen, Yimin Lu, Song Cheng, Zi-Wen Liu
 https://arxiv.org/abs/2612.05713
 https://arxiv.org/abs/2612.05797
-https://arxiv.org/abs/2612.05813
-https://arxiv.org/abs/2612.06300
+* https://arxiv.org/abs/2612.05813 # Dipole Constraints on Dynamical Locality in Stark Fermion Chains, Cheng Shang, Donghoon Kim, Tomotaka Kuwahara
+* https://arxiv.org/abs/2612.06300 # Compressibility of randomized quantum measurement records reveals entanglement and criticality, Zahra Farahmand, Nicola Togni, Anna Dawid, Juan Carrasquilla
 
-https://arxiv.org/abs/2612.06317
+* https://arxiv.org/abs/2612.06317 # Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator, Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han, Sangmo Cheon, Youngseok Kim, Moon Jip Park
 
 https://journals.aps.org/prx/abstract/10.1103/q6gw-zk1k
 https://journals.aps.org/prb/abstract/10.1103/52s8-n486
