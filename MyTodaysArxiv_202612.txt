@@ -1,7 +1,7 @@
 20261204
 
 https://arxiv.org/abs/2612.04440
-https://arxiv.org/abs/2612.04476
+* https://arxiv.org/abs/2612.04476 # Spin-charge separation in 1d Momentum-Mixing Hatsugai-Kohmoto, Amir Ibrahim, Peizhi Mai, Philip W. Phillips
 https://arxiv.org/abs/2612.04482
 https://arxiv.org/abs/2612.04486
 https://arxiv.org/abs/2612.04489
