@@ -15,28 +15,28 @@ https://arxiv.org/abs/2612.06697
 https://arxiv.org/abs/2612.06750
 https://arxiv.org/abs/2612.06792
 https://arxiv.org/abs/2612.06822
-https://arxiv.org/abs/2612.06829
-https://arxiv.org/abs/2612.06833
-https://arxiv.org/abs/2612.06856
-https://arxiv.org/abs/2612.07099
-https://arxiv.org/abs/2612.07200
-https://arxiv.org/abs/2612.07215
+* https://arxiv.org/abs/2612.06829 # Auxiliary-Field Quantum Monte Carlo with Correlated Variational Trial Wave Functions: Symmetry Projection, Benchmarks, and Analysis, Zixiang Lu, Zhuboyan Guo, Zhi-Yu Xiao, Shiwei Zhang
+* https://arxiv.org/abs/2612.06833 # Robust Hyperuniform Scaling and Extensive Ground-State Degeneracy in Classical Dimer Models on Topologically Disordered Triangular Networks, Yufeng Yang, Duyu Chen
+* https://arxiv.org/abs/2612.06856 # Tensor network study of the thermal Hall effect in the kagome antiferromagnet, Yuma Nakanishi, Kota Ido, Satoshi Morita, Takahiro Misawa, Youhei Yamaji, Tsuyoshi Okubo
+* https://arxiv.org/abs/2612.07099 # Triangular lattice critical points from categorical data, Rui Peng, Zhijun Yin, Ling-Yan Hung, Anran Jin, Kaixin Ji
+* https://arxiv.org/abs/2612.07200 # Computational Assessment of the Polynomially Filtered Riemannian CG Method for Many-Body Localization, Konrad H. Boettger, Juergen Doelz, David J. Luitz
+* https://arxiv.org/abs/2612.07215 # Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model, Janik Kreit, Dominic Schuh, Lena Funcke
 
-https://arxiv.org/abs/2612.07243
+* https://arxiv.org/abs/2612.07243 # Dynamics of many-body scars in perturbed anyon systems, Florian Lange, Holger Fehske
 https://arxiv.org/abs/2612.07277
 https://arxiv.org/abs/2612.07438
 https://arxiv.org/abs/2612.07433
 https://arxiv.org/abs/2612.07458
 https://arxiv.org/abs/2612.07541
 https://arxiv.org/abs/2612.07572
-https://arxiv.org/abs/2612.07636
+* https://arxiv.org/abs/2612.07636 # Non-Hermitian phase transition and critical phenomena in the Z_N chain, Dongchang Liu, Murray Batchelor
 https://arxiv.org/abs/2612.07639
 https://arxiv.org/abs/2612.07656
 
-https://arxiv.org/abs/2612.07659
-https://arxiv.org/abs/2612.07724
+* https://arxiv.org/abs/2612.07659 # Tokenization Renormalization Group, Roberto Avalos, Tankut Can
+* https://arxiv.org/abs/2612.07724 # Domain Formation across a Para-Ferromagnetic Quantum Phase Transition, Giacomo Guarda, Elena Poli, Diego Andreoni, Killian Guerrero, Franco Dalfovo, Alessio Recati, Gabriele Ferrari, Alessandro Zenesini, Giacomo Lamporesi
 https://arxiv.org/abs/2612.07963
-https://arxiv.org/abs/2612.07965
+* https://arxiv.org/abs/2612.07965 # Neural-network-assisted Hamiltonian reconstruction from dynamical spin structure factors of cuprate ladders, Myron Theocharakis, Hannah Lange, Tizian Blatz, Annabelle Bohrdt
 https://arxiv.org/abs/2612.07973
 https://arxiv.org/abs/2612.07977
 https://arxiv.org/abs/2612.06409
@@ -44,8 +44,8 @@ https://arxiv.org/abs/2612.06428
 https://arxiv.org/abs/2612.07420
 https://arxiv.org/abs/2612.07486
 
-https://arxiv.org/abs/2612.07870
-https://arxiv.org/abs/2612.07905
+* https://arxiv.org/abs/2612.07870 # Holstein--Primakoff Dynamical Embedding for Finite-Temperature Response of Magnetic Quantum Materials, Ming Wen, Sohang Kundu
+* https://arxiv.org/abs/2612.07905 # Neural Quantum States for Scalar Lattice Field Theories, Daniel Knuettel, Christoph Lehner, Simon Pfahler, Tilo Wettig
 
 https://journals.aps.org/pre/abstract/10.1103/zt2v-6n19
 
