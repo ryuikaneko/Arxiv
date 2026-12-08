@@ -15,8 +15,8 @@ https://arxiv.org/abs/2612.07034
 https://arxiv.org/abs/2612.07095
 https://arxiv.org/abs/2612.07285
 https://arxiv.org/abs/2612.07303
-https://arxiv.org/abs/2612.07390
-https://arxiv.org/abs/2612.07403
+* https://arxiv.org/abs/2612.07390 # Topology suppresses but does not destroy quantum magic, Antonio M. Garcia-Garcia
+* https://arxiv.org/abs/2612.07403 # Inverse-free shift-invert imaginary-time evolution for excited-state preparation, Yu-Hao Chen, Renata Wong
 https://arxiv.org/abs/2612.07437
 https://arxiv.org/abs/2612.07454
 https://arxiv.org/abs/2612.07634
