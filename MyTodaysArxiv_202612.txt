@@ -1,3 +1,8 @@
+20261207
+
+https://journals.aps.org/pre/abstract/10.1103/zt2v-6n19
+
+
 20261204
 
 * https://arxiv.org/abs/2612.04479 # 3+1D SU(2) Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic, Raghav G. Jha, Jaber I. Taher, Bojko N. Bakalov, Alexander F. Kemper
