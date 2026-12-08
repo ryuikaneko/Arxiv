@@ -8,7 +8,7 @@ https://arxiv.org/abs/2612.06422
 https://arxiv.org/abs/2612.06510
 https://arxiv.org/abs/2612.06521
 https://arxiv.org/abs/2612.06643
-https://arxiv.org/abs/2612.06644
+* https://arxiv.org/abs/2612.06644 # Competing Glauber and KLS Dynamics in a Driven Antiferromagnetic Ising Model, R. A. Dumer, M. Godoy, J. F. F. Mendes
 https://arxiv.org/abs/2612.06655
 
 https://arxiv.org/abs/2612.06697
