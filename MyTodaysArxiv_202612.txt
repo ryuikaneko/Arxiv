@@ -46,7 +46,7 @@ https://arxiv.org/abs/2612.11410
 
 https://arxiv.org/abs/2612.08236
 https://arxiv.org/abs/2612.08257
-https://arxiv.org/abs/2612.09847
+* https://arxiv.org/abs/2612.09847 # Analytical Tensor RG studies for Nonlinear Sigma Model in Two Dimensions: First Steps, Giovanni Rizi, Slava Rychkov
 https://arxiv.org/abs/2612.10362
 https://arxiv.org/abs/2612.10503
 https://arxiv.org/abs/2612.10562
