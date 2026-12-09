@@ -1,23 +1,23 @@
 20261208
 
 https://arxiv.org/abs/2612.08083
-https://arxiv.org/abs/2612.08563
-https://arxiv.org/abs/2612.08627
+* https://arxiv.org/abs/2612.08563 # Disorder-enhanced localization lengths in non-Hermitian random lattices, E. T. Kokkinakis, K. G. Makris, E. N. Economou
+* https://arxiv.org/abs/2612.08627 # TensorMC: a Python library for tensor network calculations with Monte Carlo methods, Yantao Wu
 https://arxiv.org/abs/2612.08899
 https://arxiv.org/abs/2612.08954
 https://arxiv.org/abs/2612.08958
 https://arxiv.org/abs/2612.08966
 https://arxiv.org/abs/2612.09043
 https://arxiv.org/abs/2612.09144
-https://arxiv.org/abs/2612.09299
+* https://arxiv.org/abs/2612.09299 # Cavity-Induced Enhancement of Singlet Pairing in a One-Dimensional Extended Hubbard Model, Haoyuan Shi, Henry Margasak, Juan Jose Mendoza-Arenas
 
 https://arxiv.org/abs/2612.09304
-https://arxiv.org/abs/2612.09455
+* https://arxiv.org/abs/2612.09455 # Hidden Multicritical Scaling and Fast-to-Slow Quench Crossover in Antisymmetric Quantum Phase Transitions, Kaiyucan Cao, Jian Wang
 https://arxiv.org/abs/2612.09543
 https://arxiv.org/abs/2612.09609
 https://arxiv.org/abs/2612.09612
 https://arxiv.org/abs/2612.09632
-https://arxiv.org/abs/2612.09703
+* https://arxiv.org/abs/2612.09703 # Magnon topology in dice-lattice Kitaev magnets: Flat-band constraints and distinct transverse responses, Houlin Li, Zhongfu Hou, Qiang Luo
 https://arxiv.org/abs/2612.09984
 https://arxiv.org/abs/2612.09991
 https://arxiv.org/abs/2612.09994
@@ -25,11 +25,11 @@ https://arxiv.org/abs/2612.09994
 https://arxiv.org/abs/2612.10256
 https://arxiv.org/abs/2612.10388
 https://arxiv.org/abs/2612.10389
-https://arxiv.org/abs/2612.10392
+* https://arxiv.org/abs/2612.10392 # Loop-Trace Estimators for Multipoint Space-Time Correlations in Quantum Monte Carlo, Jiarui Zhao
 https://arxiv.org/abs/2612.10416
 https://arxiv.org/abs/2612.10427
 https://arxiv.org/abs/2612.10522
-https://arxiv.org/abs/2612.10596
+* https://arxiv.org/abs/2612.10596 # Direct spatiotemporal observation of spinons on a Rydberg quantum simulator, Tsz-Chun Tsui, Feng Chen, Xiaoyu Jiang, Wei Xu, Yuanjiang Tang, Kunhong Shen, Kunlun Dai, Zhaodong Huo, Zhigao Li, Xinhui Liang, Yangyang Liu, An Luo, Yanxing Luo, Haoran Qin, Jifa Sun, Zhiyong Tan, Wenping Wang, Xiaoling Wu, Guitian You, Xingyu Zhao, Entong Zhao, Yang Zou, Xiaobin Ma, Bing Yang, Chang-Yan Wang, Xue-Feng Zhang, Qi-Kun Xue, Dongyang Cao
 https://arxiv.org/abs/2612.10602
 https://arxiv.org/abs/2612.10762
 
@@ -39,9 +39,9 @@ https://arxiv.org/abs/2612.10871
 https://arxiv.org/abs/2612.10886
 https://arxiv.org/abs/2612.10938
 https://arxiv.org/abs/2612.10941
-https://arxiv.org/abs/2612.11031
+* https://arxiv.org/abs/2612.11031 # Neel and Mott transitions in the two-orbital Honeycomb Hubbard Model: role of Hund's coupling and next-nearest-neighbor hopping, Youssra Anene, Matteo Crispino, Luca de' Medici, Lorenzo Fratino
 https://arxiv.org/abs/2612.11246
-https://arxiv.org/abs/2612.11302
+* https://arxiv.org/abs/2612.11302 # Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution, Zhaochen Liu, Lu Zhang
 https://arxiv.org/abs/2612.11410
 
 https://arxiv.org/abs/2612.08236
