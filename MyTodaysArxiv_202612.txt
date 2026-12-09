@@ -1,13 +1,13 @@
 20261208
 
 https://arxiv.org/abs/2612.08212
-https://arxiv.org/abs/2612.08381
+* https://arxiv.org/abs/2612.08381 # Long-time variational quantum simulation, Andre J. Ferreira-Martins, Thiago O. Maciel, Renato M. S. Farias, Giancarlo Camilo, Allan Tosta, Tobias Haug, Leandro Aolita
 https://arxiv.org/abs/2612.08764
 https://arxiv.org/abs/2612.09313
 https://arxiv.org/abs/2612.09319
 https://arxiv.org/abs/2612.09431
-https://arxiv.org/abs/2612.09446
-https://arxiv.org/abs/2612.09779
+* https://arxiv.org/abs/2612.09446 # Gauge-Invariant Learning of Mixed Quantum States with Locally Purified Tensor Networks, Yuanwei Zhang, Pei Zeng, Jian-Feng Cai, Xiaoqun Zhang
+* https://arxiv.org/abs/2612.09779 # Strong Mpemba effect in quantum scrambling, Lei Pan
 https://arxiv.org/abs/2612.09815
 https://arxiv.org/abs/2612.10163
 
