@@ -1,5 +1,27 @@
 20261208
 
+https://arxiv.org/abs/2612.08212
+https://arxiv.org/abs/2612.08381
+https://arxiv.org/abs/2612.08764
+https://arxiv.org/abs/2612.09313
+https://arxiv.org/abs/2612.09319
+https://arxiv.org/abs/2612.09431
+https://arxiv.org/abs/2612.09446
+https://arxiv.org/abs/2612.09779
+https://arxiv.org/abs/2612.09815
+https://arxiv.org/abs/2612.10163
+
+https://arxiv.org/abs/2612.10212
+https://arxiv.org/abs/2612.10250
+https://arxiv.org/abs/2612.10585
+https://arxiv.org/abs/2612.10810
+https://arxiv.org/abs/2612.10889
+https://arxiv.org/abs/2612.11384
+https://arxiv.org/abs/2612.08193
+https://arxiv.org/abs/2612.09134
+https://arxiv.org/abs/2612.10528
+https://arxiv.org/abs/2612.11630
+
 https://arxiv.org/abs/2612.08472
 https://arxiv.org/abs/2612.09462
 https://arxiv.org/abs/2612.09622
@@ -16,9 +38,6 @@ https://journals.aps.org/prl/abstract/10.1103/n8y1-q4nw
 https://journals.aps.org/prl/abstract/10.1103/lgvp-ykht
 https://journals.aps.org/prx/abstract/10.1103/1l7s-s4x2
 https://journals.aps.org/prx/abstract/10.1103/byp8-29dg
-
-
-====
 
 
 20261207
