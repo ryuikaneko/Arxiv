@@ -3,44 +3,44 @@
 https://arxiv.org/abs/2612.11853
 https://arxiv.org/abs/2612.11882
 * https://arxiv.org/abs/2612.11901 # Cascade of topological Mott phases in quasiperiodic Hubbard chains, Miguel Goncalves, Pradip Kattel, Mariana Abreu, David A. Huse, Thierry Giamarchi, Sarang Gopalakrishnan, J. H. Pixley
-https://arxiv.org/abs/2612.11921
+* https://arxiv.org/abs/2612.11921 # Z2 Wigner crystal, Naoto Nakatsuji, M. Nabil Y. Lhachemi, Lei Chen, Valentin Crepel, Jennifer Cano
 https://arxiv.org/abs/2612.11951
 https://arxiv.org/abs/2612.11955
-https://arxiv.org/abs/2612.11975
-https://arxiv.org/abs/2612.11998
-https://arxiv.org/abs/2612.12049
+* https://arxiv.org/abs/2612.11975 # Entanglement evolution from bosonic crosscap states, Konstantinos Chalas, Pasquale Calabrese, Spyros Sotiriadis
+* https://arxiv.org/abs/2612.11998 # Critical States with Chiral Entanglement Spectra from Local Constraints, Hyun-Yong Lee, Naoki Kawashima
+* https://arxiv.org/abs/2612.12049 # Phase transitions in depth of deductive reasoning: The Sudoku problem on random graphs, Nil Fajas Descamps, Cedric Koller, Dario Sergo, O. Duranthon, Lenka Zdeborova
 https://arxiv.org/abs/2612.12117
 
 https://arxiv.org/abs/2612.12127
 https://arxiv.org/abs/2612.12157
-https://arxiv.org/abs/2612.12314
+* https://arxiv.org/abs/2612.12314 # Electric-field control of the Dirac spin liquid in spin-orbit-coupled triangular magnets, Yasir Iqbal
 https://arxiv.org/abs/2612.12522
 https://arxiv.org/abs/2612.12548
-https://arxiv.org/abs/2612.12593
+* https://arxiv.org/abs/2612.12593 # Transformer-based Autoregressive Solver for the Hubbard Model at Finite Temperatures, Hiranmay Das, Amal Medhi, Vijay B. Shenoy
 https://arxiv.org/abs/2612.13045
 https://arxiv.org/abs/2612.13267
 https://arxiv.org/abs/2612.13297
 https://arxiv.org/abs/2612.13316
 
 https://arxiv.org/abs/2612.13326
-https://arxiv.org/abs/2612.13419
-https://arxiv.org/abs/2612.13609
+* https://arxiv.org/abs/2612.13419 # Observation of lattice superfluidity in the 3D attractive fermionic Hubbard model, De-Zhi Zhu, Yan-Song Zhu, Yu-Feng Song, Yu-Xuan Wang, Hao-Nan Sun, Si-Yuan Chen, Chi Zhang, Dan-Jun Zhang, Bo-Xuan Wu, Zhi-Jie Fan, Yuan-Yao He, Qijin Chen, Youjin Deng, Xing-Can Yao, Yu-Ao Chen, Jian-Wei Pan
+* https://arxiv.org/abs/2612.13609 # Anomalous Low-Energy Thermal Transport in the 1/9 Magnetization Plateau of a Kagome Antiferromagnet, Suguru Hosoi, Andrew AbdelMalak, Jui-Lin Chin, Minseong Lee, Eun Sang Choi, Filip Ronning, Shota Suetsugu, Zhengyang Liao, Yuqian Zhao, Boqiang Li, Yuesheng Li, Tomoya Asaba, Yuji Matsuda
 https://arxiv.org/abs/2612.13681
 https://arxiv.org/abs/2612.11787
 https://arxiv.org/abs/2612.11787
-https://arxiv.org/abs/2612.11881
-https://arxiv.org/abs/2612.11887
+* https://arxiv.org/abs/2612.11881 # Provably efficient learning of dominant fluctuations in quantum many-body states, Nisarga Paul
+* https://arxiv.org/abs/2612.11887 # Linear interpolation of many-body quantum states needs a long-range quantum channel, Ryohei Kobayashi, Zhi Li, Beni Yoshida
 https://arxiv.org/abs/2612.11890
 https://arxiv.org/abs/2612.12021
 
-https://arxiv.org/abs/2612.12873
-https://arxiv.org/abs/2612.12874
-https://arxiv.org/abs/2612.13145
+* https://arxiv.org/abs/2612.12873 # Non-equilibrium dynamics in exactly solvable smooth Floquet-driven CFTs, Akihiro Miyata, Masahiro Nozaki, Yu-Xuan Zhang
+* https://arxiv.org/abs/2612.12874 # Entangled by Geometry: From Random Quantum Circuits to Random Tensor Networks, Taisei Matsuo, Masayuki Ohzeki
+* https://arxiv.org/abs/2612.13145 # Full conformal field theory of two-dimensional critical loop models, Gefei Cai, Jesper Lykke Jacobsen, Shengzhi Jin, Paul Roux, Hubert Saleur, Xin Sun, Baojun Wu, Zijie Zhuang
 https://arxiv.org/abs/2612.13343
-https://arxiv.org/abs/2612.13476
+* https://arxiv.org/abs/2612.13476 # Inhomogeneous XXZ spin-12 chain with the spontaneously broken Z_5 symmetry, Gleb A. Kotousov, Sergei L. Lukyanov, Ananda Roy
 https://arxiv.org/abs/2612.13507
-https://arxiv.org/abs/2612.13563
-https://arxiv.org/abs/2612.13693
+* https://arxiv.org/abs/2612.13563 # Fast and efficient algorithm for scalable atomic rearrangement using lightweight convolutional neural networks, Jingjie Zhou, Zihheng Liang, Bo Song
+* https://arxiv.org/abs/2612.13693 # Belief Propagation for Tensor Networks: A Free Energy Perspective, Joseph Tindall, Johnnie Gray, Siddhant Midha, Matthew T. Fishman, Michael P. Zaletel, Dmitry A. Abanin, Garnet Kin-Lic Chan, E. Miles Stoudenmire
 
 https://arxiv.org/abs/2612.13489
 https://arxiv.org/abs/2612.13690
