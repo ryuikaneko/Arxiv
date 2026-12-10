@@ -2,7 +2,7 @@
 
 https://arxiv.org/abs/2612.11980
 https://arxiv.org/abs/2612.12031
-https://arxiv.org/abs/2612.12097
+* https://arxiv.org/abs/2612.12097 # Quantum approximation of the hardcore partition function with Rydberg atoms, Tian Xia, Salil Bedkihal, James D. Whitfield, Mattias Fitzpatrick
 https://arxiv.org/abs/2612.12102
 https://arxiv.org/abs/2612.12110
 https://arxiv.org/abs/2612.12122
@@ -12,7 +12,7 @@ https://arxiv.org/abs/2612.12435
 https://arxiv.org/abs/2612.12492
 
 https://arxiv.org/abs/2612.12521
-https://arxiv.org/abs/2612.12736
+* https://arxiv.org/abs/2612.12736 # Nested Local Optimization of Tensor-Network Contraction Trees for Quantum Simulation, Chao Wang, Shao-Jun Dong, Yu-Chun Wu, Guo-Ping
 https://arxiv.org/abs/2612.12829
 https://arxiv.org/abs/2612.13133
 https://arxiv.org/abs/2612.13367
