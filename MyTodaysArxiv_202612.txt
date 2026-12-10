@@ -28,7 +28,7 @@ https://arxiv.org/abs/2612.11763
 https://arxiv.org/abs/2612.12047
 https://arxiv.org/abs/2612.12686
 https://arxiv.org/abs/2612.13100
-https://arxiv.org/abs/2612.13334
+* https://arxiv.org/abs/2612.13334 # Tensor network simulation of baryon structure in two-dimensional QCD, Sebastian Grieninger, Florian Hechenberger, Tommaso Rainaldi, Felix Ringer, Ismail Zahed
 
 https://arxiv.org/abs/2612.11853
 https://arxiv.org/abs/2612.11882
