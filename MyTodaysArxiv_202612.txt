@@ -2,7 +2,7 @@
 
 https://arxiv.org/abs/2612.11853
 https://arxiv.org/abs/2612.11882
-https://arxiv.org/abs/2612.11901
+* https://arxiv.org/abs/2612.11901 # Cascade of topological Mott phases in quasiperiodic Hubbard chains, Miguel Goncalves, Pradip Kattel, Mariana Abreu, David A. Huse, Thierry Giamarchi, Sarang Gopalakrishnan, J. H. Pixley
 https://arxiv.org/abs/2612.11921
 https://arxiv.org/abs/2612.11951
 https://arxiv.org/abs/2612.11955
