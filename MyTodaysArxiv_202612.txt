@@ -11,9 +11,9 @@ https://arxiv.org/abs/2612.14288
 https://arxiv.org/abs/2612.14666
 https://arxiv.org/abs/2612.14668
 
-https://arxiv.org/abs/2612.14696
+* https://arxiv.org/abs/2612.14696 # Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions, Qi Yang, Hong-Hao Tu, Youjin Deng, Philippe Corboz
 https://arxiv.org/abs/2612.14704
-https://arxiv.org/abs/2612.14789
+* https://arxiv.org/abs/2612.14789 # Ground state determination of quasiperiodic artificial spin ices, Ellie Weightman, Sam Coates
 * https://arxiv.org/abs/2612.14797 # Tunable Electron-Hole Asymmetry in a Bilayer Moire Wigner Crystal, Hongsik Shin, Inkyou Lee, Youngkuk Kim
 https://arxiv.org/abs/2612.14814
 * https://arxiv.org/abs/2612.14914 # Many-Body Ergodicity Breaking from Single-Particle Green's Function, Sarah Damerow, Lev Vidmar, Miroslav Hopjan
