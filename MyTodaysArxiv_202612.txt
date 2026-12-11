@@ -2,12 +2,12 @@
 
 https://arxiv.org/abs/2612.13704
 https://arxiv.org/abs/2612.13780
-https://arxiv.org/abs/2612.13823
+* https://arxiv.org/abs/2612.13823 # Microscopic Origin of Loop Currents in the Kagome Hubbard Model, Jun Wei Tan, C. Alexander Baum, Ching Hua Lee, Ronny Thomale, Lennart Klebl
 https://arxiv.org/abs/2612.13830
 https://arxiv.org/abs/2612.13837
-https://arxiv.org/abs/2612.13861
+* https://arxiv.org/abs/2612.13861 # Continuous Thermal Evolution from Reweighted Minimally Entangled Typical Thermal States, Rafael D. Soares, Alexander Wietek
 https://arxiv.org/abs/2612.14243
-https://arxiv.org/abs/2612.14288
+* https://arxiv.org/abs/2612.14288 # Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms, Tao Cheng, Wei-Jian Liang, Jian-Jian Miao, Wei-Qiang Chen
 * https://arxiv.org/abs/2612.14666 # Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice, Changhyeok Kim, Kyoung-Min Kim, Hee Chul Park
 https://arxiv.org/abs/2612.14668
 
