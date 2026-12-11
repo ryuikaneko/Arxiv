@@ -8,7 +8,7 @@ https://arxiv.org/abs/2612.13837
 https://arxiv.org/abs/2612.13861
 https://arxiv.org/abs/2612.14243
 https://arxiv.org/abs/2612.14288
-https://arxiv.org/abs/2612.14666
+* https://arxiv.org/abs/2612.14666 # Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice, Changhyeok Kim, Kyoung-Min Kim, Hee Chul Park
 https://arxiv.org/abs/2612.14668
 
 * https://arxiv.org/abs/2612.14696 # Resolving the Criticality of the Long-Range Antiferromagnetic Ising Chain by Finite-Size Scaling with Infinite Boundary Conditions, Qi Yang, Hong-Hao Tu, Youjin Deng, Philippe Corboz
