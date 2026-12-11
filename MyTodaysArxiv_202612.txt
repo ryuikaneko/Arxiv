@@ -1,15 +1,15 @@
 20261210
 
-https://arxiv.org/abs/2612.13799
+* https://arxiv.org/abs/2612.13799 # Accelerating research through human-AI collaboration: A case study in quantum foundations, Rafael Wagner, Elisabetta Girardi, Rudi B. P. Pietsch, John H. Selby, Jan Bulling, Lorenzo Catani, Carles Roch i Carceller, Tobias Haas, David Schmid, Gabriela Wojtowicz, Yile Ying, Roberto D. Baldijao, Vinicius Pretti Rossi, Pedro R. Dieguez, William F. Braasch Jr., Laurens Walleghem, Yujie Zhang, Kishor Bharti, Costantino Budroni, Mina Doosti, Emmanuel Zambrini Cruzeiro, Farid Shahandeh, David R. M. Arvidsson-Shukur, Barbara Amaral, Susana F. Huelga, Ulysse Chabaud, Ana Belen Sainz, Nicole Yunger Halpern, Martin B. Plenio
 https://arxiv.org/abs/2612.13839
 https://arxiv.org/abs/2612.13928
-https://arxiv.org/abs/2612.13997
+* https://arxiv.org/abs/2612.13997 # Scaling properties of measurement-induced phase transitions in one-dimensional free Majorana systems, Bo Fan, Igor Poboiko, Alexander D. Mirlin
 https://arxiv.org/abs/2612.14056
 https://arxiv.org/abs/2612.14086
 https://arxiv.org/abs/2612.14154
 https://arxiv.org/abs/2612.14171
 https://arxiv.org/abs/2612.14303
-https://arxiv.org/abs/2612.14324
+* https://arxiv.org/abs/2612.14324 # Trajectory-ensemble interpretation of doubled-state dynamics in monitored quantum circuits, Kengo Anzai, Yoshinao Okada, Hinata Yokoyama, Dina Syverud-Lindland, Yoshihito Kuno, Hiroaki Matsueda
 
 https://arxiv.org/abs/2612.14451
 https://arxiv.org/abs/2612.14679
