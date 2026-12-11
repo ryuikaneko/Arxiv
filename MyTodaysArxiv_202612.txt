@@ -23,12 +23,12 @@ https://arxiv.org/abs/2612.15154
 https://arxiv.org/abs/2612.15187
 
 https://arxiv.org/abs/2612.15298
-https://arxiv.org/abs/2612.15348
+* https://arxiv.org/abs/2612.15348 # Freezing and thermalization of quantum membrane states in dipolar Rydberg arrays, Matthew A. Krebs, Sayak Guha Roy, Chenxi Huang, Vaibhav Sharma, Qian Liang, Ethan Springhorn, Ruiyu Li, Mingsheng Tian, Tao Chen, Kaden R. A. Hazzard, Bryce Gadway
 https://arxiv.org/abs/2612.13803
 https://arxiv.org/abs/2612.13846
 https://arxiv.org/abs/2612.13927
 https://arxiv.org/abs/2612.15263
-https://arxiv.org/abs/2612.15446
+* https://arxiv.org/abs/2612.15446 # Classical algorithms for quantum many-body systems in equilibrium, Naixu Guo, Bin Cheng, Patrick Rebentrost, Feng Pan
 https://arxiv.org/abs/2612.15480
 https://arxiv.org/abs/2612.15488
 https://arxiv.org/abs/2612.13849
