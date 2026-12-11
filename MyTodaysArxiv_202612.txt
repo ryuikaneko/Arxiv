@@ -1,5 +1,25 @@
 20261210
 
+https://arxiv.org/abs/2612.13799
+https://arxiv.org/abs/2612.13839
+https://arxiv.org/abs/2612.13928
+https://arxiv.org/abs/2612.13997
+https://arxiv.org/abs/2612.14056
+https://arxiv.org/abs/2612.14086
+https://arxiv.org/abs/2612.14154
+https://arxiv.org/abs/2612.14171
+https://arxiv.org/abs/2612.14303
+https://arxiv.org/abs/2612.14324
+
+https://arxiv.org/abs/2612.14451
+https://arxiv.org/abs/2612.14679
+https://arxiv.org/abs/2612.14775
+https://arxiv.org/abs/2612.15220
+* https://arxiv.org/abs/2612.15253 # Simulating Quantum Dynamics with GPU-Accelerated Pauli Propagation Beyond Trotter, Matthew Hagan
+https://arxiv.org/abs/2612.15295
+https://arxiv.org/abs/2612.14439
+https://arxiv.org/abs/2612.14542
+
 https://arxiv.org/abs/2612.13704
 https://arxiv.org/abs/2612.13780
 * https://arxiv.org/abs/2612.13823 # Microscopic Origin of Loop Currents in the Kagome Hubbard Model, Jun Wei Tan, C. Alexander Baum, Ching Hua Lee, Ronny Thomale, Lennart Klebl
