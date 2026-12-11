@@ -17,10 +17,10 @@ https://arxiv.org/abs/2612.14789
 https://arxiv.org/abs/2612.14797
 https://arxiv.org/abs/2612.14814
 https://arxiv.org/abs/2612.14914
-https://arxiv.org/abs/2612.15105
+* https://arxiv.org/abs/2612.15105 # Fidelity susceptibility across the long-range Ising phase diagram from Foundation Neural Quantum States, Ahmedeo Shokry, Alessandro Santini, Guido Giachetti, Filippo Vicentini
 https://arxiv.org/abs/2612.15130
 https://arxiv.org/abs/2612.15154
-https://arxiv.org/abs/2612.15187
+* https://arxiv.org/abs/2612.15187 # Tunable Quantum Hyperuniformity in Stacked Quasiperiodic Chains, Masaru Hitomi
 
 https://arxiv.org/abs/2612.15298
 * https://arxiv.org/abs/2612.15348 # Freezing and thermalization of quantum membrane states in dipolar Rydberg arrays, Matthew A. Krebs, Sayak Guha Roy, Chenxi Huang, Vaibhav Sharma, Qian Liang, Ethan Springhorn, Ruiyu Li, Mingsheng Tian, Tao Chen, Kaden R. A. Hazzard, Bryce Gadway
