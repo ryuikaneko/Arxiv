@@ -1,3 +1,7 @@
+20261211
+
+
+
 20261210
 
 * https://arxiv.org/abs/2612.13799 # Accelerating research through human-AI collaboration: A case study in quantum foundations, Rafael Wagner, Elisabetta Girardi, Rudi B. P. Pietsch, John H. Selby, Jan Bulling, Lorenzo Catani, Carles Roch i Carceller, Tobias Haas, David Schmid, Gabriela Wojtowicz, Yile Ying, Roberto D. Baldijao, Vinicius Pretti Rossi, Pedro R. Dieguez, William F. Braasch Jr., Laurens Walleghem, Yujie Zhang, Kishor Bharti, Costantino Budroni, Mina Doosti, Emmanuel Zambrini Cruzeiro, Farid Shahandeh, David R. M. Arvidsson-Shukur, Barbara Amaral, Susana F. Huelga, Ulysse Chabaud, Ana Belen Sainz, Nicole Yunger Halpern, Martin B. Plenio
