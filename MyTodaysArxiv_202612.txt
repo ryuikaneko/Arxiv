@@ -1,5 +1,23 @@
 20261211
 
+https://arxiv.org/abs/2612.15679
+https://arxiv.org/abs/2612.15901
+https://arxiv.org/abs/2612.15922
+https://arxiv.org/abs/2612.15959
+https://arxiv.org/abs/2612.16049
+https://arxiv.org/abs/2612.16220
+https://arxiv.org/abs/2612.16497
+https://arxiv.org/abs/2612.16818
+https://arxiv.org/abs/2612.16862
+https://arxiv.org/abs/2612.16927
+
+https://arxiv.org/abs/2612.16944
+https://arxiv.org/abs/2612.17290
+https://arxiv.org/abs/2612.17325
+https://arxiv.org/abs/2612.05679
+https://arxiv.org/abs/2612.16889
+https://arxiv.org/abs/2612.17273
+
 * https://arxiv.org/abs/2612.15644 # Hexagonal Ground States of Spin-1/2 XXZ Pyrochlore Antiferromagnets: Implications for Cerium-based Dipolar-Octupolar Pyrochlores, Robin Schaefer, Imre Hagymasi, Rajiv R. P. Singh, Michel J. P. Gingras, Johannes Reuther
 https://arxiv.org/abs/2612.15673
 https://arxiv.org/abs/2612.15694
