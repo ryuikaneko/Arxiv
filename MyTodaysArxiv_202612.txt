@@ -1,9 +1,9 @@
 20261211
 
-https://arxiv.org/abs/2612.15644
+* https://arxiv.org/abs/2612.15644 # Hexagonal Ground States of Spin-1/2 XXZ Pyrochlore Antiferromagnets: Implications for Cerium-based Dipolar-Octupolar Pyrochlores, Robin Schaefer, Imre Hagymasi, Rajiv R. P. Singh, Michel J. P. Gingras, Johannes Reuther
 https://arxiv.org/abs/2612.15673
 https://arxiv.org/abs/2612.15694
-https://arxiv.org/abs/2612.15796
+* https://arxiv.org/abs/2612.15796 # Diffusive Hydrodynamics in Noisy Quantum Systems from Strong-to-Weak Spontaneous Symmetry Breaking: Approach from Microscopic Path Integral, Dani Asafov, Olexei I. Motrunich
 https://arxiv.org/abs/2612.15932
 https://arxiv.org/abs/2612.15960
 https://arxiv.org/abs/2612.16313
