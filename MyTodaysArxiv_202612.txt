@@ -1,26 +1,26 @@
 20261214
 
 https://arxiv.org/abs/2612.17533
-https://arxiv.org/abs/2612.17553
-https://arxiv.org/abs/2612.17674
+* https://arxiv.org/abs/2612.17553 # Non-Hermitian splash states: harnessing degenerate states as a global ultra-strong amplifier, Jun Wei Tan, Russell Yang, Han-Ze Li, Ching Hua Lee
+* https://arxiv.org/abs/2612.17674 # Phase diagram of the SU(4) bilinear-biquadratic Hida spin chain, Sylvain Capponi, Philippe Lecheminant, Keisuke Totsuka
 https://arxiv.org/abs/2612.17679
-https://arxiv.org/abs/2612.17767
+* https://arxiv.org/abs/2612.17767 # Electron-Phonon-Driven Orbital Magnetism on Haldane Models, Sebastiao dos A. Sousa-Junior, Rubem Mondaini, Thereza Paiva, Tatiana G. Rappoport, Tarik P. Cysne
 https://arxiv.org/abs/2612.17830
-https://arxiv.org/abs/2612.17972
+* https://arxiv.org/abs/2612.17972 # Universal Behavior of Transport Properties in Infinite-Layer Nickelates, Zeyu Kang, Yi-feng Yang
 https://arxiv.org/abs/2612.17992
 https://arxiv.org/abs/2612.18063
-https://arxiv.org/abs/2612.18298
+* https://arxiv.org/abs/2612.18298 # Data-Free Generative Sampling from Functional Renormalization Group, Kanta Masuki, Yuto Ashida
 
 https://arxiv.org/abs/2612.18504
 https://arxiv.org/abs/2612.18579
 https://arxiv.org/abs/2612.18650
 https://arxiv.org/abs/2612.18667
-https://arxiv.org/abs/2612.18673
+* https://arxiv.org/abs/2612.18673 # Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids, Mao Koike, T. Senthil, L. Shackleton
 https://arxiv.org/abs/2612.18676
-https://arxiv.org/abs/2612.18751
+* https://arxiv.org/abs/2612.18751 # MacMahon necklaces meet Motzkin spin chains, Adishree Srinivasan, Ritajit Kundu, Ajit C. Balram
 https://arxiv.org/abs/2612.18846
-https://arxiv.org/abs/2612.19028
-https://arxiv.org/abs/2612.15713
+* https://arxiv.org/abs/2612.19028 # Nonlinear Relaxation Clocks and the Mpemba Effect, Jonas Berx, Tan Van Vu, Carlos E. Fiore
+* https://arxiv.org/abs/2612.15713 # Observation of string breaking in a minimal 2+1D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer, K. Liegener, F. Kofler, G. Cataldi, F. Ellerbrock, K. Xu, L. Ebner, M. Knudsen, N. Ata, J. Schirk, N. Bruckmoser, A. Scoles, F. Wallner, J. Gruetzmacher, L. Huang, M. Zetzl, B. Lienhard, F. A. Roy, C. M. F. Schneider, J. C. Halimeh, S. Filipp
 
 https://arxiv.org/abs/2612.18439
 https://arxiv.org/abs/2612.18666
@@ -28,7 +28,7 @@ https://arxiv.org/abs/2612.18680
 https://arxiv.org/abs/2612.18706
 https://arxiv.org/abs/2612.18717
 https://arxiv.org/abs/2612.18718
-https://arxiv.org/abs/2612.19000
+* https://arxiv.org/abs/2612.19000 # Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes, Pavel Kos, Kristian Knakkergaard Nielsen
 
 
 20261211
