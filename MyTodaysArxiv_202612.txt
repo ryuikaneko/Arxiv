@@ -23,11 +23,11 @@ https://arxiv.org/abs/2612.18846
 * https://arxiv.org/abs/2612.15713 # Observation of string breaking in a minimal 2+1D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer, K. Liegener, F. Kofler, G. Cataldi, F. Ellerbrock, K. Xu, L. Ebner, M. Knudsen, N. Ata, J. Schirk, N. Bruckmoser, A. Scoles, F. Wallner, J. Gruetzmacher, L. Huang, M. Zetzl, B. Lienhard, F. A. Roy, C. M. F. Schneider, J. C. Halimeh, S. Filipp
 
 https://arxiv.org/abs/2612.18439
-https://arxiv.org/abs/2612.18666
+* https://arxiv.org/abs/2612.18666 # Symmetries of non-local magic in the XY spin chain, Sreemayee Aditya, Xhek Turkeshi, Pasquale Calabrese, Filiberto Ares
 https://arxiv.org/abs/2612.18680
 https://arxiv.org/abs/2612.18706
 https://arxiv.org/abs/2612.18717
-https://arxiv.org/abs/2612.18718
+* https://arxiv.org/abs/2612.18718 # Exact Entanglement Negativity in the Dirac CFT, Clay Cordova, Taeyeon Kim, Badis Labbedi
 * https://arxiv.org/abs/2612.19000 # Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes, Pavel Kos, Kristian Knakkergaard Nielsen
 
 
