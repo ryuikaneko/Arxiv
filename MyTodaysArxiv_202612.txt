@@ -14,9 +14,9 @@ https://arxiv.org/abs/2612.17727
 https://arxiv.org/abs/2612.17839
 https://arxiv.org/abs/2612.17988
 https://arxiv.org/abs/2612.18015
-https://arxiv.org/abs/2612.18105
+* https://arxiv.org/abs/2612.18105 # Dynamical freezing in static strongly interacting spin systems, Ling-Zhi Tang, Rui-Jie Chen, Qi Xie, Dan-Wei Zhang
 https://arxiv.org/abs/2612.18120
-https://arxiv.org/abs/2612.18565
+* https://arxiv.org/abs/2612.18565 # Interpretable machine learning of quantum dynamics reveals slow scars in driven Rydberg arrays, Paulin de Schoulepnikoff, Hendrik Poulsen Nautrup, Maksym Serbyn, Hans J. Briegel, Gorka Munoz-Gil
 https://arxiv.org/abs/2612.18669
 https://arxiv.org/abs/2612.18737
 https://arxiv.org/abs/2612.18740
@@ -24,7 +24,7 @@ https://arxiv.org/abs/2612.18831
 
 https://arxiv.org/abs/2612.18831
 https://arxiv.org/abs/2612.18989
-https://arxiv.org/abs/2612.15477
+* https://arxiv.org/abs/2612.15477 # An Intrinsically Active Ordered Phase on a Tree, Zac Tobias, Charles Stahl, Vedika Khemani
 https://arxiv.org/abs/2612.17855
 https://arxiv.org/abs/2612.18186
 https://arxiv.org/abs/2612.18834
