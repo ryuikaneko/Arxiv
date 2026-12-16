@@ -30,7 +30,7 @@ https://arxiv.org/abs/2612.21846
 https://arxiv.org/abs/2612.21872
 https://arxiv.org/abs/2612.21881
 https://arxiv.org/abs/2612.22082
-https://arxiv.org/abs/2612.22126
+* https://arxiv.org/abs/2612.22126 # Spin-orbit coupling and phonon-driven charge order in the Kane-Mele-Holstein model, Hongxing Liu, Tianxing Ma
 https://arxiv.org/abs/2612.22153
 
 https://arxiv.org/abs/2612.22555
