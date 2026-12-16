@@ -26,17 +26,17 @@ https://arxiv.org/abs/2612.20358
 * https://arxiv.org/abs/2612.20433 # MagicQ: a C++ library for studying quantum magic in pure and mixed many-body states, Han-Ze Li, Xianquan Yan, Yu-Jun Zhao, Yi-Rui Zhang, Shuo Liu, Ching Hua Lee, Jian-Xin Zhong
 https://arxiv.org/abs/2612.20522
 https://arxiv.org/abs/2612.20539
-https://arxiv.org/abs/2612.20553
+* https://arxiv.org/abs/2612.20553 # Nishimori-Calibrated Decoding Cascades for Topological Quantum Codes, Tao Chen, Youjin Deng, Fusheng Chen
 https://arxiv.org/abs/2612.20597
 https://arxiv.org/abs/2612.20617
-https://arxiv.org/abs/2612.20773
-https://arxiv.org/abs/2612.20822
+* https://arxiv.org/abs/2612.20773 # Exact non-Markovian open-quantum-system description of the Mpemba effect on a driven-dissipative bosonic system, Zahra Jalali-Mola, Saeid Asgarnezhad-Zorgabad
+* https://arxiv.org/abs/2612.20822 # Holographic Construction of Pure and Mixed Non-Invertible Cluster States, Jian-Hao Zhang, Zhen Bi, Yizhi You
 https://arxiv.org/abs/2612.20994
 
 https://arxiv.org/abs/2612.21018
 https://arxiv.org/abs/2612.21106
 https://arxiv.org/abs/2612.21188
-https://arxiv.org/abs/2612.21275
+* https://arxiv.org/abs/2612.21275 # Information geometry of density-matrix eigenspace dynamics, Kouji Kashiwa, Hidefumi Matsuda
 https://arxiv.org/abs/2612.21298
 https://arxiv.org/abs/2612.21357
 https://arxiv.org/abs/2612.21584
@@ -52,18 +52,18 @@ https://arxiv.org/abs/2612.22277
 https://arxiv.org/abs/2612.22373
 https://arxiv.org/abs/2612.22530
 https://arxiv.org/abs/2612.22611
-https://arxiv.org/abs/2612.22642
+*https://arxiv.org/abs/2612.22642 # From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing, Jakub Garwoła, Xiang Zou, Yuxuan Zhang, Dvira Segal
 https://arxiv.org/abs/2612.22827
 
 https://arxiv.org/abs/2612.22872
-https://arxiv.org/abs/2612.22958
-https://arxiv.org/abs/2612.19248
-https://arxiv.org/abs/2612.19261
-https://arxiv.org/abs/2612.19272
+* https://arxiv.org/abs/2612.22958 # Hilbert space staggering for model non-Hermitian operators, Priyanshi Bhasin, Bitan Roy
+* https://arxiv.org/abs/2612.19248 # Tensor Network Methods for Excited States: From Vibrations to Electrons, Brieuc Le Dé, Julian Stetzler, Madhumita Rano, Henrik R. Larsson
+* https://arxiv.org/abs/2612.19261 # Primitive Quantum Gates for Lattice Gauge Theories with Fermions, Luis Hidalgo, Edison M. Murairi, Henry Lamm, Erik J. Gustafson
+* https://arxiv.org/abs/2612.19272 # Ergodicity-breaking crossover in two dimensions driven by Rydberg blockade, Kohei Ohgane, Patrycja Łydżba, Lev Vidmar
 https://arxiv.org/abs/2612.19449
-https://arxiv.org/abs/2612.19469
+* https://arxiv.org/abs/2612.19469 # Unified Neural Ansatz for SU(2) Lattice Gauge Theory with Dynamical Fermions in 2+1 Dimensions, Thomas Spriggs, Simon Hands, Juan Carrasquilla, Eliska Greplova, Jannes Nys
 https://arxiv.org/abs/2612.19567
-https://arxiv.org/abs/2612.19847
+* https://arxiv.org/abs/2612.19847 # Rigorous lower bound on the Mott gap in the Hubbard model on arbitrary graphs, Tarun Grover
 https://arxiv.org/abs/2612.20052
 
 https://arxiv.org/abs/2612.20993
