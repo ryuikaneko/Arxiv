@@ -40,7 +40,7 @@ https://arxiv.org/abs/2612.22615
 https://arxiv.org/abs/2612.22635
 https://arxiv.org/abs/2612.22643
 https://arxiv.org/abs/2612.22678
-https://arxiv.org/abs/2612.22737
+* https://arxiv.org/abs/2612.22737 # Quantization Law for Magic Angles in Chiral Twisted Bilayer Graphene, Kangle Li, Zi-Ting Sun
 * https://arxiv.org/abs/2612.22956 # Spontaneous Symmetry Breaking on Quantum Impurities in Critical Heisenberg Magnets, Meng Cheng, Jiechao Feng, Wei Li, Ian Moult, Gordon Rogelberg, Bo Wang, Taige Wang
 https://arxiv.org/abs/2612.19089
 
