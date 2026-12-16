@@ -22,11 +22,11 @@ https://arxiv.org/abs/2612.21053
 https://arxiv.org/abs/2612.21177
 https://arxiv.org/abs/2612.21205
 
-https://arxiv.org/abs/2612.21652
+* https://arxiv.org/abs/2612.21652 # Quantum Monte Carlo calculation of critical temperature of flat-band superconductivity in the Lieb-lattice Hubbard model, Jicheol Kim, Dong-Hee Kim
 https://arxiv.org/abs/2612.21681
 https://arxiv.org/abs/2612.21730
 https://arxiv.org/abs/2612.21827
-https://arxiv.org/abs/2612.21846
+* https://arxiv.org/abs/2612.21846 # The Zhang-Rice Singlet in Cuprates, Fu-Chun Zhang, Kun Jiang
 https://arxiv.org/abs/2612.21872
 https://arxiv.org/abs/2612.21881
 https://arxiv.org/abs/2612.22082
