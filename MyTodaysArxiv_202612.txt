@@ -66,13 +66,13 @@ https://arxiv.org/abs/2612.19567
 * https://arxiv.org/abs/2612.19847 # Rigorous lower bound on the Mott gap in the Hubbard model on arbitrary graphs, Tarun Grover
 https://arxiv.org/abs/2612.20052
 
-https://arxiv.org/abs/2612.20993
-https://arxiv.org/abs/2612.21178
-https://arxiv.org/abs/2612.22328
-https://arxiv.org/abs/2612.22356
-https://arxiv.org/abs/2612.22390
+* https://arxiv.org/abs/2612.20993 # The pion decay constant in the two-flavor Schwinger model from matrix product states, João Barata, Andreas Jüttner, Joseph Moscoso, Enrique Rico
+* https://arxiv.org/abs/2612.21178 # 2+1D SU(2) Gauge Theory with Dynamical Matter via Intelligent Hardware-Efficient Quantum Computing, Paulo F. Bedaque, Juan Antonio Gil Fraile, Md Habib E Islam, Taku Izubuchi, Methun Kamruzzaman, Raza Sabbir Sufian, Kwangmin Yu
+* https://arxiv.org/abs/2612.22328 # Transfer-Matrix Calculus for the One-Dimensional Many-Body Schrödinger Equation in the Continuum, Qi Yang, Philippe Corboz
+* https://arxiv.org/abs/2612.22356 # Scalar and Spinor Realizations of Conformal Krylov Dynamics in AdS2, Mohsen Alishahiha, Souvik Banerjee
+* https://arxiv.org/abs/2612.22390 # Many-body magic and the non-Hermitian skin effect in Hatano-Nelson chains, Dongchang Liu, Hui Li, Murray Batchelor
 https://arxiv.org/abs/2612.22653
-https://arxiv.org/abs/2612.22950
+* https://arxiv.org/abs/2612.22950 # Non-Hermitian Percolation, Jun Wei Tan, Russell Yang, Ching Hua Lee
 
 https://journals.aps.org/prl/abstract/10.1103/1ylr-fvkn
 https://journals.aps.org/prl/abstract/10.1103/qyf6-n25z
