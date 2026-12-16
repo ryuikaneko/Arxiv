@@ -1,15 +1,15 @@
 20261215
 
-https://arxiv.org/abs/2612.19162
+* https://arxiv.org/abs/2612.19162 # Emptiness formation in the XXZ spin chain: a hydrodynamic solution, Charles Jordan, Alexander G. Abanov
 https://arxiv.org/abs/2612.19205
 https://arxiv.org/abs/2612.19441
 https://arxiv.org/abs/2612.19450
 https://arxiv.org/abs/2612.19461
-https://arxiv.org/abs/2612.19526
+* https://arxiv.org/abs/2612.19526 # Full diagonalization scheme for correlated quantum systems based on cluster-projected matrix product state with tree network, Hidehiro Saito, Chisa Hotta
 https://arxiv.org/abs/2612.19532
 https://arxiv.org/abs/2612.19638
 https://arxiv.org/abs/2612.19688
-https://arxiv.org/abs/2612.19904
+* https://arxiv.org/abs/2612.19904 # Continuous-time quantum Monte Carlo method for the transverse-field Ising model: algorithmic developments and benchmarks, Chun-Yang Wang, Qian Sun, Yuan-Yao He
 
 * https://arxiv.org/abs/2612.19961 # Duality between temporal and spatial scales in the quench dynamics of one-dimensional anisotropic XY model, Fei Wang, Guoying Liang, Zecheng Zhao, Bao-Ming Xu
 * https://arxiv.org/abs/2612.20042 # Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems, Luciano Loris Viteritti, Alessandro Sinibaldi, Riccardo Rende
