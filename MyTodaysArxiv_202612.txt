@@ -2,16 +2,16 @@
 
 https://arxiv.org/abs/2612.19191
 https://arxiv.org/abs/2612.19244
-https://arxiv.org/abs/2612.19258
+* https://arxiv.org/abs/2612.19258 # Finite-size corrections to the quantum approximate optimization algorithm on arbitrary order spin glasses, Abid Khan, Sami Boulebnane, Jeffrey Larson, Ruslan Shaydulin
 https://arxiv.org/abs/2612.19359
 https://arxiv.org/abs/2612.19372
 https://arxiv.org/abs/2612.19382
-https://arxiv.org/abs/2612.19465
+* https://arxiv.org/abs/2612.19465 # Prediction of Trotter Errors in Long-Time Molecular Hamiltonian Simulation via Spectral Analysis, Jack Morgan, Shamminuj Aktar, Abhijith Jayakumar, Stephan Eidenbenz
 https://arxiv.org/abs/2612.19602
 https://arxiv.org/abs/2612.19632
 https://arxiv.org/abs/2612.19634
 
-https://arxiv.org/abs/2612.19687
+* https://arxiv.org/abs/2612.19687 # Spatiotemporal dynamics and chiral wavefront of local out-of-time-ordered correlators in discrete-time quantum walks, Kaiyuan Cao, Jian Wang
 https://arxiv.org/abs/2612.19991
 https://arxiv.org/abs/2612.20011
 https://arxiv.org/abs/2612.20026
@@ -22,8 +22,8 @@ https://arxiv.org/abs/2612.20255
 https://arxiv.org/abs/2612.20269
 https://arxiv.org/abs/2612.20358
 
-https://arxiv.org/abs/2612.20382
-https://arxiv.org/abs/2612.20433
+* https://arxiv.org/abs/2612.20382 # Exponential gaps and adaptivity--magic tradeoffs in distinguishing magic-free states, Guoding Liu, Jonas Helsen, Ludovico Lami
+* https://arxiv.org/abs/2612.20433 # MagicQ: a C++ library for studying quantum magic in pure and mixed many-body states, Han-Ze Li, Xianquan Yan, Yu-Jun Zhao, Yi-Rui Zhang, Shuo Liu, Ching Hua Lee, Jian-Xin Zhong
 https://arxiv.org/abs/2612.20522
 https://arxiv.org/abs/2612.20539
 https://arxiv.org/abs/2612.20553
