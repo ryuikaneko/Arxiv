@@ -11,7 +11,7 @@ https://arxiv.org/abs/2612.19638
 https://arxiv.org/abs/2612.19688
 https://arxiv.org/abs/2612.19904
 
-https://arxiv.org/abs/2612.19961
+* https://arxiv.org/abs/2612.19961 # Duality between temporal and spatial scales in the quench dynamics of one-dimensional anisotropic XY model, Fei Wang, Guoying Liang, Zecheng Zhao, Bao-Ming Xu
 * https://arxiv.org/abs/2612.20042 # Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems, Luciano Loris Viteritti, Alessandro Sinibaldi, Riccardo Rende
 https://arxiv.org/abs/2612.20421
 https://arxiv.org/abs/2612.20488
