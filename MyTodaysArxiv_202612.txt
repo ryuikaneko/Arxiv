@@ -49,14 +49,14 @@ https://arxiv.org/abs/2612.20392
 https://arxiv.org/abs/2612.20820
 https://arxiv.org/abs/2612.21074
 https://arxiv.org/abs/2612.21121
-https://arxiv.org/abs/2612.21194
+* https://arxiv.org/abs/2612.21194 # Hamiltonian-Aware Layout Optimization for 2D-to-1D DMRG Mappings, Jonnathan Pineda-Jiménez, Antonello Scardicchio, Mario Collura
 https://arxiv.org/abs/2612.21251
 https://arxiv.org/abs/2612.22150
 https://arxiv.org/abs/2612.22445
 https://arxiv.org/abs/2612.22474
 
 https://arxiv.org/abs/2612.22518
-https://arxiv.org/abs/2612.22757
+* https://arxiv.org/abs/2612.22757 # Two-interval von Neumann mutual information in the XX chain via Pfaffian resummation, Kenya Tasuki
 
 https://arxiv.org/abs/2612.19191
 https://arxiv.org/abs/2612.19244
