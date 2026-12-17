@@ -7,12 +7,12 @@ https://arxiv.org/abs/2612.25680
 
 20261216
 
-https://arxiv.org/abs/2612.23129
-https://arxiv.org/abs/2612.23143
-https://arxiv.org/abs/2612.23148
-https://arxiv.org/abs/2612.23177
+* https://arxiv.org/abs/2612.23129 # Tripartite entanglement for two-dimensional gapless fermions, Hui Yang, Girgis Falstin, Zhehao Dai
+* https://arxiv.org/abs/2612.23143 # Delineating the intermediate phase in the J1-J2 triangular-lattice antiferromagnet with easy-plane anisotropy, Zachary Touma, Zhengbang Zhou, Yong Baek Kim
+* https://arxiv.org/abs/2612.23148 # Hund's coupling in SU(N)×SU(M) Hubbard models at Van Hove filling: parquet and truncated-unity renormalization group, Hannes Braun, Michael M. Scherer, Laura Classen
+* https://arxiv.org/abs/2612.23177 # Semiclassical thermal phase diagram of interacting Wigner molecules, Patrick Xue, Rokas Veitas, Francisco Machado, Ahmed Khalifa, Shubhayu Chatterjee
 https://arxiv.org/abs/2612.23253
-https://arxiv.org/abs/2612.23302
+* https://arxiv.org/abs/2612.23302 # Pressure disentangles the magnetic crossover and 120-K transport anomaly in the bilayer nickelate La3Ni2O7, Rustem Khasanov, Lauro B. Braz, Maksim S. Plekhanov, Izabela Biało, Vahid Sazgari, Igor Plokhikh, Thomas J. Hicken, Mario Baumgartner, Daniel D. Rivera, Luis G. G. V. Dias da Silva, Hubertus Luetkens, Dariusz J. Gawryluk, Zurab Guguchia, Ilya M. Eremin
 https://arxiv.org/abs/2612.23322
 https://arxiv.org/abs/2612.23377
 https://arxiv.org/abs/2612.23419
