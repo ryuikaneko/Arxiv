@@ -132,6 +132,8 @@ https://arxiv.org/abs/2612.20052
 https://arxiv.org/abs/2612.22653
 * https://arxiv.org/abs/2612.22950 # Non-Hermitian Percolation, Jun Wei Tan, Russell Yang, Ching Hua Lee
 
+https://journals.aps.org/prb/abstract/10.1103/7wf1-7v5b
+https://journals.aps.org/prb/abstract/10.1103/6jd7-8zlr
 https://journals.aps.org/prl/abstract/10.1103/1ylr-fvkn
 https://journals.aps.org/prl/abstract/10.1103/qyf6-n25z
 https://journals.aps.org/prl/abstract/10.1103/q94d-rf67
