@@ -16,10 +16,10 @@ https://arxiv.org/abs/2612.23253
 https://arxiv.org/abs/2612.23322
 https://arxiv.org/abs/2612.23377
 https://arxiv.org/abs/2612.23419
-https://arxiv.org/abs/2612.23434
+* https://arxiv.org/abs/2612.23434 # Marginal all the way down to equilibrium: full replica symmetry breaking among excited metastable states in the landscape of the Sherrington-Kirkpatrick spin glass, Tiziana De Chirico, Luca Leuzzi
 
-https://arxiv.org/abs/2612.23445
-https://arxiv.org/abs/2612.23527
+* https://arxiv.org/abs/2612.23445 # Vortex fractionalization in altermagnetic superconductors, M. Franz
+* https://arxiv.org/abs/2612.23527 # Néel order at strong coupling in the half-filled Hubbard model, Ansh Mishra, Aryan Senthilkumar
 https://arxiv.org/abs/2612.23543
 https://arxiv.org/abs/2612.23550
 https://arxiv.org/abs/2612.23730
