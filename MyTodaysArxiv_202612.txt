@@ -21,9 +21,9 @@ https://arxiv.org/abs/2612.23419
 * https://arxiv.org/abs/2612.23445 # Vortex fractionalization in altermagnetic superconductors, M. Franz
 * https://arxiv.org/abs/2612.23527 # Néel order at strong coupling in the half-filled Hubbard model, Ansh Mishra, Aryan Senthilkumar
 * https://arxiv.org/abs/2612.23543 # Exact O(U2) N-dependence of the square-lattice SU(N) Hubbard model at fixed per-flavour density, Jung-Shen Kao
-https://arxiv.org/abs/2612.23550
+* https://arxiv.org/abs/2612.23550 # Machine-learning-assisted inverse design of domain-wall trajectories in an ultracold gas, M. Pourzand, O. Farion, J.M. McGuirk
 https://arxiv.org/abs/2612.23730
-https://arxiv.org/abs/2612.24014
+* https://arxiv.org/abs/2612.24014 # Universality and decay at an interacting exceptional point, Balázs Dóra, Cătălin Paşcu Moca
 https://arxiv.org/abs/2612.24015
 https://arxiv.org/abs/2612.24064
 https://arxiv.org/abs/2612.24068
