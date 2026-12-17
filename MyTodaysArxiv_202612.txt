@@ -7,6 +7,50 @@ https://arxiv.org/abs/2612.25680
 
 20261216
 
+https://arxiv.org/abs/2612.23129
+https://arxiv.org/abs/2612.23143
+https://arxiv.org/abs/2612.23148
+https://arxiv.org/abs/2612.23177
+https://arxiv.org/abs/2612.23253
+https://arxiv.org/abs/2612.23302
+https://arxiv.org/abs/2612.23322
+https://arxiv.org/abs/2612.23377
+https://arxiv.org/abs/2612.23419
+https://arxiv.org/abs/2612.23434
+
+https://arxiv.org/abs/2612.23445
+https://arxiv.org/abs/2612.23527
+https://arxiv.org/abs/2612.23543
+https://arxiv.org/abs/2612.23550
+https://arxiv.org/abs/2612.23730
+https://arxiv.org/abs/2612.24014
+https://arxiv.org/abs/2612.24015
+https://arxiv.org/abs/2612.24064
+https://arxiv.org/abs/2612.24068
+https://arxiv.org/abs/2612.24205
+
+https://arxiv.org/abs/2612.24240
+https://arxiv.org/abs/2612.24337
+https://arxiv.org/abs/2612.24341
+https://arxiv.org/abs/2612.24396
+https://arxiv.org/abs/2612.24417
+https://arxiv.org/abs/2612.24484
+https://arxiv.org/abs/2612.24582
+https://arxiv.org/abs/2612.24658
+https://arxiv.org/abs/2612.24724
+https://arxiv.org/abs/2612.24734
+
+https://arxiv.org/abs/2612.24783
+https://arxiv.org/abs/2612.24853
+https://arxiv.org/abs/2612.24942
+https://arxiv.org/abs/2612.23354
+https://arxiv.org/abs/2612.23518
+https://arxiv.org/abs/2612.23539
+https://arxiv.org/abs/2612.23548
+https://arxiv.org/abs/2612.24490
+https://arxiv.org/abs/2612.24516
+https://arxiv.org/abs/2612.24550
+
 * https://arxiv.org/abs/2612.23165 # Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry, Oleksandr Kyriienko
 * https://arxiv.org/abs/2612.23226 # Forecasting Local Quantum Dynamics with Quantum Simulators, Ruojing Peng, Andrew Zhao, Lachlan P. Lindoy, Michael T. Solomon, Eliott Rosenberg, Joonho Lee
 https://arxiv.org/abs/2612.23230
