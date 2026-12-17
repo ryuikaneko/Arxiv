@@ -20,7 +20,7 @@ https://arxiv.org/abs/2612.23419
 
 * https://arxiv.org/abs/2612.23445 # Vortex fractionalization in altermagnetic superconductors, M. Franz
 * https://arxiv.org/abs/2612.23527 # Néel order at strong coupling in the half-filled Hubbard model, Ansh Mishra, Aryan Senthilkumar
-https://arxiv.org/abs/2612.23543
+* https://arxiv.org/abs/2612.23543 # Exact O(U2) N-dependence of the square-lattice SU(N) Hubbard model at fixed per-flavour density, Jung-Shen Kao
 https://arxiv.org/abs/2612.23550
 https://arxiv.org/abs/2612.23730
 https://arxiv.org/abs/2612.24014
