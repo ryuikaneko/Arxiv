@@ -25,7 +25,7 @@ https://arxiv.org/abs/2612.23419
 https://arxiv.org/abs/2612.23730
 * https://arxiv.org/abs/2612.24014 # Universality and decay at an interacting exceptional point, Balázs Dóra, Cătălin Paşcu Moca
 https://arxiv.org/abs/2612.24015
-https://arxiv.org/abs/2612.24064
+* https://arxiv.org/abs/2612.24064 # (Quasi-)Long-Range Order in a Nonequilibrium XY Model with Conserved Noise, Raphaël Maire, Yuta Kuroda
 https://arxiv.org/abs/2612.24068
 https://arxiv.org/abs/2612.24205
 
