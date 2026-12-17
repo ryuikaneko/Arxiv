@@ -1,3 +1,18 @@
+20261217
+
+https://arxiv.org/abs/2612.26708
+https://arxiv.org/abs/2612.25680
+* https://arxiv.org/abs/2612.27138 # Integrability of the Floquet-PXP model, Thomas M. Edge, Katja Klobas
+
+
+20261216
+
+https://journals.aps.org/prxquantum/abstract/10.1103/wj7x-kwdg
+https://journals.aps.org/prresearch/abstract/10.1103/4cgp-n2kh
+https://journals.aps.org/prd/abstract/10.1103/2lmc-nb3w
+https://journals.aps.org/prl/abstract/10.1103/9x8h-h3hp
+
+
 20261215
 
 * https://arxiv.org/abs/2612.19162 # Emptiness formation in the XXZ spin chain: a hydrodynamic solution, Charles Jordan, Alexander G. Abanov
