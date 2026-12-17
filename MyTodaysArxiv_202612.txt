@@ -26,26 +26,26 @@ https://arxiv.org/abs/2612.23730
 * https://arxiv.org/abs/2612.24014 # Universality and decay at an interacting exceptional point, Balázs Dóra, Cătălin Paşcu Moca
 https://arxiv.org/abs/2612.24015
 * https://arxiv.org/abs/2612.24064 # (Quasi-)Long-Range Order in a Nonequilibrium XY Model with Conserved Noise, Raphaël Maire, Yuta Kuroda
-https://arxiv.org/abs/2612.24068
+* https://arxiv.org/abs/2612.24068 # Nonperturbative Scaling Theory of Anderson Localization in Two-Dimensional Symplectic Systems, Shi-Hao Bi, Bo Fu, Shun-Qing Shen
 https://arxiv.org/abs/2612.24205
 
 https://arxiv.org/abs/2612.24240
 https://arxiv.org/abs/2612.24337
-https://arxiv.org/abs/2612.24341
+* https://arxiv.org/abs/2612.24341 # Critical temperature of the inverse-square Ising chain from an exact high-temperature series, Marco Picco, M. A. Rajabpour
 https://arxiv.org/abs/2612.24396
 https://arxiv.org/abs/2612.24417
-https://arxiv.org/abs/2612.24484
+* https://arxiv.org/abs/2612.24484 # Learning Fermi surfaces from quasiparticle interference with conditional generative diffusion models, Greta Lupi, Kasper Vesala, Anouar Moustaj, Ziying Wang, Somesh C. Ganguli, Adolfo O. Fumega, Peter Liljeroth, Jose L. Lado
 https://arxiv.org/abs/2612.24582
 https://arxiv.org/abs/2612.24658
 https://arxiv.org/abs/2612.24724
-https://arxiv.org/abs/2612.24734
+* https://arxiv.org/abs/2612.24734 # Entanglement and quantum synchronization in chiral antiferromagnets, M. Wanic, W. Rudziński, C. Jasiukiewicz, A. Ernst, Z. Toklikishvili, X. Wang, J. Berakdar, M. Trybus, L. Chotorlishvili
 
-https://arxiv.org/abs/2612.24783
-https://arxiv.org/abs/2612.24853
-https://arxiv.org/abs/2612.24942
+* https://arxiv.org/abs/2612.24783 # Same lattice constants, different bilayer: chemical and physical pressure in La2LnNi2O7 films, Po-Shen Hsin
+* https://arxiv.org/abs/2612.24853 # How recurrent networks learn from many patterns: a forward-backward dynamical mean-field theory, Mauricio Diaz-Ortiz Jr, Christian Keup, Pietro Rotondo, Alessandro Ingrosso
+* https://arxiv.org/abs/2612.24942 # The Kagome Heisenberg Antiferromagnet May Be a Gapped Spin Liquid: Evidence from Memory-Efficient Parallelized Tensor-Network Calculations, Arpit Arora, Paavai Pari, Addison D. S. Richards, Paul Springer, Daniel Lowell, Prineha Narang, Brucek Khailany, Taylor L. Patti
 https://arxiv.org/abs/2612.23354
 https://arxiv.org/abs/2612.23518
-https://arxiv.org/abs/2612.23539
+* https://arxiv.org/abs/2612.23539 # Accurate and scalable simulation of quantum many-body dynamics by pooling across time, Yi-Ran Xue, Chenan Wei, Yuxuan Zhang, Baigeng Wang, Rui Wang
 https://arxiv.org/abs/2612.23548
 https://arxiv.org/abs/2612.24490
 https://arxiv.org/abs/2612.24516
