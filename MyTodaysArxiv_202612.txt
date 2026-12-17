@@ -7,29 +7,29 @@ https://arxiv.org/abs/2612.25680
 
 20261216
 
-https://arxiv.org/abs/2612.23165
-https://arxiv.org/abs/2612.23226
+* https://arxiv.org/abs/2612.23165 # Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry, Oleksandr Kyriienko
+* https://arxiv.org/abs/2612.23226 # Forecasting Local Quantum Dynamics with Quantum Simulators, Ruojing Peng, Andrew Zhao, Lachlan P. Lindoy, Michael T. Solomon, Eliott Rosenberg, Joonho Lee
 https://arxiv.org/abs/2612.23230
 https://arxiv.org/abs/2612.23260
 https://arxiv.org/abs/2612.23328
-https://arxiv.org/abs/2612.23359
-https://arxiv.org/abs/2612.23385
-https://arxiv.org/abs/2612.23522
-https://arxiv.org/abs/2612.23537
+* https://arxiv.org/abs/2612.23359 # Bond waists: excising obfuscated identity blocks from peaked circuits by two-sided matrix-product-operator absorption, Alexey Galda, Bob Wold
+* https://arxiv.org/abs/2612.23385 # An autoformalization of Haar measure tools in quantum information using Lean, Melody Lee, Yanting Teng
+* https://arxiv.org/abs/2612.23522 # MPS Compressed Majorana Propagation, Hirmay Sandesara, Benjamin Decker, Christian B. Mendl
+* https://arxiv.org/abs/2612.23537 # Subspace Enrichment for Distributed-Memory Real-Space Parallel DMRG, Matthew Blomquist, Gregor Daiß, Alec Dektor, Elijah Pelofske, Philip Fackler, William Godoy, Abhijith Jayakumar, Katherine Klymko, Neil Mehta, Pedro Valero-Lara, Patrick Diehl, Ermal Rrapaj
 https://arxiv.org/abs/2612.23557
 
 https://arxiv.org/abs/2612.23575
-https://arxiv.org/abs/2612.24254
+* https://arxiv.org/abs/2612.24254 # Quantum Chaos as a Probe of Operator Spectra, Jesse Mumford, Robert J. Lewis-Swan
 https://arxiv.org/abs/2612.24467
 https://arxiv.org/abs/2612.24548
-https://arxiv.org/abs/2612.24567
+* https://arxiv.org/abs/2612.24567 # Near-term quantum computing using photons: boson sampling and emerging paradigms, Alexander Makarovskiy, Daniel J. Brod, Ulysse Chabaud, Ernesto F. Galvão, Raúl García-Patrón, Léo Monbroussou, Samo Novák, Changhun Oh, Nicolás Quesada, Fabio Sciarrino, Nicolò Spagnolo, Hugo Thomas, Ian Walmsley, Alex E. Jones, William R. Clements
 https://arxiv.org/abs/2612.24747
 https://arxiv.org/abs/2612.24748
 https://arxiv.org/abs/2612.24948
 https://arxiv.org/abs/2612.24949
-https://arxiv.org/abs/2612.25068
+* https://arxiv.org/abs/2612.25068 # Classical simulation of quantum scrambling experiments, Mateo Cárdenes Wuttig, Michelle Ding, Scott Aaronson, Jack Dunham, Antonio Mezzacapo, Elica Kyoseva, Hanfeng Gu, Arpit Arora, Taylor L. Patti, Matthew Coudron, Glen Evenbly, Joseph Tindall
 
-https://arxiv.org/abs/2612.25091
+* https://arxiv.org/abs/2612.25091 # Non-equilibrium quantum thermometry driven by classical stochastic noise and coherence control, Taysa M. Mendonça, Diogo L. Barreto, Diogo O. Soares-Pinto, Lucas C. Céleri
 https://arxiv.org/abs/2612.25094
 https://arxiv.org/abs/2612.25104
 https://arxiv.org/abs/2612.25138
@@ -38,9 +38,9 @@ https://arxiv.org/abs/2612.22968
 https://arxiv.org/abs/2612.24375
 https://arxiv.org/abs/2612.24394
 https://arxiv.org/abs/2612.25080
-https://arxiv.org/abs/2612.25118
+* https://arxiv.org/abs/2612.25118 # Krylov Complexity of Wilson Loops: From Scalar Fields to Yang-Mills Theory, Tomer Hadad
 
-https://arxiv.org/abs/2612.25126
+* https://arxiv.org/abs/2612.25126 # Bulk Strong Zero Modes at Infinite-Randomness Criticality, Saurav Kantha, Cecile Monthus, Nicolas Laflorencie
 
 https://journals.aps.org/prxquantum/abstract/10.1103/wj7x-kwdg
 https://journals.aps.org/prresearch/abstract/10.1103/4cgp-n2kh
