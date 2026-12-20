@@ -14,9 +14,9 @@ https://arxiv.org/abs/2612.28854
 https://arxiv.org/abs/2612.28871
 https://arxiv.org/abs/2612.28990
 * https://arxiv.org/abs/2612.29085 # ProcessTensors.jl: An ITensor-native framework for non-Markovian open quantum dynamics, Gauthameshwar S., John F. Kam, Aaron Sander, Dario Poletti, Kavan Modi
-https://arxiv.org/abs/2612.29320
+* https://arxiv.org/abs/2612.29320 # Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors, Baptiste Hoyau, Alexander McDonald, Benjamin Levitan, Alexandre Blais
 https://arxiv.org/abs/2612.29332
-https://arxiv.org/abs/2612.28672
+* https://arxiv.org/abs/2612.28672 # Simulating (3+1)D SU(2) Hamiltonian lattice gauge theory with a topological θ-term, Giovanni Cataldi, Emil Otis Rosanowski, Pietro Silvi, Lena Funcke
 https://arxiv.org/abs/2612.29381
 https://arxiv.org/abs/2612.29425
 https://arxiv.org/abs/2206.08342
