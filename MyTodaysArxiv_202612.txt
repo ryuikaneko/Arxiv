@@ -3,35 +3,35 @@
 https://arxiv.org/abs/2612.27341
 https://arxiv.org/abs/2612.27349
 * https://arxiv.org/abs/2612.27353 # Disorder-induced altermagnetism in quantum paramagnets, Urban F. P. Seifert, Matthias Vojta
-https://arxiv.org/abs/2612.27373
-https://arxiv.org/abs/2612.27410
+* https://arxiv.org/abs/2612.27373 # Criticality and magnetic excitations in the three-dimensional cubic-block Heisenberg model, Lijia Zheng, Han-Qing Wu, Dao-Xin Yao
+* https://arxiv.org/abs/2612.27410 # Deconfined quantum critical points on the fuzzy sphere: absence of symmetric fixed points in the SO(5) nonlinear sigma model with Wess-Zumino-Witten term, Lidia Stocker, Emilie Huffman, Johannes S. Hofmann
 https://arxiv.org/abs/2612.27444
 https://arxiv.org/abs/2612.27487
 https://arxiv.org/abs/2612.27622
-https://arxiv.org/abs/2612.27815
+* https://arxiv.org/abs/2612.27815 # Universal microscopic picture of Mpemba effects based on microstate comparisons, Naruo Ohga, Hisao Hayakawa, Sosuke Ito
 https://arxiv.org/abs/2612.27912
 
 https://arxiv.org/abs/2612.27921
-https://arxiv.org/abs/2612.27931
+* https://arxiv.org/abs/2612.27931 # Toward the thermodynamic limit with twist-conditioned neural network backflow, Kieran Loehr, Bryan K. Clark
 https://arxiv.org/abs/2612.28161
-https://arxiv.org/abs/2612.28553
+* https://arxiv.org/abs/2612.28553 # Precision Projection Quantum Monte Carlo for Finite Molecules and Low-Dimensional Materials, Fabian Hildenbrand, Thomas C. Luu, Ulf-G. Meißner
 https://arxiv.org/abs/2612.28811
 https://arxiv.org/abs/2612.28850
 https://arxiv.org/abs/2612.29192
-https://arxiv.org/abs/2612.29195
+* https://arxiv.org/abs/2612.29195 # Anomalous Coarsening Driven by Spin-Liquid Memory in Kagome Spin Ice, Zhijie Fan, Gia-Wei Chern
 https://arxiv.org/abs/2612.29201
 https://arxiv.org/abs/2612.29228
 
 https://arxiv.org/abs/2612.29250
-https://arxiv.org/abs/2612.29354
+* https://arxiv.org/abs/2612.29354 # Search for a gapped ℤ2 spin liquid at the stripe-to-spiral transition of the triangular-lattice J1-J2 Heisenberg antiferromagnet, Philipp Schmoll, Jan Naumann, Roberto Losada, Jens Eisert, Yasir Iqbal
 https://arxiv.org/abs/2612.29406
 https://arxiv.org/abs/2612.29417
 https://arxiv.org/abs/2612.27377
 https://arxiv.org/abs/2612.27384
 https://arxiv.org/abs/2612.28487
 https://arxiv.org/abs/2612.28782
-https://arxiv.org/abs/2612.28837
-https://arxiv.org/abs/2612.28873
+* https://arxiv.org/abs/2612.28837 # Statistical mechanics of quantum resources in doped Clifford matchgate circuits, Emanuele Tirrito, Guglielmo Lami, Alessio Paviglianiti, Xhek Turkeshi
+* https://arxiv.org/abs/2612.28873 # Density-enhanced entanglement protection in the strongly anharmonic continuously monitored Bose-Hubbard model, Gonzalo Martín-Vázquez
 
 https://arxiv.org/abs/2612.28959
 https://arxiv.org/abs/2612.28991
