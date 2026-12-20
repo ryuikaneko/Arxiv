@@ -9,45 +9,44 @@ https://journals.aps.org/prl/abstract/10.1103/bf13-2gwv
 
 20261217
 
-https://arxiv.org/abs/2612.25270
+* https://arxiv.org/abs/2612.25270 # Calibrating Rydberg atom quantum simulator from many-body dynamics using diffusion transformer, Tianyi Yan, Feng-Yuan Kuang, Weibin Li
 https://arxiv.org/abs/2612.25307
 https://arxiv.org/abs/2612.25309
-https://arxiv.org/abs/2612.25337
+* https://arxiv.org/abs/2612.25337 # Long-range column order and spectral quasi-degeneracy in the quantum compass model, Kirill Shtengel
 https://arxiv.org/abs/2612.25407
 https://arxiv.org/abs/2612.25580
 https://arxiv.org/abs/2612.25703
 https://arxiv.org/abs/2612.25708
 https://arxiv.org/abs/2612.25896
-https://arxiv.org/abs/2612.25856
+* https://arxiv.org/abs/2612.25856 # Finite temperature phase diagram of the transverse-field J1-J2 Ising model on a triangular lattice, Shuntaro Otake, Chisa Hotta
 
 https://arxiv.org/abs/2612.25930
 https://arxiv.org/abs/2612.26027
 https://arxiv.org/abs/2612.26482
 https://arxiv.org/abs/2612.26517
-https://arxiv.org/abs/2612.26804
+* https://arxiv.org/abs/2612.26804 # Towards accurate simulation of large strongly correlated finite quantum systems, Jan-Philip Joost, Erik Schroedter, Michael Bonitz
 https://arxiv.org/abs/2612.26828
-https://arxiv.org/abs/2612.26837
+* https://arxiv.org/abs/2612.26837 # Wigner crystallization of the three-dimensional electron gas from neural quantum states, Gabriel Pescia, Sam Azadi, Max Geier, Timothy Zaklama, Yu-Sheng Li, Liang Fu
 https://arxiv.org/abs/2612.26848
-https://arxiv.org/abs/2612.26948
-https://arxiv.org/abs/2612.27090
+* https://arxiv.org/abs/2612.26948 # Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates, Fabian Döschl, Francesco Conoscenti, Hannah Lange, Juan Carrasquilla, Ashvin Vishwanath, Clemens Kuhlenkamp, Annabelle Bohrdt
+* https://arxiv.org/abs/2612.27090 # Bulk superconducting gap and pair-breaking excitation in bilayer nickelates, Abhi Suthar, Matías Bejas, Vignesh Sundaramurthy, Jiaxin Yan, Feiyu Li, Congcong Le, Andreas P. Schnyder, Xianxin Wu, Pascal Reiss, Junjie Zhang, Bernhard Keimer, Andrés Greco, Matthias Hepting
 
 https://arxiv.org/abs/2612.27094
 https://arxiv.org/abs/2612.27123
-https://arxiv.org/abs/2612.27165
+* https://arxiv.org/abs/2612.27165 # Spin coherent eigenstates in anisotropic Heisenberg models, Felix Gerken, Thore Posske
 https://arxiv.org/abs/2612.27172
-https://arxiv.org/abs/2612.27230
-https://arxiv.org/abs/2209.05464
-https://arxiv.org/abs/2612.25299
+* https://arxiv.org/abs/2612.27230 # Pairing in models of high-Tc superconductivity governed by an emergent resonance, Tizian Blatz, Pit Bermes, Hannah Lange, Ulrich Schollwöck, Fabian Grusdt, Annabelle Bohrdt
+* https://arxiv.org/abs/2209.05464 # Understanding the Behavior of Belief Propagation, Christian Knoll
+* https://arxiv.org/abs/2612.25299 # Observing many-body dynamics of a 3+1D lattice gauge theory on a quantum computer, Umberto Borla, Naïm E. Mackel, Kaidi Xu, Sheng-Hsuan Lin, Kevin Hémery, Henrik Dreyer, Enrico Rinaldi, Jad C. Halimeh
 https://arxiv.org/abs/2612.25322
-https://arxiv.org/abs/2612.25328
-https://arxiv.org/abs/2612.25366
+* https://arxiv.org/abs/2612.25328 # Harnessing Thermalization for Quantum-Enhanced Sensing with Many-Body Scars, Xiaoshui Lin, Jiahao Yan, Chong Zu, Chuanwei Zhang
+* https://arxiv.org/abs/2612.25366 # Spectral Decomposition of the Clifford-Weingarten Calculus with Applications to Many-Body Physics, Beatrice Magni, Xhek Turkeshi
 
-https://arxiv.org/abs/2612.25422
+* https://arxiv.org/abs/2612.25422 # Topology in the Floquet Quantum Ising Channel, Sanket Chirame, Aditi Mitra, Abhinav Prem
 https://arxiv.org/abs/2612.25489
-https://arxiv.org/abs/2612.25526
+* https://arxiv.org/abs/2612.25526 # Kibble-Zurek-like defect scaling at a weak first-order transition on a Rydberg quantum simulator, Ammar Ali, C.-C. Joseph Wang, Mao Lin, Amit Jamadagni, Arnab Banerjee, Phillip C. Lotshaw
 https://arxiv.org/abs/2612.25600
-https://arxiv.org/abs/2612.26716
-https://arxiv.org/abs/2512.18724
+* https://arxiv.org/abs/2612.26716 # Metrological Characterization of Strong-to-Weak Spontaneous Symmetry Breaking, Chang Liu, Wen Wei Ho
 
 https://arxiv.org/abs/2612.26708
 https://arxiv.org/abs/2612.25680
