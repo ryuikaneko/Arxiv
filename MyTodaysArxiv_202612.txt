@@ -33,10 +33,10 @@ https://arxiv.org/abs/2612.28782
 * https://arxiv.org/abs/2612.28837 # Statistical mechanics of quantum resources in doped Clifford matchgate circuits, Emanuele Tirrito, Guglielmo Lami, Alessio Paviglianiti, Xhek Turkeshi
 * https://arxiv.org/abs/2612.28873 # Density-enhanced entanglement protection in the strongly anharmonic continuously monitored Bose-Hubbard model, Gonzalo Martín-Vázquez
 
-https://arxiv.org/abs/2612.28959
+* https://arxiv.org/abs/2612.28959 # Charge-Conserving Full Eigenstate Thermalization Hypothesis, Ning Sun
 https://arxiv.org/abs/2612.28991
-https://arxiv.org/abs/2612.29058
-https://arxiv.org/abs/2612.29234
+* https://arxiv.org/abs/2612.29058 # Coherent-core simulation of interacting fermionic dynamics, Pablo Bermejo, M. Cerezo
+* https://arxiv.org/abs/2612.29234 # The Page curve in a random pure Gaussian model, Erik Aurell, Hong-Li Zeng
 https://arxiv.org/abs/2612.29315
 https://arxiv.org/abs/2612.29316
 https://arxiv.org/abs/2612.29331
