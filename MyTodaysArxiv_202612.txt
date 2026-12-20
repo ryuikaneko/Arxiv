@@ -9,6 +9,26 @@ https://journals.aps.org/prl/abstract/10.1103/bf13-2gwv
 
 20261217
 
+https://arxiv.org/abs/2612.25171
+https://arxiv.org/abs/2612.25315
+https://arxiv.org/abs/2612.26070
+https://arxiv.org/abs/2612.26142
+https://arxiv.org/abs/2612.26233
+https://arxiv.org/abs/2612.26613
+https://arxiv.org/abs/2612.26673
+https://arxiv.org/abs/2612.26683
+https://arxiv.org/abs/2612.26794
+https://arxiv.org/abs/2612.26842
+
+https://arxiv.org/abs/2612.26973
+https://arxiv.org/abs/2612.27102
+https://arxiv.org/abs/2612.27185
+https://arxiv.org/abs/2612.27193
+https://arxiv.org/abs/2612.25302
+https://arxiv.org/abs/2612.26128
+https://arxiv.org/abs/2612.26374
+https://arxiv.org/abs/2612.26592
+
 * https://arxiv.org/abs/2612.25270 # Calibrating Rydberg atom quantum simulator from many-body dynamics using diffusion transformer, Tianyi Yan, Feng-Yuan Kuang, Weibin Li
 https://arxiv.org/abs/2612.25307
 https://arxiv.org/abs/2612.25309
