@@ -2,7 +2,7 @@
 
 https://arxiv.org/abs/2612.27341
 https://arxiv.org/abs/2612.27349
-https://arxiv.org/abs/2612.27353
+* https://arxiv.org/abs/2612.27353 # Disorder-induced altermagnetism in quantum paramagnets, Urban F. P. Seifert, Matthias Vojta
 https://arxiv.org/abs/2612.27373
 https://arxiv.org/abs/2612.27410
 https://arxiv.org/abs/2612.27444
