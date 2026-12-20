@@ -1,8 +1,8 @@
 20261218
 
 https://arxiv.org/abs/2612.27300
-https://arxiv.org/abs/2612.27382
-https://arxiv.org/abs/2612.27588
+* https://arxiv.org/abs/2612.27382 # Absence of Fermionic Strong-to-Weak Symmetry Breaking under Finite Dephasing, Zhou-Quan Wan, Shao-Kai Jian
+* https://arxiv.org/abs/2612.27588 # Hilbert space fragmentation from compatibility of local eigenstates, Vitor M. Pereira, Rodrigo F. Saliba, Raphael C. Drumond
 https://arxiv.org/abs/2612.27779
 https://arxiv.org/abs/2612.27864
 https://arxiv.org/abs/2612.28246
@@ -13,7 +13,7 @@ https://arxiv.org/abs/2612.28854
 
 https://arxiv.org/abs/2612.28871
 https://arxiv.org/abs/2612.28990
-https://arxiv.org/abs/2612.29085
+* https://arxiv.org/abs/2612.29085 # ProcessTensors.jl: An ITensor-native framework for non-Markovian open quantum dynamics, Gauthameshwar S., John F. Kam, Aaron Sander, Dario Poletti, Kavan Modi
 https://arxiv.org/abs/2612.29320
 https://arxiv.org/abs/2612.29332
 https://arxiv.org/abs/2612.28672
