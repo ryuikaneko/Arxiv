@@ -22,7 +22,7 @@ https://arxiv.org/abs/2612.26842
 
 https://arxiv.org/abs/2612.26973
 https://arxiv.org/abs/2612.27102
-https://arxiv.org/abs/2612.27185
+* https://arxiv.org/abs/2612.27185 # Fermion network entanglement and its Gaussian solution, William Witczak-Krempa
 https://arxiv.org/abs/2612.27193
 https://arxiv.org/abs/2612.25302
 https://arxiv.org/abs/2612.26128
