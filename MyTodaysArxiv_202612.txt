@@ -38,11 +38,11 @@ https://arxiv.org/abs/2612.28991
 * https://arxiv.org/abs/2612.29058 # Coherent-core simulation of interacting fermionic dynamics, Pablo Bermejo, M. Cerezo
 * https://arxiv.org/abs/2612.29234 # The Page curve in a random pure Gaussian model, Erik Aurell, Hong-Li Zeng
 https://arxiv.org/abs/2612.29315
-https://arxiv.org/abs/2612.29316
+* https://arxiv.org/abs/2612.29316 # Optimal learning of quantum spin chains at any temperature, Leeseok Kim, Luis Pedro García-Pintos
 https://arxiv.org/abs/2612.29331
 https://arxiv.org/abs/2612.29365
 https://arxiv.org/abs/2612.29371
-https://arxiv.org/abs/2612.29433
+* https://arxiv.org/abs/2612.29433 # Imaging spin-glass formation one flip at a time, David Atri Schuller, Giulia Z. Socolof, Deven P. Bowman, Rin Kuroda, Surya Ganguli, Sarang Gopalakrishnan, Jonathan Keeling, Brendan P. Marsh, Benjamin L. Lev
 
 https://arxiv.org/abs/2612.29436
 
