@@ -24,8 +24,8 @@ https://arxiv.org/abs/2612.26973
 https://arxiv.org/abs/2612.27102
 * https://arxiv.org/abs/2612.27185 # Fermion network entanglement and its Gaussian solution, William Witczak-Krempa
 https://arxiv.org/abs/2612.27193
-https://arxiv.org/abs/2612.25302
-https://arxiv.org/abs/2612.26128
+* https://arxiv.org/abs/2612.25302 # Systematic Uncertainties in Real-Time Lattice Simulations of Continuum Gauge Theories, Anthony N. Ciavarella, Sebastian Grieninger, Christian W. Bauer
+* https://arxiv.org/abs/2612.26128 # Tripartite junction law for the boundary dimension of PEPS, Kang Wang, Zhehao Dai
 https://arxiv.org/abs/2612.26374
 https://arxiv.org/abs/2612.26592
 
