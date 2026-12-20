@@ -13,7 +13,7 @@ https://arxiv.org/abs/2612.25171
 https://arxiv.org/abs/2612.25315
 https://arxiv.org/abs/2612.26070
 https://arxiv.org/abs/2612.26142
-https://arxiv.org/abs/2612.26233
+* https://arxiv.org/abs/2612.26233 # QoolQit: a Python library for algorithm development in the Rydberg analog model, Alessandro Santini, Stefano Grava, Francesco Ferrulli, Vittorio Vitale
 https://arxiv.org/abs/2612.26613
 https://arxiv.org/abs/2612.26673
 https://arxiv.org/abs/2612.26683
