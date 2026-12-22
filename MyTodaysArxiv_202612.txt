@@ -54,7 +54,6 @@ https://arxiv.org/abs/2612.31319
 https://arxiv.org/abs/2612.31320
 https://arxiv.org/abs/2612.31330
 https://arxiv.org/abs/2612.29250
-https://arxiv.org/abs/2612.29354
 
 * https://arxiv.org/abs/2612.29506 # Codimension-one defects from Abelian condensation in 3+1D ℤ2 gauge theory, Dan Sehayek, Yabo Li, Nathanan Tantivasadakarn
 https://arxiv.org/abs/2612.29516
