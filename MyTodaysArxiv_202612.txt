@@ -52,7 +52,7 @@ https://arxiv.org/abs/2612.31219
 
 https://arxiv.org/abs/2612.31319
 https://arxiv.org/abs/2612.31320
-https://arxiv.org/abs/2612.31330
+* https://arxiv.org/abs/2612.31330 # Computational complexity of sample-based quantum diagonalization, Joel Rajakumar, Su-un Lee, Riccardo Molteni, Leo Zhou, Javier Robledo-Moreno, Kunal Sharma, Will Kirby, Abhinav Deshpande
 https://arxiv.org/abs/2612.29250
 
 * https://arxiv.org/abs/2612.29506 # Codimension-one defects from Abelian condensation in 3+1D ℤ2 gauge theory, Dan Sehayek, Yabo Li, Nathanan Tantivasadakarn
