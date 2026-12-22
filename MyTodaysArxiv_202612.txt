@@ -6,8 +6,8 @@ https://journals.aps.org/prmaterials/abstract/10.1103/9wmy-9vbl
 
 20261221
 
-https://arxiv.org/abs/2612.29507
-https://arxiv.org/abs/2612.29525
+* https://arxiv.org/abs/2612.29507 # Stabilizer Rényi entropies for approximate state preparation cost, Edoardo Alessandroni, Annarita Scocco, Tobias Haug
+* https://arxiv.org/abs/2612.29525 # Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers, Ha Cong Nguyen, Maxime Médevielle, Francesco Arzani
 https://arxiv.org/abs/2612.29527
 https://arxiv.org/abs/2612.29531
 https://arxiv.org/abs/2612.29586
