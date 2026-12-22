@@ -39,7 +39,7 @@ https://arxiv.org/abs/2612.30662
 https://arxiv.org/abs/2612.30755
 https://arxiv.org/abs/2612.30780
 
-https://arxiv.org/abs/2612.30843
+* https://arxiv.org/abs/2612.30843 # Practical Quantum Error Correction Decoding with Neutral-Atom Loss, Ryan Liu, Zachary Mann, Lucas Tecot, Muzhou Ma, Cho-Jui Hsieh, Hsin-Yuan Huang, Aditya Bhardwaj
 https://arxiv.org/abs/2612.30850
 https://arxiv.org/abs/2612.30957
 https://arxiv.org/abs/2612.30961
