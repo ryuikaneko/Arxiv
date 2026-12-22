@@ -45,7 +45,7 @@ https://arxiv.org/abs/2612.30957
 https://arxiv.org/abs/2612.30961
 https://arxiv.org/abs/2612.31034
 https://arxiv.org/abs/2612.31086
-https://arxiv.org/abs/2612.31134
+* https://arxiv.org/abs/2612.31134 # Compression of 2D quantum circuits with belief propagation, Sean Casey, Niall F. Robertson
 https://arxiv.org/abs/2612.31149
 https://arxiv.org/abs/2612.31197
 https://arxiv.org/abs/2612.31219
