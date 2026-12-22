@@ -1,19 +1,19 @@
 20261221
 
-https://arxiv.org/abs/2612.29506
+* https://arxiv.org/abs/2612.29506 # Codimension-one defects from Abelian condensation in 3+1D ℤ2 gauge theory, Dan Sehayek, Yabo Li, Nathanan Tantivasadakarn
 https://arxiv.org/abs/2612.29516
-https://arxiv.org/abs/2612.29530
-https://arxiv.org/abs/2612.29534
-https://arxiv.org/abs/2612.29555
+* https://arxiv.org/abs/2612.29530 # Ergodic in Fock Space, Frozen in Real Space: NEE phase in a Disorder-Free Model, Manish Kumar, Vatsana Tiwari, Ivan M. Khaymovich, Auditya Sharma
+* https://arxiv.org/abs/2612.29534 # Exact Constraints on Frustrated Quantum Magnets from Reflection Positivity, Yunchao Zhang, Nisarga Paul
+* https://arxiv.org/abs/2612.29555 # Symmetry-resolved gaps of the square-lattice quantum dimer model from neural-network-guided reptation quantum Monte Carlo, Ojasvi Sharma, Sandipan Manna, G. J. Sreejith
 https://arxiv.org/abs/2612.29734
-https://arxiv.org/abs/2612.29845
+* https://arxiv.org/abs/2612.29845 # Geometric and topological quantum criticality in the diluted Haldane model, W. S. Oliveira, Marcus V. de S. Ferraz, Caio Lewenkopf, Sebastião dos A. Sousa-Junior
 https://arxiv.org/abs/2612.29897
 https://arxiv.org/abs/2612.29945
 https://arxiv.org/abs/2612.29973
 
 https://arxiv.org/abs/2612.30008
 https://arxiv.org/abs/2612.30092
-https://arxiv.org/abs/2612.30127
+* https://arxiv.org/abs/2612.30127 # Twisted Bilayer Graphene Hot-Electron Dynamics Near the Magic Angle, Spencer G. Thorp, Safayet Ahmed, Yuechen Wang, Luzhao Sun, Albrecht Jander, Matt W. Graham
 https://arxiv.org/abs/2612.30141
 https://arxiv.org/abs/2612.30150
 https://arxiv.org/abs/2612.30272
@@ -23,10 +23,10 @@ https://arxiv.org/abs/2612.30392
 https://arxiv.org/abs/2612.30504
 
 https://arxiv.org/abs/2612.30567
-https://arxiv.org/abs/2612.30618
+* https://arxiv.org/abs/2612.30618 # Restoring boundary-induced effects in open-chain simulations of one-dimensional extended Bose-Hubbard model, Prasad Kumar Jena, Hrushikesh Sable, Kuldeep Suthar
 https://arxiv.org/abs/2612.30634
 https://arxiv.org/abs/2612.30705
-https://arxiv.org/abs/2612.30980
+* https://arxiv.org/abs/2612.30980 # Doping-induced quantum critical point and thermodynamics in the doped Hubbard model, Yihao Xu, Mingzhong Lu, Yu-Feng Song, Youjin Deng, Yuan-Yao He
 https://arxiv.org/abs/2612.31003
 https://arxiv.org/abs/2612.31161
 https://arxiv.org/abs/2612.31207
@@ -36,20 +36,20 @@ https://arxiv.org/abs/2612.31273
 https://arxiv.org/abs/2612.31295
 https://arxiv.org/abs/2612.31312
 https://arxiv.org/abs/2612.29474
-https://arxiv.org/abs/2612.29500
-https://arxiv.org/abs/2612.29505
+* https://arxiv.org/abs/2612.29500 # Mixed-state quantum topological order without topological entanglement, Mircea Bejan, Curt von Keyserlingk
+* https://arxiv.org/abs/2612.29505 # Spectra and Correlators in the 3d Ising CFT, Cyuan-Han Chang, Vasiliy Dommes, Rajeev S. Erramilli, Petr Kravchuk, Matthew S. Mitchell, David Poland, David Simmons-Duffin
 https://arxiv.org/abs/2612.29543
 https://arxiv.org/abs/2612.29569
-https://arxiv.org/abs/2612.29881
-https://arxiv.org/abs/2612.30030
+* https://arxiv.org/abs/2612.29881 # Area-Law Embedding of Volume-Law Chaos in an Ergodic Sea, Peng-Fei Zhou, Shi-Ju Ran
+* https://arxiv.org/abs/2612.30030 # Asymptotic Decoupling of Thermodynamics and Quantum Theory in Quantum Thermodynamics, Tatsuya Yamanouchi, Fuga Ishii, Naoto Shiraishi
 https://arxiv.org/abs/2612.30105
 
 https://arxiv.org/abs/2612.30156
 https://arxiv.org/abs/2612.30401
 https://arxiv.org/abs/2612.30500
-https://arxiv.org/abs/2612.30517
+* https://arxiv.org/abs/2612.30517 # Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes, Xiaotian Nie, Yuqing Wang, Tao Zhang, Linghui Chen
 https://arxiv.org/abs/2612.30535
-https://arxiv.org/abs/2612.30571
+* https://arxiv.org/abs/2612.30571 # Jastrow States on Graphs: Entanglement, Parent Hamiltonians, and Criticality, Lucio De Simone, Lorenzo Capra, Roberto Franzosi
 https://arxiv.org/abs/2612.31012
 https://arxiv.org/abs/2612.31014
 https://arxiv.org/abs/2612.31192
@@ -57,7 +57,7 @@ https://arxiv.org/abs/2612.31217
 
 https://arxiv.org/abs/2612.31234
 https://arxiv.org/abs/2612.31291
-https://arxiv.org/abs/2612.31314
+* https://arxiv.org/abs/2612.31314 # An exact solution to the three-dimensional Ising model: the arithmetic construction, Jinzheng Li, Yuqi Li, Yidi Qi, Hao-Yu Sun
 https://arxiv.org/abs/2612.31353
 
 https://journals.aps.org/prb/abstract/10.1103/h7vb-gc5d
