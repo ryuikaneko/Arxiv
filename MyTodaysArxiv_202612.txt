@@ -29,14 +29,14 @@ https://arxiv.org/abs/2612.32103
 https://arxiv.org/abs/2612.32109
 https://arxiv.org/abs/2612.32160
 https://arxiv.org/abs/2612.32229
-https://arxiv.org/abs/2612.32356
+* https://arxiv.org/abs/2612.32356 # Calculation of spectral properties of poly-Gaussian operators without diagonalization, Gábor Homa, Richárd Balka, András Csordás
 https://arxiv.org/abs/2612.32459
 https://arxiv.org/abs/2612.32487
 https://arxiv.org/abs/2612.32534
 https://arxiv.org/abs/2612.32744
 
-https://arxiv.org/abs/2612.32750
-https://arxiv.org/abs/2612.32784
+* https://arxiv.org/abs/2612.32750 # Learning to Prepare Many-Body States from Randomized Measurements, Tailong Xiao, Hang Xu, Ya-Dong Wu, Qi Zhao, Jianping Fan, Guihua Zeng
+* https://arxiv.org/abs/2612.32784 # Constrained False-Vacuum Dynamics in a Superconducting Lattice Gauge Simulator, Hao-Tian Liu, Yong-Yi Wang, Chu-Hong Yang, Yun-Hao Shi, Kui Zhao, Mei-Ling Li, Tian-Ming Li, Ziting Wang, Cai-Ping Fang, Zheng-He Liu, Wei-Ping Yuan, Qing-Yuan Wu, Jia-Cheng Song, Yu Liu, Gui-Han Liang, Cheng-Lin Deng, Yi-Han Yu, Zhen-Ting Bao, Xu-Yang Gu, Yong-Xi Xiao, Da'er Feng, Min-Xuan Zhou, Shuai-Li Wang, Jun-Jie Zhao, Wen-Da Tang, Zhongcheng Xiang, Xiaohui Song, Dongning Zheng, Zheng-An Wang, Guangming Xue, Kaixuan Huang, Haifeng Yu, Kai Xu, Heng Fan
 https://arxiv.org/abs/2612.32813
 https://arxiv.org/abs/2612.32870
 https://arxiv.org/abs/2612.32878
@@ -44,7 +44,7 @@ https://arxiv.org/abs/2612.33012
 https://arxiv.org/abs/2612.33086
 https://arxiv.org/abs/2612.33181
 https://arxiv.org/abs/2612.33226
-https://arxiv.org/abs/2612.33370
+* https://arxiv.org/abs/2612.33370 # Polylogarithmic-Time Preparation of Free-Fermion Ground States with a Single Bath Reset, Yuanyang Zhou, Chunyin Chen, Biao Wu
 https://arxiv.org/abs/2612.33389
 
 https://arxiv.org/abs/2612.33396
@@ -53,13 +53,13 @@ https://arxiv.org/abs/2612.33542
 https://arxiv.org/abs/2612.33559
 https://arxiv.org/abs/2612.33563
 https://arxiv.org/abs/2612.33568
-https://arxiv.org/abs/2612.33630
+* https://arxiv.org/abs/2612.33630 # Detouring Far from Criticality: A Shortcut to Scalable State Preparation in Rydberg Arrays, Qiang Miao
 https://arxiv.org/abs/2612.33666
 https://arxiv.org/abs/2612.33713
 https://arxiv.org/abs/2612.33726
 
 https://arxiv.org/abs/2612.33759
-https://arxiv.org/abs/2612.33981
+* https://arxiv.org/abs/2612.33981 # A code-agnostic streaming AI decoder for real-time quantum error correction, Samira Sayedsalehi, Fabian Finger, Krysta Svore, Nader Bagherzadeh, Taylor L. Patti
 https://arxiv.org/abs/2612.34038
 https://arxiv.org/abs/2612.34371
 https://arxiv.org/abs/2612.34376
@@ -67,12 +67,12 @@ https://arxiv.org/abs/2612.34378
 https://arxiv.org/abs/2612.34430
 https://arxiv.org/abs/2612.34473
 https://arxiv.org/abs/2612.34726
-https://arxiv.org/abs/2612.34759
+* https://arxiv.org/abs/2612.34759 # Brickwork circuits are approximate unitary 2-designs in logarithmic depth, Slimane Thabet, Yanting Teng, Ricard Puig, Zoë Holmes, Armando Angrisani
 
 https://arxiv.org/abs/2612.34769
 https://arxiv.org/abs/2612.34883
-https://arxiv.org/abs/2612.35071
-https://arxiv.org/abs/2612.35113
+* https://arxiv.org/abs/2612.35071 # Theseus: An end-to-end architecture for continuously operating fault-tolerant neutral-atom quantum memory, Adrian Skasberg Aasen, Samuel Crew, Tom Hartweg, Stanimir S. Kondov, Laura Pecorari, Hugo Perrin, Asier Piñeiro Orioli, Guido Pupillo, Shannon Whitlock
+* https://arxiv.org/abs/2612.35113 # Time-Dependent Variational Principle for Locally Purified Density Operators, Daniel Siciliano, Thibaut Lacroix, Martin B. Plenio
 https://arxiv.org/abs/2612.35166
 https://arxiv.org/abs/2612.35339
 https://arxiv.org/abs/2612.35384
@@ -80,14 +80,14 @@ https://arxiv.org/abs/2612.35487
 https://arxiv.org/abs/2612.32130
 https://arxiv.org/abs/2612.33463
 
-https://arxiv.org/abs/2612.34041
-https://arxiv.org/abs/2612.34821
-https://arxiv.org/abs/2612.35011
+* https://arxiv.org/abs/2612.34041 # Efficient simulation of interacting quantum field theories with continuous tensor networks, Yijian Zou
+* https://arxiv.org/abs/2612.34821 # No-Go Theorem on Strong-to-Weak Spontaneous Symmetry Breaking, Zi-Xi Fang, Chen Fang, Kai Zhang
+* https://arxiv.org/abs/2612.35011 # Soft Parton Showers as Open Quantum Systems with a Growing Tensor Network, Simon Plätzer, Michael Spannowsky, Simon Williams
 https://arxiv.org/abs/2612.35013
 https://arxiv.org/abs/2612.35169
 https://arxiv.org/abs/2612.35207
 https://arxiv.org/abs/2612.32699
-https://arxiv.org/abs/2612.31448
+* https://arxiv.org/abs/2612.31448 # On the Gutzwiller mean-field functional for the Bose--Hubbard model I: ground states, Shahnaz Farhat, Marius Lemm, Denis Périce, Sören Petrat
 
 https://arxiv.org/abs/2612.31485
 https://arxiv.org/abs/2612.31517
