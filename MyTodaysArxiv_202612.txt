@@ -54,7 +54,7 @@ https://arxiv.org/abs/2612.37303
 https://arxiv.org/abs/2612.37392
 https://arxiv.org/abs/2612.37406
 https://arxiv.org/abs/2612.37465
-https://arxiv.org/abs/2612.37507
+* https://arxiv.org/abs/2612.37507 # On the quantum complexity of free fermions in disguise, Balázs Pozsgay
 https://arxiv.org/abs/2612.37632
 https://arxiv.org/abs/2612.37652
 https://arxiv.org/abs/2612.37745
