@@ -37,22 +37,22 @@ https://arxiv.org/abs/2612.36384
 https://arxiv.org/abs/2612.36577
 https://arxiv.org/abs/2612.36614
 https://arxiv.org/abs/2612.36667
-https://arxiv.org/abs/2612.36677
+* https://arxiv.org/abs/2612.36677 # GPU Infrastructure for Variational Monte Carlo of Tensor Network States, Jia-Lin Chen, Jiahang Hu, Jiajun Yu, Tao Xiang, Yantao Wu
 https://arxiv.org/abs/2612.36744
 
 https://arxiv.org/abs/2612.36777
 https://arxiv.org/abs/2612.36813
-https://arxiv.org/abs/2612.36818
-https://arxiv.org/abs/2612.36939
+* https://arxiv.org/abs/2612.36818 # Counting Fixed Points in Partially Symmetric Randomly Coupled Dynamics: A Replica Approach, Shuta Takeuchi, Takashi Takahashi, Yoshiyuki Kabashima
+* https://arxiv.org/abs/2612.36939 # Exponential Pontus-Mpemba acceleration from spin-selective Anderson localization, Yefeng Song, Junxiao Chen, Xiangyu Yang, Mingdi Xu, Xiang-Ping Jiang, Lei Pan
 https://arxiv.org/abs/2612.36945
-https://arxiv.org/abs/2612.37193
+* https://arxiv.org/abs/2612.37193 # Spin-density functional for alternating Heisenberg spin-chains, Felipe D. Picoli, Rinaldo W. Montalvão, Valter L. Libero
 https://arxiv.org/abs/2612.37201
 https://arxiv.org/abs/2612.37230
-https://arxiv.org/abs/2612.37261
-https://arxiv.org/abs/2612.37303
+* https://arxiv.org/abs/2612.37261 # Geometric folding, a finite renormalization scheme, and six-loop critical exponents of the three-dimensional Ising model, R. Ferreira, P. R. S. Carvalho
+* https://arxiv.org/abs/2612.37303 # Intriguing multiorbital physics in reduced bilayer La3Ni2O6, Janusch Fiedler, Frank Lechermann
 
 https://arxiv.org/abs/2612.37392
-https://arxiv.org/abs/2612.37406
+* https://arxiv.org/abs/2612.37406 # Only Time Can Tell: Zero-Frequency vs. Equal-Time Magnetic Correlations in the Triangular Lattice Fermi-Hubbard model and Cold Atoms Simulators, M. O. Malcolms, Dominik Kiese, Henri Menke, Nils Wentzell, Julian Stobbe, Maria Daghofer, Olivier Parcollet, Georg Rohringer, Michel Ferrero, Antoine Georges, Thomas Schäfer
 * https://arxiv.org/abs/2612.37465 # Subdiffusion and density profiles in folded XXZ and t-Jz models on a chain, S. Morys, J. Herbrych, M. Mierzejewski, P. Prelovšek
 * https://arxiv.org/abs/2612.37507 # On the quantum complexity of free fermions in disguise, Balázs Pozsgay
 * https://arxiv.org/abs/2612.37632 # A Bosonic RVB theory of the spin dynamics of quantum antiferromagnets and its applications, Ke-Wei Huang, Tao Li
