@@ -19,17 +19,17 @@ https://journals.aps.org/pre/abstract/10.1103/k5j9-3mvr
 20261223
 
 https://arxiv.org/abs/2612.35595
-https://arxiv.org/abs/2612.35598
-https://arxiv.org/abs/2612.35599
-https://arxiv.org/abs/2612.35601
-https://arxiv.org/abs/2612.35604
+* https://arxiv.org/abs/2612.35598 # Quench dynamics of the particle number variance in gapless one-dimensional systems, Giuliano Artale, Lorenzo Rossi, Fabrizio Dolcini
+* https://arxiv.org/abs/2612.35599 # Superconductivity and antiferromagnetism in Hubbard clusters with a twist: Results from the momentum-mixing Hatsugai-Kohmoto Model, Guilherme Botelho, Valentin Crépel
+* https://arxiv.org/abs/2612.35601 # Quench spectroscopy in conformal systems beyond quasiparticles, Méabh I. L. Allen, Jack Kemp, Joel E. Moore, Benjamin Béri
+* https://arxiv.org/abs/2612.35604 # Theory of scaling laws for lazy training dynamics of neural quantum states, Tevž Lotrič, S. A. Parameswaran, Akshat Pandey
 https://arxiv.org/abs/2612.35605
-https://arxiv.org/abs/2612.35625
+* https://arxiv.org/abs/2612.35625 # Criticality of the Long-Range Nonreciprocal Ising Model, Bo Zhang, Harald Schmid, Johannes Knolle
 https://arxiv.org/abs/2612.35631
 https://arxiv.org/abs/2612.35655
 https://arxiv.org/abs/2612.35680
 
-https://arxiv.org/abs/2612.35699
+* https://arxiv.org/abs/2612.35699 # Electronic Correlations and d-Wave Superconductivity in La6Ni5O12, Yue Liu, Changming Yue, Haoyu Hu
 https://arxiv.org/abs/2612.36047
 https://arxiv.org/abs/2612.36111
 https://arxiv.org/abs/2612.36168
