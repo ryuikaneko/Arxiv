@@ -36,9 +36,9 @@ https://arxiv.org/abs/2612.37059
 https://arxiv.org/abs/2612.37127
 https://arxiv.org/abs/2612.37284
 https://arxiv.org/abs/2612.37381
-https://arxiv.org/abs/2612.37649
+* https://arxiv.org/abs/2612.37649 # Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation, Alexandre Perrin, Jérémie Messud, Sébastien Burdin, Matthieu Saubanère
 https://arxiv.org/abs/2612.37677
-https://arxiv.org/abs/2612.37741
+* https://arxiv.org/abs/2612.37741 # Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems, Fei Yan, Andreas Weichselbaum, Lazar Kish, Igor Zaliznyak, Robert Konik
 
 https://arxiv.org/abs/2612.35611
 https://arxiv.org/abs/2612.35830
