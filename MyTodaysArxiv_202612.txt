@@ -56,7 +56,7 @@ https://arxiv.org/abs/2612.37406
 https://arxiv.org/abs/2612.37465
 * https://arxiv.org/abs/2612.37507 # On the quantum complexity of free fermions in disguise, Balázs Pozsgay
 https://arxiv.org/abs/2612.37632
-https://arxiv.org/abs/2612.37652
+* https://arxiv.org/abs/2612.37652 # Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators, Dai-Wei Qu, Liyang Qiu, Luca Muscarella, Sayantan Roy, Robin Groth, Andreas von Haaren, Titus Franz, Philipp M. Preiss, Immanuel Bloch, Jan von Delft
 https://arxiv.org/abs/2612.37745
 https://arxiv.org/abs/2612.37747
 https://arxiv.org/abs/2612.35617
@@ -64,25 +64,25 @@ https://arxiv.org/abs/2612.35630
 
 https://arxiv.org/abs/2612.35639
 https://arxiv.org/abs/2612.35643
-https://arxiv.org/abs/2612.35649
+* https://arxiv.org/abs/2612.35649 # Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise, Janik Kramer, Rene Böttcher, Nele Burchartz, Loïc Dumortier, Suzana G. Fries, Leon F. Granz, Daniel Herr, Ria Jobanputra, Martin Kiffner, Ayse Kotil, Andreas Kruckenhauser, Marc Landmann, Sabine Matysik, Lara C. Pereira dos Santos, Herzain I. Rivera-Arrieta, Simona Scheit, Matthias Sperl, Silvana Tumminello, Anne-Maria Visuri, Piero Naldesi
 https://arxiv.org/abs/2612.35658
-https://arxiv.org/abs/2612.35684
+* https://arxiv.org/abs/2612.35684 # Extensive Nonstabilizerness of Exact Infinite-Temperature Eigenstates, Dongheng Qian, Zhaochen Liu
 https://arxiv.org/abs/2612.35727
-https://arxiv.org/abs/2612.35971
+* https://arxiv.org/abs/2612.35971 # Quantum Magic in Integrable Quantum Field Theories, M. A. Rajabpour
 https://arxiv.org/abs/2612.35996
 https://arxiv.org/abs/2612.36134
 https://arxiv.org/abs/2612.36319
 
-https://arxiv.org/abs/2612.36616
+* https://arxiv.org/abs/2612.36616 # Memory requirements and learning horizons in autoregressive neural quantum states, Dongheng Qian, Jing Wang
 https://arxiv.org/abs/2612.36661
 https://arxiv.org/abs/2612.36700
 https://arxiv.org/abs/2612.36851
-https://arxiv.org/abs/2612.36854
+* https://arxiv.org/abs/2612.36854 # Accurate fermion nodes in diffusion Monte Carlo from a thousand parameters, M. D. Towler
 https://arxiv.org/abs/2612.37077
 https://arxiv.org/abs/2612.37196
-https://arxiv.org/abs/2612.37277
-https://arxiv.org/abs/2612.37285
-https://arxiv.org/abs/2612.37553
+* https://arxiv.org/abs/2612.37277 # Newton standing on the shoulders of DMRG: quadratically convergent tensor network algorithms, Lander Burgelman, Luke Hodgkiss, Michael P. Zaletel, Jutho Haegeman, Frank Verstraete
+* https://arxiv.org/abs/2612.37285 # Sample-Based Quantum Diagonalization of Similarity-Transformed Hamiltonians for Strongly Correlated Systems, Emanuele Ricci, Werner Dobrautz
+* https://arxiv.org/abs/2612.37553 # The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains with Fast-Decaying Interactions, Ángela Capel, Álvaro M. Alhambra, David Pérez-García
 
 https://arxiv.org/abs/2612.37588
 https://arxiv.org/abs/2612.37712
