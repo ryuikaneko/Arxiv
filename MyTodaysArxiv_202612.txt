@@ -53,9 +53,9 @@ https://arxiv.org/abs/2612.37303
 
 https://arxiv.org/abs/2612.37392
 https://arxiv.org/abs/2612.37406
-https://arxiv.org/abs/2612.37465
+* https://arxiv.org/abs/2612.37465 # Subdiffusion and density profiles in folded XXZ and t-Jz models on a chain, S. Morys, J. Herbrych, M. Mierzejewski, P. Prelovšek
 * https://arxiv.org/abs/2612.37507 # On the quantum complexity of free fermions in disguise, Balázs Pozsgay
-https://arxiv.org/abs/2612.37632
+* https://arxiv.org/abs/2612.37632 # A Bosonic RVB theory of the spin dynamics of quantum antiferromagnets and its applications, Ke-Wei Huang, Tao Li
 * https://arxiv.org/abs/2612.37652 # Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators, Dai-Wei Qu, Liyang Qiu, Luca Muscarella, Sayantan Roy, Robin Groth, Andreas von Haaren, Titus Franz, Philipp M. Preiss, Immanuel Bloch, Jan von Delft
 https://arxiv.org/abs/2612.37745
 https://arxiv.org/abs/2612.37747
