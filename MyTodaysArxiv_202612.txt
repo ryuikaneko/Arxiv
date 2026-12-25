@@ -13,12 +13,12 @@ https://journals.aps.org/prapplied/abstract/10.1103/l8sv-4fgs
 * https://arxiv.org/abs/2612.37778 # A Lieb--Meissner mechanism for intertwined orders in hole-doped cuprates, Zhaoyu Han, Subir Sachdev
 * https://arxiv.org/abs/2612.37782 # Local Středa Approach to Many-Body Polarization in Interacting Thouless Pumps, Lucila Peralta Gavensky, Anton A. Markov, Andrey M. Nikishin, Nathan Goldman, Pablo S. Cornaglia
 https://arxiv.org/abs/2612.37949
-https://arxiv.org/abs/2612.37974
+* https://arxiv.org/abs/2612.37974 # Dynamical Imprints of Topology and Fermi Points on Bulk Entanglement Spectra, Yuta Nakatsu, Shion Yamashika, Ryogo Hara, Shimpei Endo
 https://arxiv.org/abs/2612.38024
-https://arxiv.org/abs/2612.38072
+* https://arxiv.org/abs/2612.38072 # Effect of the oxygen Coulomb repulsion on d-wave superconductivity in the three-band Hubbard model, Abhishek Kumar, David Sénéchal
 https://arxiv.org/abs/2612.38088
-https://arxiv.org/abs/2612.38099
-https://arxiv.org/abs/2612.38102
+* https://arxiv.org/abs/2612.38099 # Proximity-induced superconductivity in the thin-film hybrid nickelate La7Ni5O17, Cui-Qun Chen, Ming Zhang, Fan Yang, Dao-Xin Yao
+* https://arxiv.org/abs/2612.38102 # Layer-Selective Correlations and Bilayer-Dominated s± Pairing in a Hybrid-Stacked La7Ni5O17 Film, Guanlin Li, Haoliang Shi, Guiyan Dong, Chengda Li, Fengshuo Liu, Fubo Tian, Dao-Xin Yao, Defang Duan
 
 https://arxiv.org/abs/2612.38103
 https://arxiv.org/abs/2612.38108
@@ -27,16 +27,16 @@ https://arxiv.org/abs/2612.38151
 https://arxiv.org/abs/2612.38352
 https://arxiv.org/abs/2612.38376
 https://arxiv.org/abs/2612.38471
-https://arxiv.org/abs/2612.38497
-https://arxiv.org/abs/2612.38507
+* https://arxiv.org/abs/2612.38497 # Spin Fluctuations in La3Ni2O7 at High and Low Pressures, Shuhong Tang, Liang-Jian Zou
+* https://arxiv.org/abs/2612.38507 # Effect of doping on Seebeck coefficient of Dirac electrons in organic conductors α-(ET)2I3 under hydrostatic pressure, Yoshikazu Suzumura, Takao Tsumuraya, Masao Ogata
 https://arxiv.org/abs/2612.38610
 
 https://arxiv.org/abs/2612.38616
-https://arxiv.org/abs/2612.38677
-https://arxiv.org/abs/2612.38966
+* https://arxiv.org/abs/2612.38677 # A comparative study of the three-band Emery and one-band Hubbard models for cuprates, Ping Xu, Xiaodong Wang, Shao-Hang Shi, Hui-Ke Jin, Kun Jiang, Zi-Xiang Li, Mingpu Qin
+* https://arxiv.org/abs/2612.38966 # Current fluctuations in the conserved Ising lattice gas, Animesh Hazra, Anol Bandyopadhyay, Rajit Sen, Punyabrata Pradhan
 https://arxiv.org/abs/2612.39075
 https://arxiv.org/abs/2612.39112
-https://arxiv.org/abs/2612.39142
+* https://arxiv.org/abs/2612.39142 # Propagation of correlations in quantum magnets at infinite temperature, Timo Gräßer, Matthias Ernst, Götz S. Uhrig
 https://arxiv.org/abs/2612.39216
 https://arxiv.org/abs/2612.39244
 https://arxiv.org/abs/2612.39297
@@ -44,14 +44,14 @@ https://arxiv.org/abs/2612.39301
 
 https://arxiv.org/abs/2612.39323
 https://arxiv.org/abs/2612.39385
-https://arxiv.org/abs/2612.39653
+* https://arxiv.org/abs/2612.39653 # Cooling the doped Hubbard model with fermionic tensor networks, Taige Wang
 https://arxiv.org/abs/2612.39672
 https://arxiv.org/abs/2612.39763
-https://arxiv.org/abs/2612.37773
+* https://arxiv.org/abs/2612.37773 # Field Smearing Is All You Need: From ϕ4 to the 3D Ising CFT via Hamiltonian Truncation on the Sphere, Yin-Chen He
 https://arxiv.org/abs/2612.37790
 https://arxiv.org/abs/2612.37801
 https://arxiv.org/abs/2612.37802
-https://arxiv.org/abs/2612.37806
+* https://arxiv.org/abs/2612.37806 # Tensor-Network Balanced Truncation for Open Quantum Dynamics, Huanhai Zhou, Bo-Rui Jin, Jin-Guo Liu
 
 https://arxiv.org/abs/2612.37813
 https://arxiv.org/abs/2612.38001
@@ -60,23 +60,23 @@ https://arxiv.org/abs/2612.38075
 https://arxiv.org/abs/2612.38185
 https://arxiv.org/abs/2612.38197
 https://arxiv.org/abs/2612.38422
-https://arxiv.org/abs/2612.38483
+* https://arxiv.org/abs/2612.38483 # Non-equilibrium dynamics of multi-entropy in quantum many-body systems, Takanori Anegawa, Akihiro Miyata, Shota Suzuki, Kotaro Tamaoka
 https://arxiv.org/abs/2612.38568
 https://arxiv.org/abs/2612.38569
 
 https://arxiv.org/abs/2612.38789
-https://arxiv.org/abs/2612.38802
+* https://arxiv.org/abs/2612.38802 # Digital Adiabatic Doping of the Fermi-Hubbard Model, Dong Chen, Xin-Xin Yang, Yangsen Ye, Xiaopeng Li
 https://arxiv.org/abs/2612.38839
 https://arxiv.org/abs/2612.38971
 https://arxiv.org/abs/2612.39057
 https://arxiv.org/abs/2612.39095
 https://arxiv.org/abs/2612.39100
-https://arxiv.org/abs/2612.39163
+* https://arxiv.org/abs/2612.39163 # Lieb-Schultz-Mattis theorem for Kramers-Wannier self-dual qubit chains, Jie-Yu Zhang, Xiang-You Huang, Peng Ye
 https://arxiv.org/abs/2612.39320
 https://arxiv.org/abs/2612.39546
 
 https://arxiv.org/abs/2612.39674
-https://arxiv.org/abs/2612.39709
+* https://arxiv.org/abs/2612.39709 # Classical Simulation of Quantum Annealing via Coherent Cores, Federico Tomás B. Pérez, Pablo Bermejo, M. Cerezo
 https://arxiv.org/abs/2612.39737
 
 https://journals.aps.org/prb/abstract/10.1103/b2f2-c35g
