@@ -40,7 +40,7 @@ https://arxiv.org/abs/2612.39378
 https://arxiv.org/abs/2612.39560
 https://arxiv.org/abs/2612.39638
 https://arxiv.org/abs/2612.39674
-https://arxiv.org/abs/2612.39759
+* https://arxiv.org/abs/2612.39759 # Explicit logarithmic-depth block encodings of the Fermi-Hubbard model, Filippo Della Chiara, Yizhi Shen, Martina Nibbi, Roel Van Beeumen
 
 * https://arxiv.org/abs/2612.37776 # Current fluctuations in the symmetric exclusion process with quenched initial states, Ewan McCulloch
 * https://arxiv.org/abs/2612.37778 # A Lieb--Meissner mechanism for intertwined orders in hole-doped cuprates, Zhaoyu Han, Subir Sachdev
