@@ -9,7 +9,7 @@ https://journals.aps.org/prapplied/abstract/10.1103/l8sv-4fgs
 
 20261224
 
-https://arxiv.org/abs/2612.37793
+* https://arxiv.org/abs/2612.37793 # Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization, Emil Otis Rosanowski, Jurek Eisinger, Johann Ostmeyer, Lena Funcke, Tobias Hartung, Ferdinand Schmidt-Kaler
 https://arxiv.org/abs/2612.37819
 https://arxiv.org/abs/2612.37910
 https://arxiv.org/abs/2612.38054
@@ -20,10 +20,10 @@ https://arxiv.org/abs/2612.38247
 https://arxiv.org/abs/2612.38382
 https://arxiv.org/abs/2612.38474
 
-https://arxiv.org/abs/2612.38475
+* https://arxiv.org/abs/2612.38475 # Mixing of Quantum Gibbs Samplers Across the Phase Transition of the Transverse-Field Ising Model, Hongrui Chen, Zhiyan Ding, Jianfeng Lu
 https://arxiv.org/abs/2612.38606
 https://arxiv.org/abs/2612.38655
-https://arxiv.org/abs/2612.38715
+* https://arxiv.org/abs/2612.38715 # Spatially resolved deviations from eigenstate thermalization hypothesis in a locally perturbed spin-12 XXZ chain, Shivam Mishra
 * https://arxiv.org/abs/2612.38735 # Deploying Tensor Network classifiers on IBM quantum computers, Maximilian R. Scharf, Carlo Divari, Gino Bishop, Timo Felser, Marco Trenti
 https://arxiv.org/abs/2612.38743
 https://arxiv.org/abs/2612.38753
