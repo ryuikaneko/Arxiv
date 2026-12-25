@@ -24,7 +24,7 @@ https://arxiv.org/abs/2612.38475
 https://arxiv.org/abs/2612.38606
 https://arxiv.org/abs/2612.38655
 https://arxiv.org/abs/2612.38715
-https://arxiv.org/abs/2612.38735
+* https://arxiv.org/abs/2612.38735 # Deploying Tensor Network classifiers on IBM quantum computers, Maximilian R. Scharf, Carlo Divari, Gino Bishop, Timo Felser, Marco Trenti
 https://arxiv.org/abs/2612.38743
 https://arxiv.org/abs/2612.38753
 https://arxiv.org/abs/2612.38815
@@ -38,7 +38,7 @@ https://arxiv.org/abs/2612.39324
 https://arxiv.org/abs/2612.39327
 https://arxiv.org/abs/2612.39378
 https://arxiv.org/abs/2612.39560
-https://arxiv.org/abs/2612.39638
+* https://arxiv.org/abs/2612.39638 # When convergence tests mislead: Truncated simulations of the 127-qubit kicked-Ising circuit graded against exact values through ten steps, Roberto dos Reis
 https://arxiv.org/abs/2612.39674
 * https://arxiv.org/abs/2612.39759 # Explicit logarithmic-depth block encodings of the Fermi-Hubbard model, Filippo Della Chiara, Yizhi Shen, Martina Nibbi, Roel Van Beeumen
 
