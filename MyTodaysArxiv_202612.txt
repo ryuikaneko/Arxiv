@@ -9,10 +9,10 @@ https://journals.aps.org/prapplied/abstract/10.1103/l8sv-4fgs
 
 20261224
 
-https://arxiv.org/abs/2612.37776
-https://arxiv.org/abs/2612.37778
-https://arxiv.org/abs/2612.37782
-https://arxiv.org/abs/2612.37782
+* https://arxiv.org/abs/2612.37776 # Current fluctuations in the symmetric exclusion process with quenched initial states, Ewan McCulloch
+* https://arxiv.org/abs/2612.37778 # A Lieb--Meissner mechanism for intertwined orders in hole-doped cuprates, Zhaoyu Han, Subir Sachdev
+* https://arxiv.org/abs/2612.37782 # Local Středa Approach to Many-Body Polarization in Interacting Thouless Pumps, Lucila Peralta Gavensky, Anton A. Markov, Andrey M. Nikishin, Nathan Goldman, Pablo S. Cornaglia
+https://arxiv.org/abs/2612.37949
 https://arxiv.org/abs/2612.37974
 https://arxiv.org/abs/2612.38024
 https://arxiv.org/abs/2612.38072
