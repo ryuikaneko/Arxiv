@@ -15,12 +15,12 @@ https://arxiv.org/abs/2612.40095
 https://arxiv.org/abs/2612.40099
 https://arxiv.org/abs/2612.40303
 https://arxiv.org/abs/2612.40403
-https://arxiv.org/abs/2612.40486
+* https://arxiv.org/abs/2612.40486 # Existence of a Spin-Glass Phase in Ising Spin Glasses with Long-Range Interactions in Arbitrary Dimensions, Manaka Okuyama, Masayuki Ohzeki
 https://arxiv.org/abs/2612.40518
 https://arxiv.org/abs/2612.40921
 https://arxiv.org/abs/2612.41006
-https://arxiv.org/abs/2612.41313
-https://arxiv.org/abs/2612.41335
+* https://arxiv.org/abs/2612.41313 # Analytic strong-coupling expansion of the Hubbard model: high-order series in the thermodynamic limit and real-frequency spectra, Louis Sharma, Olivier Parcollet, Michel Ferrero
+* https://arxiv.org/abs/2612.41335 # Emergent Poisson Operator Growth and Stochastic CFT in the Disorder-Free Sachdev-Ye-Kitaev Model, Zhi-Xing Lin, Hironobu Yoshida, Tian-Hua Yang, Weijun Wu, Shinsei Ryu
 
 https://arxiv.org/abs/2612.41347
 https://arxiv.org/abs/2612.41359
