@@ -2,7 +2,7 @@
 
 https://arxiv.org/abs/2612.39781
 * https://arxiv.org/abs/2612.39786 # A Pfaffian Weight Formula for Simulations of Interacting Majorana Zero Modes, Mark Johnston, Emilie Huffman
-https://arxiv.org/abs/2612.39802
+* https://arxiv.org/abs/2612.39802 # Exact matrix product states for fractional Chern insulators in ideal bands, Carolina Paiva, Andreas Feuerpfeil, Benoit Estienne, Raquel Queiroz, Ronny Thomale, Roni Ilan, Nicolas Regnault, Valentin Crépel
 https://arxiv.org/abs/2612.39805
 https://arxiv.org/abs/2612.39821
 https://arxiv.org/abs/2612.39868
