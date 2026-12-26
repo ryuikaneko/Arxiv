@@ -1,5 +1,26 @@
 20261225
 
+https://arxiv.org/abs/2612.39927
+https://arxiv.org/abs/2612.39931
+https://arxiv.org/abs/2612.39941
+https://arxiv.org/abs/2612.40045
+https://arxiv.org/abs/2612.40177
+https://arxiv.org/abs/2612.40270
+* https://arxiv.org/abs/2612.40278 # Measurement Geometry and the Identifiability of Quantum Entanglement, Ruizhe Shen
+https://arxiv.org/abs/2612.40655
+https://arxiv.org/abs/2612.40740
+https://arxiv.org/abs/2612.40853
+
+https://arxiv.org/abs/2612.40866
+https://arxiv.org/abs/2612.40968
+https://arxiv.org/abs/2612.41066
+https://arxiv.org/abs/2612.41187
+https://arxiv.org/abs/2612.41279
+https://arxiv.org/abs/2612.41324
+https://arxiv.org/abs/2612.41411
+https://arxiv.org/abs/2612.39563
+https://arxiv.org/abs/2612.40480
+
 https://arxiv.org/abs/2612.39781
 * https://arxiv.org/abs/2612.39786 # A Pfaffian Weight Formula for Simulations of Interacting Majorana Zero Modes, Mark Johnston, Emilie Huffman
 * https://arxiv.org/abs/2612.39802 # Exact matrix product states for fractional Chern insulators in ideal bands, Carolina Paiva, Andreas Feuerpfeil, Benoit Estienne, Raquel Queiroz, Ronny Thomale, Roni Ilan, Nicolas Regnault, Valentin Crépel
