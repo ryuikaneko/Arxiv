@@ -1,4 +1,456 @@
+20261225
+
+https://arxiv.org/abs/2612.39927
+https://arxiv.org/abs/2612.39931
+https://arxiv.org/abs/2612.39941
+https://arxiv.org/abs/2612.40045
+https://arxiv.org/abs/2612.40177
+https://arxiv.org/abs/2612.40270
+* https://arxiv.org/abs/2612.40278 # Measurement Geometry and the Identifiability of Quantum Entanglement, Ruizhe Shen
+https://arxiv.org/abs/2612.40655
+https://arxiv.org/abs/2612.40740
+https://arxiv.org/abs/2612.40853
+
+* https://arxiv.org/abs/2612.40866 # One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability, Pratik Patnaik, Logan E. Hillberry, Tomaz Prosen, Lincoln D. Carr
+* https://arxiv.org/abs/2612.40968 # Approximate Sampling Hardness of Ising Spin Dynamics at Polynomially Short Times, Minhyeok Kang, Joonsuk Huh
+https://arxiv.org/abs/2612.41066
+https://arxiv.org/abs/2612.41187
+https://arxiv.org/abs/2612.41279
+* https://arxiv.org/abs/2612.41324 # Trading qubit count for runtime in fermionic quantum computation and simulation, Marc Langer, Shachar Fraenkel, Frank Pollmann, Barbara Kraus
+https://arxiv.org/abs/2612.41411
+https://arxiv.org/abs/2612.39563
+https://arxiv.org/abs/2612.40480
+
+https://arxiv.org/abs/2612.39781
+* https://arxiv.org/abs/2612.39786 # A Pfaffian Weight Formula for Simulations of Interacting Majorana Zero Modes, Mark Johnston, Emilie Huffman
+* https://arxiv.org/abs/2612.39802 # Exact matrix product states for fractional Chern insulators in ideal bands, Carolina Paiva, Andreas Feuerpfeil, Benoit Estienne, Raquel Queiroz, Ronny Thomale, Roni Ilan, Nicolas Regnault, Valentin Crepel
+* https://arxiv.org/abs/2612.39805 # Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries, Nai Chao Hu
+* https://arxiv.org/abs/2612.39821 # Entropy-driven crossovers in topological systems, Liangtao Peng, Songyang Pu, Yuval Oreg, Shaffique Adam
+* https://arxiv.org/abs/2612.39868 # The shape of rare charge fluctuations in quantum ground states, Kriti Baweja, Ali Zahra, Samuel J. Garratt, David J. Luitz, Jerome Dubail
+https://arxiv.org/abs/2612.39930
+https://arxiv.org/abs/2612.40042
+https://arxiv.org/abs/2612.40083
+* https://arxiv.org/abs/2612.40089 # High-Tc Superfluidity of Repulsive Multicomponent Fermions in Optical Lattices, Chan Lin, Qing Sun, Wei Wu
+
+https://arxiv.org/abs/2612.40095
+https://arxiv.org/abs/2612.40099
+https://arxiv.org/abs/2612.40303
+https://arxiv.org/abs/2612.40403
+* https://arxiv.org/abs/2612.40486 # Existence of a Spin-Glass Phase in Ising Spin Glasses with Long-Range Interactions in Arbitrary Dimensions, Manaka Okuyama, Masayuki Ohzeki
+https://arxiv.org/abs/2612.40518
+https://arxiv.org/abs/2612.40921
+https://arxiv.org/abs/2612.41006
+* https://arxiv.org/abs/2612.41313 # Analytic strong-coupling expansion of the Hubbard model: high-order series in the thermodynamic limit and real-frequency spectra, Louis Sharma, Olivier Parcollet, Michel Ferrero
+* https://arxiv.org/abs/2612.41335 # Emergent Poisson Operator Growth and Stochastic CFT in the Disorder-Free Sachdev-Ye-Kitaev Model, Zhi-Xing Lin, Hironobu Yoshida, Tian-Hua Yang, Weijun Wu, Shinsei Ryu
+
+https://arxiv.org/abs/2612.41347
+* https://arxiv.org/abs/2612.41359 # Matrix Product Operator Intertwiners for Stochastic Circuits, Jimin Li, Frank Verstraete
+https://arxiv.org/abs/2612.41373
+* https://arxiv.org/abs/2612.41417 # Continuous Symmetry Breaking and Multi-partite Entanglement Witness, Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si
+https://arxiv.org/abs/2612.41438
+* https://arxiv.org/abs/2612.39792 # The Interaction Geometry of Many-Body Quantum Magic, Karun Gadge, Rishabh Jha
+https://arxiv.org/abs/2612.39829
+https://arxiv.org/abs/2612.39837
+https://arxiv.org/abs/2612.39863
+https://arxiv.org/abs/2612.39992
+
+https://arxiv.org/abs/2612.40682
+https://arxiv.org/abs/2612.40867
+https://arxiv.org/abs/2612.41365
+
+https://journals.aps.org/prb/abstract/10.1103/j4ms-vp7w
+https://journals.aps.org/prb/abstract/10.1103/34fm-3y8b
+https://journals.aps.org/prxquantum/abstract/10.1103/xxq6-d82l
+https://journals.aps.org/prresearch/abstract/10.1103/kfc2-hz6t
+https://journals.aps.org/prapplied/abstract/10.1103/l8sv-4fgs
+
+
+20261224
+
+* https://arxiv.org/abs/2612.37793 # Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization, Emil Otis Rosanowski, Jurek Eisinger, Johann Ostmeyer, Lena Funcke, Tobias Hartung, Ferdinand Schmidt-Kaler
+https://arxiv.org/abs/2612.37819
+https://arxiv.org/abs/2612.37910
+https://arxiv.org/abs/2612.38054
+https://arxiv.org/abs/2612.38061
+https://arxiv.org/abs/2612.38080
+https://arxiv.org/abs/2612.38221
+https://arxiv.org/abs/2612.38247
+https://arxiv.org/abs/2612.38382
+https://arxiv.org/abs/2612.38474
+
+* https://arxiv.org/abs/2612.38475 # Mixing of Quantum Gibbs Samplers Across the Phase Transition of the Transverse-Field Ising Model, Hongrui Chen, Zhiyan Ding, Jianfeng Lu
+https://arxiv.org/abs/2612.38606
+https://arxiv.org/abs/2612.38655
+* https://arxiv.org/abs/2612.38715 # Spatially resolved deviations from eigenstate thermalization hypothesis in a locally perturbed spin-12 XXZ chain, Shivam Mishra
+* https://arxiv.org/abs/2612.38735 # Deploying Tensor Network classifiers on IBM quantum computers, Maximilian R. Scharf, Carlo Divari, Gino Bishop, Timo Felser, Marco Trenti
+https://arxiv.org/abs/2612.38743
+https://arxiv.org/abs/2612.38753
+https://arxiv.org/abs/2612.38815
+https://arxiv.org/abs/2612.38827
+https://arxiv.org/abs/2612.38829
+
+https://arxiv.org/abs/2612.39042
+https://arxiv.org/abs/2612.39055
+https://arxiv.org/abs/2612.39180
+https://arxiv.org/abs/2612.39324
+https://arxiv.org/abs/2612.39327
+https://arxiv.org/abs/2612.39378
+https://arxiv.org/abs/2612.39560
+* https://arxiv.org/abs/2612.39638 # When convergence tests mislead: Truncated simulations of the 127-qubit kicked-Ising circuit graded against exact values through ten steps, Roberto dos Reis
+https://arxiv.org/abs/2612.39674
+* https://arxiv.org/abs/2612.39759 # Explicit logarithmic-depth block encodings of the Fermi-Hubbard model, Filippo Della Chiara, Yizhi Shen, Martina Nibbi, Roel Van Beeumen
+
+* https://arxiv.org/abs/2612.37776 # Current fluctuations in the symmetric exclusion process with quenched initial states, Ewan McCulloch
+* https://arxiv.org/abs/2612.37778 # A Lieb--Meissner mechanism for intertwined orders in hole-doped cuprates, Zhaoyu Han, Subir Sachdev
+* https://arxiv.org/abs/2612.37782 # Local Streda Approach to Many-Body Polarization in Interacting Thouless Pumps, Lucila Peralta Gavensky, Anton A. Markov, Andrey M. Nikishin, Nathan Goldman, Pablo S. Cornaglia
+https://arxiv.org/abs/2612.37949
+* https://arxiv.org/abs/2612.37974 # Dynamical Imprints of Topology and Fermi Points on Bulk Entanglement Spectra, Yuta Nakatsu, Shion Yamashika, Ryogo Hara, Shimpei Endo
+https://arxiv.org/abs/2612.38024
+* https://arxiv.org/abs/2612.38072 # Effect of the oxygen Coulomb repulsion on d-wave superconductivity in the three-band Hubbard model, Abhishek Kumar, David Senechal
+https://arxiv.org/abs/2612.38088
+* https://arxiv.org/abs/2612.38099 # Proximity-induced superconductivity in the thin-film hybrid nickelate La7Ni5O17, Cui-Qun Chen, Ming Zhang, Fan Yang, Dao-Xin Yao
+* https://arxiv.org/abs/2612.38102 # Layer-Selective Correlations and Bilayer-Dominated s+/- Pairing in a Hybrid-Stacked La7Ni5O17 Film, Guanlin Li, Haoliang Shi, Guiyan Dong, Chengda Li, Fengshuo Liu, Fubo Tian, Dao-Xin Yao, Defang Duan
+
+https://arxiv.org/abs/2612.38103
+https://arxiv.org/abs/2612.38108
+https://arxiv.org/abs/2612.38146
+https://arxiv.org/abs/2612.38151
+https://arxiv.org/abs/2612.38352
+https://arxiv.org/abs/2612.38376
+https://arxiv.org/abs/2612.38471
+* https://arxiv.org/abs/2612.38497 # Spin Fluctuations in La3Ni2O7 at High and Low Pressures, Shuhong Tang, Liang-Jian Zou
+* https://arxiv.org/abs/2612.38507 # Effect of doping on Seebeck coefficient of Dirac electrons in organic conductors \u03b1-(ET)2I3 under hydrostatic pressure, Yoshikazu Suzumura, Takao Tsumuraya, Masao Ogata
+https://arxiv.org/abs/2612.38610
+
+https://arxiv.org/abs/2612.38616
+* https://arxiv.org/abs/2612.38677 # A comparative study of the three-band Emery and one-band Hubbard models for cuprates, Ping Xu, Xiaodong Wang, Shao-Hang Shi, Hui-Ke Jin, Kun Jiang, Zi-Xiang Li, Mingpu Qin
+* https://arxiv.org/abs/2612.38966 # Current fluctuations in the conserved Ising lattice gas, Animesh Hazra, Anol Bandyopadhyay, Rajit Sen, Punyabrata Pradhan
+https://arxiv.org/abs/2612.39075
+https://arxiv.org/abs/2612.39112
+* https://arxiv.org/abs/2612.39142 # Propagation of correlations in quantum magnets at infinite temperature, Timo Grasser, Matthias Ernst, Gotz S. Uhrig
+https://arxiv.org/abs/2612.39216
+https://arxiv.org/abs/2612.39244
+https://arxiv.org/abs/2612.39297
+https://arxiv.org/abs/2612.39301
+
+https://arxiv.org/abs/2612.39323
+https://arxiv.org/abs/2612.39385
+* https://arxiv.org/abs/2612.39653 # Cooling the doped Hubbard model with fermionic tensor networks, Taige Wang
+https://arxiv.org/abs/2612.39672
+https://arxiv.org/abs/2612.39763
+* https://arxiv.org/abs/2612.37773 # Field Smearing Is All You Need: From \u03c64 to the 3D Ising CFT via Hamiltonian Truncation on the Sphere, Yin-Chen He
+https://arxiv.org/abs/2612.37790
+https://arxiv.org/abs/2612.37801
+https://arxiv.org/abs/2612.37802
+* https://arxiv.org/abs/2612.37806 # Tensor-Network Balanced Truncation for Open Quantum Dynamics, Huanhai Zhou, Bo-Rui Jin, Jin-Guo Liu
+
+https://arxiv.org/abs/2612.37813
+https://arxiv.org/abs/2612.38001
+https://arxiv.org/abs/2612.38075
+https://arxiv.org/abs/2612.38075
+https://arxiv.org/abs/2612.38185
+https://arxiv.org/abs/2612.38197
+https://arxiv.org/abs/2612.38422
+* https://arxiv.org/abs/2612.38483 # Non-equilibrium dynamics of multi-entropy in quantum many-body systems, Takanori Anegawa, Akihiro Miyata, Shota Suzuki, Kotaro Tamaoka
+https://arxiv.org/abs/2612.38568
+https://arxiv.org/abs/2612.38569
+
+https://arxiv.org/abs/2612.38789
+* https://arxiv.org/abs/2612.38802 # Digital Adiabatic Doping of the Fermi-Hubbard Model, Dong Chen, Xin-Xin Yang, Yangsen Ye, Xiaopeng Li
+https://arxiv.org/abs/2612.38839
+https://arxiv.org/abs/2612.38971
+https://arxiv.org/abs/2612.39057
+https://arxiv.org/abs/2612.39095
+https://arxiv.org/abs/2612.39100
+* https://arxiv.org/abs/2612.39163 # Lieb-Schultz-Mattis theorem for Kramers-Wannier self-dual qubit chains, Jie-Yu Zhang, Xiang-You Huang, Peng Ye
+https://arxiv.org/abs/2612.39320
+https://arxiv.org/abs/2612.39546
+
+https://arxiv.org/abs/2612.39674
+* https://arxiv.org/abs/2612.39709 # Classical Simulation of Quantum Annealing via Coherent Cores, Federico Tomas B. Perez, Pablo Bermejo, M. Cerezo
+https://arxiv.org/abs/2612.39737
+
+https://journals.aps.org/prb/abstract/10.1103/b2f2-c35g
+https://journals.aps.org/prb/abstract/10.1103/b293-lszp
+https://journals.aps.org/prb/abstract/10.1103/tzgq-ndgn
+https://journals.aps.org/prb/abstract/10.1103/zcv7-bj92
+https://journals.aps.org/prb/abstract/10.1103/29gz-4xgj
+https://journals.aps.org/prb/abstract/10.1103/fc4d-hmtc
+https://journals.aps.org/prxquantum/abstract/10.1103/4zl5-2gw8
+https://journals.aps.org/prxquantum/abstract/10.1103/bsbv-gxhw
+https://journals.aps.org/prresearch/abstract/10.1103/th44-jfjh
+https://journals.aps.org/prresearch/abstract/10.1103/kby1-95cw
+https://journals.aps.org/pra/abstract/10.1103/9977-p1yx
+https://journals.aps.org/pra/abstract/10.1103/wf88-yn6c
+https://journals.aps.org/pra/abstract/10.1103/wf88-yn6c
+https://journals.aps.org/pre/abstract/10.1103/k5j9-3mvr
+
+
+20261223
+
+https://arxiv.org/abs/2612.35614
+https://arxiv.org/abs/2612.35782
+https://arxiv.org/abs/2612.35827
+https://arxiv.org/abs/2612.35859
+https://arxiv.org/abs/2612.35973
+https://arxiv.org/abs/2612.36218
+https://arxiv.org/abs/2612.36223
+https://arxiv.org/abs/2612.36399
+https://arxiv.org/abs/2612.36532
+https://arxiv.org/abs/2612.36678
+
+https://arxiv.org/abs/2612.36747
+https://arxiv.org/abs/2612.36816
+https://arxiv.org/abs/2612.36987
+https://arxiv.org/abs/2612.37059
+https://arxiv.org/abs/2612.37127
+https://arxiv.org/abs/2612.37284
+https://arxiv.org/abs/2612.37381
+* https://arxiv.org/abs/2612.37649 # Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation, Alexandre Perrin, Jeremie Messud, Sebastien Burdin, Matthieu Saubanere
+https://arxiv.org/abs/2612.37677
+* https://arxiv.org/abs/2612.37741 # Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems, Fei Yan, Andreas Weichselbaum, Lazar Kish, Igor Zaliznyak, Robert Konik
+
+https://arxiv.org/abs/2612.35611
+https://arxiv.org/abs/2612.35830
+https://arxiv.org/abs/2612.36780
+
+https://arxiv.org/abs/2612.35595
+* https://arxiv.org/abs/2612.35598 # Quench dynamics of the particle number variance in gapless one-dimensional systems, Giuliano Artale, Lorenzo Rossi, Fabrizio Dolcini
+* https://arxiv.org/abs/2612.35599 # Superconductivity and antiferromagnetism in Hubbard clusters with a twist: Results from the momentum-mixing Hatsugai-Kohmoto Model, Guilherme Botelho, Valentin Crepel
+* https://arxiv.org/abs/2612.35601 # Quench spectroscopy in conformal systems beyond quasiparticles, Meabh I. L. Allen, Jack Kemp, Joel E. Moore, Benjamin Beri
+* https://arxiv.org/abs/2612.35604 # Theory of scaling laws for lazy training dynamics of neural quantum states, Tevz Lotric, S. A. Parameswaran, Akshat Pandey
+https://arxiv.org/abs/2612.35605
+* https://arxiv.org/abs/2612.35625 # Criticality of the Long-Range Nonreciprocal Ising Model, Bo Zhang, Harald Schmid, Johannes Knolle
+https://arxiv.org/abs/2612.35631
+https://arxiv.org/abs/2612.35655
+https://arxiv.org/abs/2612.35680
+
+* https://arxiv.org/abs/2612.35699 # Electronic Correlations and d-Wave Superconductivity in La6Ni5O12, Yue Liu, Changming Yue, Haoyu Hu
+https://arxiv.org/abs/2612.36047
+https://arxiv.org/abs/2612.36111
+https://arxiv.org/abs/2612.36168
+https://arxiv.org/abs/2612.36384
+https://arxiv.org/abs/2612.36577
+https://arxiv.org/abs/2612.36614
+https://arxiv.org/abs/2612.36667
+* https://arxiv.org/abs/2612.36677 # GPU Infrastructure for Variational Monte Carlo of Tensor Network States, Jia-Lin Chen, Jiahang Hu, Jiajun Yu, Tao Xiang, Yantao Wu
+https://arxiv.org/abs/2612.36744
+
+https://arxiv.org/abs/2612.36777
+https://arxiv.org/abs/2612.36813
+* https://arxiv.org/abs/2612.36818 # Counting Fixed Points in Partially Symmetric Randomly Coupled Dynamics: A Replica Approach, Shuta Takeuchi, Takashi Takahashi, Yoshiyuki Kabashima
+* https://arxiv.org/abs/2612.36939 # Exponential Pontus-Mpemba acceleration from spin-selective Anderson localization, Yefeng Song, Junxiao Chen, Xiangyu Yang, Mingdi Xu, Xiang-Ping Jiang, Lei Pan
+https://arxiv.org/abs/2612.36945
+* https://arxiv.org/abs/2612.37193 # Spin-density functional for alternating Heisenberg spin-chains, Felipe D. Picoli, Rinaldo W. Montalvao, Valter L. Libero
+https://arxiv.org/abs/2612.37201
+https://arxiv.org/abs/2612.37230
+* https://arxiv.org/abs/2612.37261 # Geometric folding, a finite renormalization scheme, and six-loop critical exponents of the three-dimensional Ising model, R. Ferreira, P. R. S. Carvalho
+* https://arxiv.org/abs/2612.37303 # Intriguing multiorbital physics in reduced bilayer La3Ni2O6, Janusch Fiedler, Frank Lechermann
+
+https://arxiv.org/abs/2612.37392
+* https://arxiv.org/abs/2612.37406 # Only Time Can Tell: Zero-Frequency vs. Equal-Time Magnetic Correlations in the Triangular Lattice Fermi-Hubbard model and Cold Atoms Simulators, M. O. Malcolms, Dominik Kiese, Henri Menke, Nils Wentzell, Julian Stobbe, Maria Daghofer, Olivier Parcollet, Georg Rohringer, Michel Ferrero, Antoine Georges, Thomas Schafer
+* https://arxiv.org/abs/2612.37465 # Subdiffusion and density profiles in folded XXZ and t-Jz models on a chain, S. Morys, J. Herbrych, M. Mierzejewski, P. Prelovsek
+* https://arxiv.org/abs/2612.37507 # On the quantum complexity of free fermions in disguise, Balazs Pozsgay
+* https://arxiv.org/abs/2612.37632 # A Bosonic RVB theory of the spin dynamics of quantum antiferromagnets and its applications, Ke-Wei Huang, Tao Li
+* https://arxiv.org/abs/2612.37652 # Isentropic doping as a cooling resource for Fermi-Hubbard quantum simulators, Dai-Wei Qu, Liyang Qiu, Luca Muscarella, Sayantan Roy, Robin Groth, Andreas von Haaren, Titus Franz, Philipp M. Preiss, Immanuel Bloch, Jan von Delft
+https://arxiv.org/abs/2612.37745
+https://arxiv.org/abs/2612.37747
+https://arxiv.org/abs/2612.35617
+https://arxiv.org/abs/2612.35630
+
+https://arxiv.org/abs/2612.35639
+https://arxiv.org/abs/2612.35643
+* https://arxiv.org/abs/2612.35649 # Green's function quantum impurity solvers for dynamical mean-field theory on neutral-atom arrays with realistic noise, Janik Kramer, Rene Bottcher, Nele Burchartz, Loic Dumortier, Suzana G. Fries, Leon F. Granz, Daniel Herr, Ria Jobanputra, Martin Kiffner, Ayse Kotil, Andreas Kruckenhauser, Marc Landmann, Sabine Matysik, Lara C. Pereira dos Santos, Herzain I. Rivera-Arrieta, Simona Scheit, Matthias Sperl, Silvana Tumminello, Anne-Maria Visuri, Piero Naldesi
+https://arxiv.org/abs/2612.35658
+* https://arxiv.org/abs/2612.35684 # Extensive Nonstabilizerness of Exact Infinite-Temperature Eigenstates, Dongheng Qian, Zhaochen Liu
+https://arxiv.org/abs/2612.35727
+* https://arxiv.org/abs/2612.35971 # Quantum Magic in Integrable Quantum Field Theories, M. A. Rajabpour
+https://arxiv.org/abs/2612.35996
+https://arxiv.org/abs/2612.36134
+https://arxiv.org/abs/2612.36319
+
+* https://arxiv.org/abs/2612.36616 # Memory requirements and learning horizons in autoregressive neural quantum states, Dongheng Qian, Jing Wang
+https://arxiv.org/abs/2612.36661
+https://arxiv.org/abs/2612.36700
+https://arxiv.org/abs/2612.36851
+* https://arxiv.org/abs/2612.36854 # Accurate fermion nodes in diffusion Monte Carlo from a thousand parameters, M. D. Towler
+https://arxiv.org/abs/2612.37077
+https://arxiv.org/abs/2612.37196
+* https://arxiv.org/abs/2612.37277 # Newton standing on the shoulders of DMRG: quadratically convergent tensor network algorithms, Lander Burgelman, Luke Hodgkiss, Michael P. Zaletel, Jutho Haegeman, Frank Verstraete
+* https://arxiv.org/abs/2612.37285 # Sample-Based Quantum Diagonalization of Similarity-Transformed Hamiltonians for Strongly Correlated Systems, Emanuele Ricci, Werner Dobrautz
+* https://arxiv.org/abs/2612.37553 # The Tails Matter: Thermal Phase Transitions in Quantum Spin Chains with Fast-Decaying Interactions, Angela Capel, Alvaro M. Alhambra, David Perez-Garcia
+
+https://arxiv.org/abs/2612.37588
+https://arxiv.org/abs/2612.37712
+
+https://journals.aps.org/prl/abstract/10.1103/gmn4-5gj2
+https://journals.aps.org/prl/abstract/10.1103/66br-z5m6
+https://journals.aps.org/prl/abstract/10.1103/ky68-5pv4
+https://journals.aps.org/prl/abstract/10.1103/rxqt-2psr
+https://journals.aps.org/prb/abstract/10.1103/2g33-l3y6
+https://journals.aps.org/prb/abstract/10.1103/vkfz-rp8x
+https://journals.aps.org/prresearch/abstract/10.1103/bk4j-kfkq
+https://journals.aps.org/prresearch/abstract/10.1103/sr9b-wg4l
+https://journals.aps.org/pra/abstract/10.1103/7wgp-mplt
+
+
 20261222
+
+https://arxiv.org/abs/2612.31381
+https://arxiv.org/abs/2612.31419
+https://arxiv.org/abs/2612.31474
+https://arxiv.org/abs/2612.31481
+https://arxiv.org/abs/2612.31516
+https://arxiv.org/abs/2612.31576
+https://arxiv.org/abs/2612.31591
+https://arxiv.org/abs/2612.31712
+https://arxiv.org/abs/2612.31733
+https://arxiv.org/abs/2612.31922
+
+https://arxiv.org/abs/2612.32089
+https://arxiv.org/abs/2612.32103
+https://arxiv.org/abs/2612.32109
+https://arxiv.org/abs/2612.32160
+https://arxiv.org/abs/2612.32229
+* https://arxiv.org/abs/2612.32356 # Calculation of spectral properties of poly-Gaussian operators without diagonalization, Gabor Homa, Richard Balka, Andras Csordas
+https://arxiv.org/abs/2612.32459
+https://arxiv.org/abs/2612.32487
+https://arxiv.org/abs/2612.32534
+https://arxiv.org/abs/2612.32744
+
+* https://arxiv.org/abs/2612.32750 # Learning to Prepare Many-Body States from Randomized Measurements, Tailong Xiao, Hang Xu, Ya-Dong Wu, Qi Zhao, Jianping Fan, Guihua Zeng
+* https://arxiv.org/abs/2612.32784 # Constrained False-Vacuum Dynamics in a Superconducting Lattice Gauge Simulator, Hao-Tian Liu, Yong-Yi Wang, Chu-Hong Yang, Yun-Hao Shi, Kui Zhao, Mei-Ling Li, Tian-Ming Li, Ziting Wang, Cai-Ping Fang, Zheng-He Liu, Wei-Ping Yuan, Qing-Yuan Wu, Jia-Cheng Song, Yu Liu, Gui-Han Liang, Cheng-Lin Deng, Yi-Han Yu, Zhen-Ting Bao, Xu-Yang Gu, Yong-Xi Xiao, Da'er Feng, Min-Xuan Zhou, Shuai-Li Wang, Jun-Jie Zhao, Wen-Da Tang, Zhongcheng Xiang, Xiaohui Song, Dongning Zheng, Zheng-An Wang, Guangming Xue, Kaixuan Huang, Haifeng Yu, Kai Xu, Heng Fan
+https://arxiv.org/abs/2612.32813
+https://arxiv.org/abs/2612.32870
+https://arxiv.org/abs/2612.32878
+https://arxiv.org/abs/2612.33012
+https://arxiv.org/abs/2612.33086
+https://arxiv.org/abs/2612.33181
+https://arxiv.org/abs/2612.33226
+* https://arxiv.org/abs/2612.33370 # Polylogarithmic-Time Preparation of Free-Fermion Ground States with a Single Bath Reset, Yuanyang Zhou, Chunyin Chen, Biao Wu
+https://arxiv.org/abs/2612.33389
+
+https://arxiv.org/abs/2612.33396
+https://arxiv.org/abs/2612.33418
+https://arxiv.org/abs/2612.33542
+https://arxiv.org/abs/2612.33559
+https://arxiv.org/abs/2612.33563
+https://arxiv.org/abs/2612.33568
+* https://arxiv.org/abs/2612.33630 # Detouring Far from Criticality: A Shortcut to Scalable State Preparation in Rydberg Arrays, Qiang Miao
+https://arxiv.org/abs/2612.33666
+https://arxiv.org/abs/2612.33713
+https://arxiv.org/abs/2612.33726
+
+https://arxiv.org/abs/2612.33759
+* https://arxiv.org/abs/2612.33981 # A code-agnostic streaming AI decoder for real-time quantum error correction, Samira Sayedsalehi, Fabian Finger, Krysta Svore, Nader Bagherzadeh, Taylor L. Patti
+https://arxiv.org/abs/2612.34038
+https://arxiv.org/abs/2612.34371
+https://arxiv.org/abs/2612.34376
+https://arxiv.org/abs/2612.34378
+https://arxiv.org/abs/2612.34430
+https://arxiv.org/abs/2612.34473
+https://arxiv.org/abs/2612.34726
+* https://arxiv.org/abs/2612.34759 # Brickwork circuits are approximate unitary 2-designs in logarithmic depth, Slimane Thabet, Yanting Teng, Ricard Puig, Zoe Holmes, Armando Angrisani
+
+https://arxiv.org/abs/2612.34769
+https://arxiv.org/abs/2612.34883
+* https://arxiv.org/abs/2612.35071 # Theseus: An end-to-end architecture for continuously operating fault-tolerant neutral-atom quantum memory, Adrian Skasberg Aasen, Samuel Crew, Tom Hartweg, Stanimir S. Kondov, Laura Pecorari, Hugo Perrin, Asier Pineiro Orioli, Guido Pupillo, Shannon Whitlock
+* https://arxiv.org/abs/2612.35113 # Time-Dependent Variational Principle for Locally Purified Density Operators, Daniel Siciliano, Thibaut Lacroix, Martin B. Plenio
+https://arxiv.org/abs/2612.35166
+https://arxiv.org/abs/2612.35339
+https://arxiv.org/abs/2612.35384
+https://arxiv.org/abs/2612.35487
+https://arxiv.org/abs/2612.32130
+https://arxiv.org/abs/2612.33463
+
+* https://arxiv.org/abs/2612.34041 # Efficient simulation of interacting quantum field theories with continuous tensor networks, Yijian Zou
+* https://arxiv.org/abs/2612.34821 # No-Go Theorem on Strong-to-Weak Spontaneous Symmetry Breaking, Zi-Xi Fang, Chen Fang, Kai Zhang
+* https://arxiv.org/abs/2612.35011 # Soft Parton Showers as Open Quantum Systems with a Growing Tensor Network, Simon Platzer, Michael Spannowsky, Simon Williams
+https://arxiv.org/abs/2612.35013
+https://arxiv.org/abs/2612.35169
+https://arxiv.org/abs/2612.35207
+https://arxiv.org/abs/2612.32699
+* https://arxiv.org/abs/2612.31448 # On the Gutzwiller mean-field functional for the Bose--Hubbard model I: ground states, Shahnaz Farhat, Marius Lemm, Denis Perice, Soren Petrat
+
+https://arxiv.org/abs/2612.31485
+https://arxiv.org/abs/2612.31517
+* https://arxiv.org/abs/2612.31556 # Interface dynamics in the three-dimensional quantum Ising model, Aldo Coraggio, Andrea Gambassi, Alessio Lerose, Antonello Scardicchio
+* https://arxiv.org/abs/2612.31625 # Thermodynamics of the spin-S Heisenberg antiferromagnet on the kagome lattice: Finite-size numerics and high-temperature series expansion, Taras Hutak, Johannes Richter, Heinz-Jurgen Schmidt, Jurgen Schnack, Taras Krokhmalskii, Oleg Derzhko
+https://arxiv.org/abs/2612.31853
+https://arxiv.org/abs/2612.32069
+https://arxiv.org/abs/2612.32158
+* https://arxiv.org/abs/2612.32201 # Optimal superconductivity in the Hubbard model with electron-phonon coupling, Xiang-Ting Tan, Yi-Fan Jiang, Hong Yao
+https://arxiv.org/abs/2612.32304
+* https://arxiv.org/abs/2612.32486 # Long-range condensate interference in unconventional superconductors, Subhojit Roy, Andreas Kreisel, Aman Sardwal, J. Sidhu, Brian M. Andersen, P. J. Hirschfeld, Shantanu Mukherjee
+
+https://arxiv.org/abs/2612.32542
+https://arxiv.org/abs/2612.32669
+https://arxiv.org/abs/2612.32730
+* https://arxiv.org/abs/2612.32736 # Hyperbolic Superconductivity, Iogann Tolbatov, Luca Salasnich
+https://arxiv.org/abs/2612.32851
+https://arxiv.org/abs/2612.32867
+https://arxiv.org/abs/2612.32868
+* https://arxiv.org/abs/2612.32902 # Impurity-Induced Mott Transitions in Partially-Filled Bands, Hisatoshi Yokoyama, Kenji Kobayashi, Tsutomu Watanabe, Masao Ogata
+https://arxiv.org/abs/2612.32996
+* https://arxiv.org/abs/2612.33054 # Non-Hermitian topology of quantum many-body feedback control, Junxuan Wen, Zongping Gong, Takahiro Sagawa
+
+https://arxiv.org/abs/2612.33099
+* https://arxiv.org/abs/2612.33146 # Imaging the Interplay of Kinetic and Superexchange Magnetism in the t-t\u2032 Hubbard Model, Liyang Qiu, Robin Groth, Luca Muscarella, Andreas von Haaren, Titus Franz, Immanuel Bloch, Philipp M. Preiss
+https://arxiv.org/abs/2612.33156
+https://arxiv.org/abs/2612.33215
+* https://arxiv.org/abs/2612.33310 # Flat-Band-Assisted Nematic Superconductivity in the Repulsive Kagome Hubbard Model, Pengyi Chen, Kaichao Zhang, Junru Wu, Lin Sun, Chuping Li, Yuxuan Wu, Dingli Yuan, Qijin Chen
+* https://arxiv.org/abs/2612.33329 # Effective theory of charge-6e condensation in kagome superconductors, Pengyi Chen, Kaichao Zhang, Junru Wu, Lin Sun, Chuping Li, Yuxuan Wu, Dingli Yuan, Zhiqiang Wang, Qijin Chen
+* https://arxiv.org/abs/2612.33350 # Defect-Mediated Melting and Charge-4e Superconductivity of a Checkerboard Larkin-Ovchinnikov State, Pengyi Chen, Kaichao Zhang, Junru Wu, Lin Sun, Chuping Li, Yuxuan Wu, Dingli Yuan, Zhiqiang Wang, Qijin Chen
+https://arxiv.org/abs/2612.33354
+https://arxiv.org/abs/2612.33361
+https://arxiv.org/abs/2612.33390
+
+* https://arxiv.org/abs/2612.33407 # Site-resolved observation of the superfluid to Bose-glass transition in an optical quasicrystal, Zhuoxian (Chelsea)Ou, Leanne Reeve, Qijun Wu, Baptiste Lerat, Yuchen Zhang, Yong-Guang Zheng, Ulrich Schneider
+https://arxiv.org/abs/2612.33483
+https://arxiv.org/abs/2612.33662
+https://arxiv.org/abs/2612.33672
+https://arxiv.org/abs/2612.33689
+* https://arxiv.org/abs/2612.33700 # Exact solution of the bond-distorted Cairo pentagonal Ising model, Onofre Rojas
+* https://arxiv.org/abs/2612.33721 # Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single crystals, Yunong Wang, Lingfeng Xiao, Lingzhen Wang, Jiyong Liu, Feiyu Li, Botong Sun, Bowen Yang, Xutang Tao, Guangtao Liu, Junjie Zhang
+https://arxiv.org/abs/2612.33874
+https://arxiv.org/abs/2612.34016
+https://arxiv.org/abs/2612.34181
+
+https://arxiv.org/abs/2612.34212
+* https://arxiv.org/abs/2612.34314 # A second tower of quantum many-body scar states from local commutators, Daiki Hashimoto, Masaya Kunimi, Tetsuro Nikuni
+https://arxiv.org/abs/2612.34325
+https://arxiv.org/abs/2612.34395
+https://arxiv.org/abs/2612.34415
+https://arxiv.org/abs/2612.34798
+* https://arxiv.org/abs/2612.34817 # Hydrodynamic quantum information spreading in quadratic open systems: A review, Vincenzo Alba
+https://arxiv.org/abs/2612.34866
+* https://arxiv.org/abs/2612.34872 # Absence of superconductivity in the half-filled Hubbard model, Benedikt Fauseweh
+https://arxiv.org/abs/2612.34873
+
+https://arxiv.org/abs/2612.34893
+https://arxiv.org/abs/2612.34898
+https://arxiv.org/abs/2612.34905
+* https://arxiv.org/abs/2612.35044 # Long-Range Propagation and Anomalous Transport of Chiral Edge Modes in Kagome Metals, Seigo Nakazawa, Yuma Murata, Youichi Yamakawa, Rina Tazai, Hiroshi Kontani
+* https://arxiv.org/abs/2612.35323 # Orbital hybridization, electron--phonon coupling and magnetic excitations in trilayer nickelates, Ying Chan, Yuehong Li, Sze Tung Li, Yujie Yan, Tianren Wang, Yuetong Wu, Enkang Zhang, Lixing Chen, Jun Okamoto, Hsiao-Yu Huang, Di-Jing Huang, Jun Zhao, Qisi Wang
+* https://arxiv.org/abs/2612.35517 # QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations, Luochen Kuang, Jiyu Chen
+https://arxiv.org/abs/2612.31489
+* https://arxiv.org/abs/2612.31492 # Symmetry Aware Neural Quantum States for the SU(2) Minimal BMN, Giuseppe Carleo, Joseph Dominicus Lap, J. M. Viana Parente Lopes, Jose Matos, Julio Oliveira, Joao Penedones
+https://arxiv.org/abs/2612.31498
+* https://arxiv.org/abs/2612.31620 # Prethermal Floquet dynamics of Ising magnets with drift-corrected tensor networks, Augustine Kshetrimayum, Roman Rausch, Saeed S. Jahromi, Sukhbinder Singh, Roman Orus
+
+https://arxiv.org/abs/2612.31873
+https://arxiv.org/abs/2612.32107
+https://arxiv.org/abs/2612.32124
+https://arxiv.org/abs/2612.33131
+* https://arxiv.org/abs/2612.33801 # Real-Space Fragmentation and Entanglement Transition in Strongly Nonlocal Systems, Mingsheng Tian, Kaiye Shi, Feng-Xiao Sun, Qiongyi He, Wei Zhang
+* https://arxiv.org/abs/2612.33840 # A TWA solver of open quantum many-body dynamics beyond Lindblad paradigm, Juan E. Ardila-Garcia, Hossein Hosseinabadi, Michael F. O'Keeffe, Herbert Vinck-Posada, Martino Stefanini, Jamir Marino
+* https://arxiv.org/abs/2612.33871 # Replica theory of quantum resource-induced deep thermalization transitions, Xiaozhou Feng, Chang Liu, Zihan Cheng, Romain Vasseur, Wen Wei Ho, Matteo Ippoliti
+* https://arxiv.org/abs/2612.34073 # Singular Localization in One-Dimensional Quasiperiodic Lattices, Wenzhi Wang, Wei Yi
+* https://arxiv.org/abs/2612.34373 # Subsystem ETH for SU(3) Lattice Gauge Theory on a Plaquette Chain, David Horn, Clemens Seidl, Berndt Muller, Andreas Schafer, Xiaojun Yao, Vincent Chen
+https://arxiv.org/abs/2612.34559
+
+https://arxiv.org/abs/2612.35178
+https://arxiv.org/abs/2612.35490
 
 https://journals.aps.org/prl/abstract/10.1103/hmvf-syqq
 https://journals.aps.org/prmaterials/abstract/10.1103/9wmy-9vbl
