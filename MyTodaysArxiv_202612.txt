@@ -25,7 +25,7 @@ https://arxiv.org/abs/2612.41006
 https://arxiv.org/abs/2612.41347
 * https://arxiv.org/abs/2612.41359 # Matrix Product Operator Intertwiners for Stochastic Circuits, Jimin Li, Frank Verstraete
 https://arxiv.org/abs/2612.41373
-https://arxiv.org/abs/2612.41417
+* https://arxiv.org/abs/2612.41417 # Continuous Symmetry Breaking and Multi-partite Entanglement Witness, Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si
 https://arxiv.org/abs/2612.41438
 https://arxiv.org/abs/2612.39792
 https://arxiv.org/abs/2612.39829
