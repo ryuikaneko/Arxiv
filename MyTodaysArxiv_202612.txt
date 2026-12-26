@@ -9,7 +9,7 @@ https://arxiv.org/abs/2612.39781
 https://arxiv.org/abs/2612.39930
 https://arxiv.org/abs/2612.40042
 https://arxiv.org/abs/2612.40083
-https://arxiv.org/abs/2612.40089
+* https://arxiv.org/abs/2612.40089 # High-Tc Superfluidity of Repulsive Multicomponent Fermions in Optical Lattices, Chan Lin, Qing Sun, Wéi Wú
 
 https://arxiv.org/abs/2612.40095
 https://arxiv.org/abs/2612.40099
