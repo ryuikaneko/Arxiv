@@ -27,7 +27,7 @@ https://arxiv.org/abs/2612.41347
 https://arxiv.org/abs/2612.41373
 * https://arxiv.org/abs/2612.41417 # Continuous Symmetry Breaking and Multi-partite Entanglement Witness, Fang Xie, Yuan Fang, Michael Arshawsky, Nicolas Pardave, Xiangyi Meng, Cameron Cogburn, Qimiao Si
 https://arxiv.org/abs/2612.41438
-https://arxiv.org/abs/2612.39792
+* https://arxiv.org/abs/2612.39792 # The Interaction Geometry of Many-Body Quantum Magic, Karun Gadge, Rishabh Jha
 https://arxiv.org/abs/2612.39829
 https://arxiv.org/abs/2612.39837
 https://arxiv.org/abs/2612.39863
