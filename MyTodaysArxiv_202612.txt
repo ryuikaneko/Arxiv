@@ -23,7 +23,7 @@ https://arxiv.org/abs/2612.41006
 * https://arxiv.org/abs/2612.41335 # Emergent Poisson Operator Growth and Stochastic CFT in the Disorder-Free Sachdev-Ye-Kitaev Model, Zhi-Xing Lin, Hironobu Yoshida, Tian-Hua Yang, Weijun Wu, Shinsei Ryu
 
 https://arxiv.org/abs/2612.41347
-https://arxiv.org/abs/2612.41359
+* https://arxiv.org/abs/2612.41359 # Matrix Product Operator Intertwiners for Stochastic Circuits, Jimin Li, Frank Verstraete
 https://arxiv.org/abs/2612.41373
 https://arxiv.org/abs/2612.41417
 https://arxiv.org/abs/2612.41438
