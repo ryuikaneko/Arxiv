@@ -1,5 +1,126 @@
 20261229
 
+https://arxiv.org/abs/2612.41693
+https://arxiv.org/abs/2612.41892
+* https://arxiv.org/abs/2612.41965 # Geometry-Dependent Spatial Organization of Magnetic Skyrmions in a Penrose Quasicrystal, Reivienne Jei Laxamana, Satoru Hayami
+https://arxiv.org/abs/2612.42017
+https://arxiv.org/abs/2612.42032
+https://arxiv.org/abs/2612.42135
+* https://arxiv.org/abs/2612.42138 # Partial time-reversal transformation and associated string order parameter to diagnose symmetry-protected topological phases, Kai-Ming Zhang, Li-Xiang Cen, Jianwei Xu
+https://arxiv.org/abs/2612.42166
+https://arxiv.org/abs/2612.42249
+https://arxiv.org/abs/2612.42288
+https://arxiv.org/abs/2612.42365
+https://arxiv.org/abs/2612.42450
+https://arxiv.org/abs/2612.42487
+https://arxiv.org/abs/2612.42695
+https://arxiv.org/abs/2612.42708
+https://arxiv.org/abs/2612.42711
+https://arxiv.org/abs/2612.42719
+https://arxiv.org/abs/2612.42765
+https://arxiv.org/abs/2612.42788
+https://arxiv.org/abs/2612.42885
+* https://arxiv.org/abs/2612.42948 # Correlated electronic structure and high-temperature $d$-wave pairing in pressurized infinite-layer LaNiO$_2$ single crystals, Zhongshan Yang, Weiyi Guo, Yichen Hua, Wei-Qiang Chen, Changming Yue
+* https://arxiv.org/abs/2612.42976 # Field-induced spin reorientation and terahertz dynamics in the type-II antiferromagnet NiO, Nika Gribova, Anatoly Zvezdin
+https://arxiv.org/abs/2612.43120
+https://arxiv.org/abs/2612.43123
+https://arxiv.org/abs/2612.43299
+https://arxiv.org/abs/2612.43498
+https://arxiv.org/abs/2612.43524
+* https://arxiv.org/abs/2612.43760 # Many-Body Localization in One-Dimensional Spin Chains, Dan S. Borgnia, Matthew Faust, Alexey V. Gorshkov, Jessica K. Jiang, Wencai Liu, Joel E. Moore, Pablo Sala, Laura Shou, Michael Sonner
+https://arxiv.org/abs/2612.43773
+https://arxiv.org/abs/2612.43823
+https://arxiv.org/abs/2612.43865
+https://arxiv.org/abs/2612.43886
+https://arxiv.org/abs/2612.43919
+https://arxiv.org/abs/2612.44106
+https://arxiv.org/abs/2612.44180
+https://arxiv.org/abs/2612.44216
+* https://arxiv.org/abs/2612.44244 # Cluster method for the dipole-conserving Bose-Hubbard model, Binayyak Roy, Hrushikesh Sable, Sumanta Tewari, Vito Scarola
+https://arxiv.org/abs/2612.44667
+https://arxiv.org/abs/2612.44679
+https://arxiv.org/abs/2612.44701
+https://arxiv.org/abs/2612.44744
+* https://arxiv.org/abs/2612.44798 # Generalized Lieb-Schultz-Mattis theorem in one-dimensional aperiodic systems, Peiyao Liu, Yixin Ma, Xiao-Qi Sun
+https://arxiv.org/abs/2612.44895
+* https://arxiv.org/abs/2612.44919 # Orbital-selective Scanning Tunneling Spectroscopy of Bilayer Nickelate Superconductors, Hangbing Chu, Haiying Shen, Zongzheng Du, Giniyat Khaliullin, Huimei Liu, Xiangang Wan
+* https://arxiv.org/abs/2612.45129 # Emergence of gapped spin liquid phase in the spin-$\frac{1}{2}$ $J_1-J_2-J_3$ Heisenberg model on the square lattice: a bosonic RVB theory, Ke-Wei Huang, Tao Li
+https://arxiv.org/abs/2612.45240
+https://arxiv.org/abs/2612.45265
+https://arxiv.org/abs/2612.41472
+https://arxiv.org/abs/2612.41552
+* https://arxiv.org/abs/2612.41936 # Measurement-Efficient Strategy for an Adaptive Trotter Algorithm, Silin Ren, Marin Bukov, Markus Heyl, Roderich Moessner, Hongzheng Zhao
+* https://arxiv.org/abs/2612.42105 # Time-dependent approach to reaction theory for complex quantum systems, Kazuki Yoshida, Kouichi Hagino, Kotaro Uzawa
+https://arxiv.org/abs/2612.42599
+https://arxiv.org/abs/2612.42693
+https://arxiv.org/abs/2612.42994
+https://arxiv.org/abs/2612.43117
+https://arxiv.org/abs/2612.43392
+https://arxiv.org/abs/2612.43423
+https://arxiv.org/abs/2612.43429
+https://arxiv.org/abs/2612.43468
+https://arxiv.org/abs/2612.43577
+* https://arxiv.org/abs/2612.43703 # Isometric Tensor Networks for Local Two-Dimensional Stabilizer States, Kaito Kobayashi, Frank Pollmann
+https://arxiv.org/abs/2612.43803
+https://arxiv.org/abs/2612.43995
+https://arxiv.org/abs/2612.44001
+https://arxiv.org/abs/2612.44004
+https://arxiv.org/abs/2612.44282
+https://arxiv.org/abs/2612.44392
+https://arxiv.org/abs/2612.44449
+https://arxiv.org/abs/2612.44461
+https://arxiv.org/abs/2612.44695
+* https://arxiv.org/abs/2612.44801 # Simulating quantum processors at both extremes of Feynman path spreading, Hao Zhang, Matthew Otten
+https://arxiv.org/abs/2612.44902
+* https://arxiv.org/abs/2612.44921 # Typicality of non-integrability in spin systems, Wojciech De Roeck, Amirali Hannani, Ravish Mehta
+* https://arxiv.org/abs/2612.44980 # Chaos and Quasi-Normal Modes of the Lindblad SYK Model, Xianlong Liu, Jacobus J. M. Verbaarschot, Jie-ping Zheng
+https://arxiv.org/abs/2612.45077
+https://arxiv.org/abs/2612.45133
+https://arxiv.org/abs/2612.45162
+* https://arxiv.org/abs/2612.45188 # Complex Nature of Time-like Entanglement Entropy, Shu Ichikawa, Tadashi Takayanagi, Seiya Tanaka, Kenya Tasuki
+https://arxiv.org/abs/2612.45200
+* https://arxiv.org/abs/2612.45257 # Partial Accessibility and Nonlocal Magic in Long-Range Spin Systems, Arkaprava Sil, Rahul Chauhan, Prasant Mallik, Ayan Sahoo, Anindita Bera, Debraj Rakshit, Sudipto Singha Roy
+https://arxiv.org/abs/2612.45285
+https://arxiv.org/abs/2612.41459
+https://arxiv.org/abs/2612.41496
+https://arxiv.org/abs/2612.41727
+https://arxiv.org/abs/2612.41837
+https://arxiv.org/abs/2612.41979
+* https://arxiv.org/abs/2612.42009 # Polaritonic Many-Body Scars in an Interacting Fermion Lattice, Zexian Guo, Yizhe Zhao, Kai Chang, Lei Ying
+https://arxiv.org/abs/2612.42016
+https://arxiv.org/abs/2612.42029
+https://arxiv.org/abs/2612.42048
+https://arxiv.org/abs/2612.42099
+https://arxiv.org/abs/2612.42128
+https://arxiv.org/abs/2612.42182
+https://arxiv.org/abs/2612.42229
+https://arxiv.org/abs/2612.42357
+https://arxiv.org/abs/2612.42545
+https://arxiv.org/abs/2612.42871
+https://arxiv.org/abs/2612.42898
+https://arxiv.org/abs/2612.42902
+https://arxiv.org/abs/2612.42933
+https://arxiv.org/abs/2612.42962
+https://arxiv.org/abs/2612.43495
+https://arxiv.org/abs/2612.43791
+https://arxiv.org/abs/2612.43852
+https://arxiv.org/abs/2612.43855
+https://arxiv.org/abs/2612.43956
+https://arxiv.org/abs/2612.43992
+https://arxiv.org/abs/2612.44008
+https://arxiv.org/abs/2612.44070
+https://arxiv.org/abs/2612.44459
+https://arxiv.org/abs/2612.44463
+https://arxiv.org/abs/2612.44482
+https://arxiv.org/abs/2612.44561
+https://arxiv.org/abs/2612.44978
+https://arxiv.org/abs/2612.45088
+https://arxiv.org/abs/2612.42053
+https://arxiv.org/abs/2612.42261
+https://arxiv.org/abs/2612.44523
+https://arxiv.org/abs/2612.45190
+https://arxiv.org/abs/2612.45218
+
 https://journals.aps.org/pre/abstract/10.1103/t9ht-zwzq
 https://journals.aps.org/prl/abstract/10.1103/dgg6-d6wm
 https://journals.aps.org/prb/abstract/10.1103/p1dl-m3nv
