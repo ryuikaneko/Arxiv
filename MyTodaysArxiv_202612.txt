@@ -1,3 +1,74 @@
+20261230
+
+https://arxiv.org/abs/2612.45395
+https://arxiv.org/abs/2612.45492
+https://arxiv.org/abs/2612.45504
+* https://arxiv.org/abs/2612.45614 # Excitons with collective spin-amplitude dynamics in an itinerant tetrahedral magnet, Rintaro Eto, Rikuo Koitabashi, Hiroki Nakahara, Masahito Mochizuki
+https://arxiv.org/abs/2612.45656
+* https://arxiv.org/abs/2612.45672 # Reentrance and temperature chaos in the infinite-range Potts gauge glass, Hidetoshi Nishimori
+https://arxiv.org/abs/2612.45807
+https://arxiv.org/abs/2612.45874
+https://arxiv.org/abs/2612.45880
+https://arxiv.org/abs/2612.46045
+https://arxiv.org/abs/2612.46059
+https://arxiv.org/abs/2612.46120
+https://arxiv.org/abs/2612.46126
+https://arxiv.org/abs/2612.46227
+https://arxiv.org/abs/2612.46282
+https://arxiv.org/abs/2612.46304
+https://arxiv.org/abs/2612.46381
+https://arxiv.org/abs/2612.46623
+https://arxiv.org/abs/2612.46676
+https://arxiv.org/abs/2612.46754
+https://arxiv.org/abs/2612.46790
+https://arxiv.org/abs/2612.46798
+https://arxiv.org/abs/2612.46859
+* https://arxiv.org/abs/2612.46949 # Quantifying the proximity of TmZn$_2$GaO$_5$ to an emergent $U(1)$ quantum critical point, Yu Zhang, Yang Liu, Guowen Jiang, Jize Zhao
+https://arxiv.org/abs/2612.46981
+* https://arxiv.org/abs/2612.47067 # How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures, Akilan Ramasamy, Leonardo Matone, Jorge Vega Bazantes, Huibo Cao, Daniel B. Straus, Aron Culotta, Jianwei Sun, Ruiqi Zhang
+https://arxiv.org/abs/2612.47081
+https://arxiv.org/abs/2612.45418
+* https://arxiv.org/abs/2612.45422 # Fermionic mixed-state entanglement from correlations alone, Ali G. Moghaddam, Saeed H. Abedinpour, Teemu Ojanen
+https://arxiv.org/abs/2612.45786
+https://arxiv.org/abs/2612.45867
+https://arxiv.org/abs/2612.45886
+https://arxiv.org/abs/2612.46048
+https://arxiv.org/abs/2612.46068
+* https://arxiv.org/abs/2612.46167 # Classical simulation of long-time quench dynamics in two dimensions, Runze Chi, Xiao-Yu Ouyang, Yilun Yang, Lin Lin, Garnet Kin-Lic Chan
+* https://arxiv.org/abs/2612.46352 # The string hypothesis for the XXZ chain, Yuguan Li, Murray T. Batchelor
+https://arxiv.org/abs/2612.46410
+https://arxiv.org/abs/2612.46575
+https://arxiv.org/abs/2612.46669
+https://arxiv.org/abs/2612.46932
+* https://arxiv.org/abs/2612.47155 # Page entanglement without ergodicity: exact results for sparse and multifractal random states, Giuseppe De Tomasi, Ivan M. Khaymovich
+https://arxiv.org/abs/2612.45413
+https://arxiv.org/abs/2612.45424
+https://arxiv.org/abs/2612.45436
+https://arxiv.org/abs/2612.45535
+https://arxiv.org/abs/2612.45598
+https://arxiv.org/abs/2612.45627
+https://arxiv.org/abs/2612.45638
+https://arxiv.org/abs/2612.45795
+https://arxiv.org/abs/2612.45824
+https://arxiv.org/abs/2612.45969
+* https://arxiv.org/abs/2612.46023 # Eigenstate thermalization and the emergence of random-matrix universality in observables: From few-body to many-body quantum systems, Shivam Mishra
+https://arxiv.org/abs/2612.46248
+https://arxiv.org/abs/2612.46386
+https://arxiv.org/abs/2612.46399
+https://arxiv.org/abs/2612.46409
+https://arxiv.org/abs/2612.46435
+https://arxiv.org/abs/2612.46490
+https://arxiv.org/abs/2612.46761
+https://arxiv.org/abs/2612.46788
+https://arxiv.org/abs/2612.46835
+https://arxiv.org/abs/2612.46871
+https://arxiv.org/abs/2612.46996
+https://arxiv.org/abs/2612.47008
+https://arxiv.org/abs/2612.47071
+https://arxiv.org/abs/2612.47141
+https://arxiv.org/abs/2612.46149
+
+
 20261229
 
 https://arxiv.org/abs/2612.41693
