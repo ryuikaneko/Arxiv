@@ -1,5 +1,78 @@
 20261231
 
+https://arxiv.org/abs/2612.47233
+https://arxiv.org/abs/2612.47393
+https://arxiv.org/abs/2612.47486
+https://arxiv.org/abs/2612.47531
+https://arxiv.org/abs/2612.47563
+https://arxiv.org/abs/2612.47736
+https://arxiv.org/abs/2612.47749
+https://arxiv.org/abs/2612.47822
+https://arxiv.org/abs/2612.47861
+https://arxiv.org/abs/2612.47876
+https://arxiv.org/abs/2612.47908
+https://arxiv.org/abs/2612.47941
+https://arxiv.org/abs/2612.47946
+https://arxiv.org/abs/2612.47953
+https://arxiv.org/abs/2612.47962
+* https://arxiv.org/abs/2612.48004 # Parameterized quantum annealing strategy for many-body neural network quantum states, Cunyuan Jiang, Peng Xu, Shilei Su
+* https://arxiv.org/abs/2612.48203 # Absence of superconductivity in the half-filled $t$-$J$-$U$ model, Benedikt Fauseweh
+* https://arxiv.org/abs/2612.48225 # Emergence of a superconducting $T_c$ plateau in imbalanced trilayer Hubbard model, Xingfu Cai, Xun Liu, Mi Jiang
+https://arxiv.org/abs/2612.48229
+* https://arxiv.org/abs/2612.48317 # Chern Numbers from Classical Snapshots, Yu-Hao Wan
+https://arxiv.org/abs/2612.48349
+https://arxiv.org/abs/2612.48409
+https://arxiv.org/abs/2612.48465
+* https://arxiv.org/abs/2612.48504 # Is the three-dimensional Ising model integrable?, Murray T. Batchelor, Yuguan Li
+https://arxiv.org/abs/2612.48517
+* https://arxiv.org/abs/2612.48530 # Switchable one-way facilitation in a driven Shastry-Sutherland lattice, Fabio Salvati
+https://arxiv.org/abs/2612.48571
+* https://arxiv.org/abs/2612.48629 # Emergent phase from competing order-by-disorder mechanisms, Vishnu Pulloor Kuttanikkad, Pranay Patil, Rajesh Narayanan, Thomas Vojta, Jose A. Hoyos
+https://arxiv.org/abs/2612.48683
+https://arxiv.org/abs/2612.48910
+https://arxiv.org/abs/2612.48963
+* https://arxiv.org/abs/2612.48970 # Nonstabilizerness of the half-filled Hubbard chain, Jose Soto-Garcia, Nahual Sobrino
+https://arxiv.org/abs/2612.48974
+https://arxiv.org/abs/2612.48995
+* https://arxiv.org/abs/2612.49005 # A Lattice Representation of the Laughlin Liquid, Carolina Paiva, Raquel Queiroz
+https://arxiv.org/abs/2612.49059
+* https://arxiv.org/abs/2612.49061 # Stability from symmetry breaking in critical spin liquids, Yunchao Zhang
+https://arxiv.org/abs/2612.49077
+* https://arxiv.org/abs/2612.49146 # Agentic exploration of topological quantum matter, Qicheng Tang, Liangdong Hu, Naixu Guo, Wei Zhu, Jiaqi Cai
+https://arxiv.org/abs/2612.49155
+https://arxiv.org/abs/2612.47202
+https://arxiv.org/abs/2612.47236
+https://arxiv.org/abs/2612.47278
+https://arxiv.org/abs/2612.47853
+https://arxiv.org/abs/2612.48058
+https://arxiv.org/abs/2612.48330
+https://arxiv.org/abs/2612.48385
+https://arxiv.org/abs/2612.48408
+https://arxiv.org/abs/2612.48422
+https://arxiv.org/abs/2612.48498
+* https://arxiv.org/abs/2612.48726 # Logarithmically bounded entanglement in asymmetrically constrained quantum circuits, Maximilian Mullenbach, Tom Bienaime, Shannon Whitlock
+https://arxiv.org/abs/2612.48929
+https://arxiv.org/abs/2612.49127
+https://arxiv.org/abs/2612.47362
+https://arxiv.org/abs/2612.47369
+https://arxiv.org/abs/2612.47383
+https://arxiv.org/abs/2612.47476
+https://arxiv.org/abs/2612.47533
+https://arxiv.org/abs/2612.47544
+https://arxiv.org/abs/2612.47545
+https://arxiv.org/abs/2612.47572
+https://arxiv.org/abs/2612.47638
+https://arxiv.org/abs/2612.47928
+https://arxiv.org/abs/2612.47973
+https://arxiv.org/abs/2612.47974
+https://arxiv.org/abs/2612.48015
+https://arxiv.org/abs/2612.48554
+https://arxiv.org/abs/2612.48678
+https://arxiv.org/abs/2612.48681
+https://arxiv.org/abs/2612.48597
+* https://arxiv.org/abs/2612.48775 # Locality-Redundancy Trade-Offs in Encoding (1+1)-Dimensional SU(N) Lattice Gauge Theories, Tianyin Li
+https://arxiv.org/abs/2612.49122
+
 https://journals.aps.org/prb/abstract/10.1103/5qxv-nlwc
 https://journals.aps.org/prb/abstract/10.1103/zd64-w5j8
 https://journals.aps.org/prl/abstract/10.1103/57fp-dg3l
